@@ -928,7 +928,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::extractImagesFromVideo(std::
 }
 
 
-SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getExtractImagesFromVideoStatus(std::string const& imageUUID, SolAR::api::service::MapProcessingStatus& status, float& progress) const
+SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getExtractImagesFromVideoStatus(std::string const& imageUUID, SolAR::api::service::MapProcessingStatus& status, float& progress)
 {
   ::grpc::ClientContext context;
   ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest reqIn;
