@@ -2011,7 +2011,7 @@ SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::extractImagesFromVideo(std::str
 }
 
 
-SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::getExtractImagesFromVideoStatus(std::string const& accessToken, std::string const& imageUUID, SolAR::api::service::MapProcessingStatus& status, float& progress)
+SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::getExtractImagesFromVideoStatus(std::string const& accessToken, std::string const& imageUUID, SolAR::api::service::MapProcessingStatus& status, float& progress) const
 {
   ::grpc::ClientContext context;
   ::grpcIFrontEnd::getExtractImagesFromVideoStatusRequest reqIn;
