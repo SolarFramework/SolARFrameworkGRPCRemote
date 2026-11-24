@@ -161,6 +161,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::createMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.createMap() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","createMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -205,6 +214,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::deleteMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.deleteMap() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","deleteMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -250,6 +268,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getAllMaps response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getAllMaps() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getAllMaps",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -296,6 +323,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::increaseMapClients response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.increaseMapClients() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","increaseMapClients",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -340,6 +376,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::decreaseMapClients response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.decreaseMapClients() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","decreaseMapClients",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -387,6 +432,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getMapRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getMapRequest() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getMapRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -432,6 +486,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::setMapRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.setMapRequest() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","setMapRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -478,6 +541,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getPointCloudRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getPointCloudRequest() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getPointCloudRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -534,6 +606,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getMapInfo response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getMapInfo() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getMapInfo",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -580,6 +661,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::backupMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.backupMap() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","backupMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -625,6 +715,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::restoreMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.restoreMap() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","restoreMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -670,6 +769,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getAvailableMapProcessingTypes response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getAvailableMapProcessingTypes() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getAvailableMapProcessingTypes",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -717,6 +825,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::extractImagesFromVideo response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.extractImagesFromVideo() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","extractImagesFromVideo",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -765,6 +882,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getExtractImagesFromVideoStatus response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getExtractImagesFromVideoStatus() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getExtractImagesFromVideoStatus",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -811,6 +937,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::requestMapProcessing response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.requestMapProcessing() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","requestMapProcessing",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -861,6 +996,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getMapProcessingStatus response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getMapProcessingStatus() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getMapProcessingStatus",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -909,6 +1053,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getMapProcessingData response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getMapProcessingData() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getMapProcessingData",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -954,6 +1107,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::getAvailableMapExportImportFormats response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getAvailableMapExportImportFormats() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","getAvailableMapExportImportFormats",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -1001,6 +1163,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::exportMapToFormat response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.exportMapToFormat() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","exportMapToFormat",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -1047,6 +1218,15 @@ XPCFErrorCode IMapsManager_grpcServer::onConfigured()
   std::cout << "====> IMapsManager_grpcServer::importMapFromFormat response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.importMapFromFormat() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapsManagerService","importMapFromFormat",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
