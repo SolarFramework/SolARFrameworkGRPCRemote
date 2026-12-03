@@ -6,6 +6,7 @@
 #include <xpcf/component/ConfigurableBase.h>
 #include <xpcf/remoting/IGrpcService.h>
 #include <xpcf/remoting/GrpcHelper.h>
+#include <xpcf/core/Exception.h>
 #include "grpcIMapsManagerService.grpc.pb.h"
 #include <grpc/grpc.h>
 
@@ -45,6 +46,10 @@ class IMapsManager_grpcServer:  public org::bcom::xpcf::ConfigurableBase, virtua
         ::grpc::Status getAvailableMapExportImportFormats(::grpc::ServerContext* context, const ::grpcIMapsManager::getAvailableMapExportImportFormatsRequest* request, ::grpcIMapsManager::getAvailableMapExportImportFormatsResponse* response) override;
         ::grpc::Status exportMapToFormat(::grpc::ServerContext* context, const ::grpcIMapsManager::exportMapToFormatRequest* request, ::grpcIMapsManager::exportMapToFormatResponse* response) override;
         ::grpc::Status importMapFromFormat(::grpc::ServerContext* context, const ::grpcIMapsManager::importMapFromFormatRequest* request, ::grpcIMapsManager::importMapFromFormatResponse* response) override;
+        ::grpc::Status setMapGeoReference(::grpc::ServerContext* context, const ::grpcIMapsManager::setMapGeoReferenceRequest* request, ::grpcIMapsManager::setMapGeoReferenceResponse* response) override;
+        ::grpc::Status getMapGeoReference(::grpc::ServerContext* context, const ::grpcIMapsManager::getMapGeoReferenceRequest* request, ::grpcIMapsManager::getMapGeoReferenceResponse* response) override;
+        ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* context, const ::grpcIMapsManager::isMapGeoReferencedRequest* request, ::grpcIMapsManager::isMapGeoReferencedResponse* response) override;
+        ::grpc::Status getClientGeoPose(::grpc::ServerContext* context, const ::grpcIMapsManager::getClientGeoPoseRequest* request, ::grpcIMapsManager::getClientGeoPoseResponse* response) override;
 
         SRef<SolAR::api::service::IMapsManager> m_xpcfComponent;
         xpcf::grpcServerCompressionInfos m_serviceCompressionInfos;

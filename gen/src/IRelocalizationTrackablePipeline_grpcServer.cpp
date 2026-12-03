@@ -160,6 +160,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.init_grpc0() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","init_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -203,6 +212,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::start response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.start_grpc0() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","start_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -246,6 +264,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::stop response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.stop_grpc0() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","stop_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -290,6 +317,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.init_grpc1() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","init_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -335,6 +371,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.init_grpc2() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","init_grpc2",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -379,6 +424,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::start response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.start_grpc1() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","start_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -423,6 +477,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::stop response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.stop_grpc1() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","stop_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -468,6 +531,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::setCameraParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.setCameraParameters() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","setCameraParameters",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -514,6 +586,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::getCameraParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.getCameraParameters() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","getCameraParameters",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -564,6 +645,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::relocalizeProcessRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.relocalizeProcessRequest_grpc0() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","relocalizeProcessRequest_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -616,6 +706,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::relocalizeProcessRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.relocalizeProcessRequest_grpc1() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","relocalizeProcessRequest_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -668,6 +767,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::relocalizeProcessRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.relocalizeProcessRequest_grpc2() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","relocalizeProcessRequest_grpc2",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -714,6 +822,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::getMapRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.getMapRequest() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","getMapRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -759,6 +876,15 @@ XPCFErrorCode IRelocalizationTrackablePipeline_grpcServer::onConfigured()
   std::cout << "====> IRelocalizationTrackablePipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIRelocalizationTrackablePipelineService.init_grpc3() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIRelocalizationTrackablePipelineService","init_grpc3",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 

@@ -122,7 +122,15 @@ SolAR::FrameworkReturnCode  IImageSegmentationPipeline_grpcProxy::init()
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->init(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.init() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","init",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->init(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IImageSegmentationPipeline_grpcProxy::init response received at " << to_simple_string(end) << std::endl;
@@ -184,7 +192,15 @@ SolAR::FrameworkReturnCode  IImageSegmentationPipeline_grpcProxy::start()
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->start(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.start() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","start",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->start(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IImageSegmentationPipeline_grpcProxy::start response received at " << to_simple_string(end) << std::endl;
@@ -246,7 +262,15 @@ SolAR::FrameworkReturnCode  IImageSegmentationPipeline_grpcProxy::stop()
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->stop(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.stop() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","stop",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->stop(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IImageSegmentationPipeline_grpcProxy::stop response received at " << to_simple_string(end) << std::endl;
@@ -309,7 +333,15 @@ SolAR::FrameworkReturnCode  IImageSegmentationPipeline_grpcProxy::segment(SRef<S
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->segment_grpc0(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.segment_grpc0() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","segment_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->segment_grpc0(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IImageSegmentationPipeline_grpcProxy::segment response received at " << to_simple_string(end) << std::endl;
@@ -373,7 +405,15 @@ SolAR::FrameworkReturnCode  IImageSegmentationPipeline_grpcProxy::segment(std::v
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->segment_grpc1(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.segment_grpc1() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","segment_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->segment_grpc1(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IImageSegmentationPipeline_grpcProxy::segment response received at " << to_simple_string(end) << std::endl;
@@ -437,7 +477,15 @@ SolAR::FrameworkReturnCode  IImageSegmentationPipeline_grpcProxy::getStatus(SolA
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->getStatus(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.getStatus() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","getStatus",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->getStatus(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IImageSegmentationPipeline_grpcProxy::getStatus response received at " << to_simple_string(end) << std::endl;
@@ -502,7 +550,15 @@ SolAR::FrameworkReturnCode  IImageSegmentationPipeline_grpcProxy::getOutputMask(
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->getOutputMask(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.getOutputMask() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","getOutputMask",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->getOutputMask(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IImageSegmentationPipeline_grpcProxy::getOutputMask response received at " << to_simple_string(end) << std::endl;
