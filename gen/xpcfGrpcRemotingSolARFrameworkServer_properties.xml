@@ -200,7 +200,7 @@
         <value>method|setMapGeoReference|none|0</value>
         <value>method|getMapGeoReference|none|0</value>
         <value>method|isMapGeoReferenced|none|0</value>
-        <value>method|getClientGeoPose|none|0</value>
+        <value>method|mapPoseToGeoPose|none|0</value>
       </property>
     </configure>
     <configure component="IServiceManager_grpcServer">

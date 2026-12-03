@@ -45,7 +45,7 @@ static const char* grpcIMapsManagerService_method_names[] = {
   "/grpcIMapsManager.grpcIMapsManagerService/setMapGeoReference",
   "/grpcIMapsManager.grpcIMapsManagerService/getMapGeoReference",
   "/grpcIMapsManager.grpcIMapsManagerService/isMapGeoReferenced",
-  "/grpcIMapsManager.grpcIMapsManagerService/getClientGeoPose",
+  "/grpcIMapsManager.grpcIMapsManagerService/mapPoseToGeoPose",
 };
 
 std::unique_ptr< grpcIMapsManagerService::Stub> grpcIMapsManagerService::NewStub(const std::shared_ptr< ::grpc::ChannelInterface>& channel, const ::grpc::StubOptions& options) {
@@ -78,7 +78,7 @@ grpcIMapsManagerService::Stub::Stub(const std::shared_ptr< ::grpc::ChannelInterf
   , rpcmethod_setMapGeoReference_(grpcIMapsManagerService_method_names[20], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
   , rpcmethod_getMapGeoReference_(grpcIMapsManagerService_method_names[21], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
   , rpcmethod_isMapGeoReferenced_(grpcIMapsManagerService_method_names[22], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
-  , rpcmethod_getClientGeoPose_(grpcIMapsManagerService_method_names[23], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_mapPoseToGeoPose_(grpcIMapsManagerService_method_names[23], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
   {}
 
 ::grpc::Status grpcIMapsManagerService::Stub::createMap(::grpc::ClientContext* context, const ::grpcIMapsManager::createMapRequest& request, ::grpcIMapsManager::createMapResponse* response) {
@@ -610,25 +610,25 @@ void grpcIMapsManagerService::Stub::async::isMapGeoReferenced(::grpc::ClientCont
   return result;
 }
 
-::grpc::Status grpcIMapsManagerService::Stub::getClientGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::getClientGeoPoseRequest& request, ::grpcIMapsManager::getClientGeoPoseResponse* response) {
-  return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::getClientGeoPoseRequest, ::grpcIMapsManager::getClientGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_getClientGeoPose_, context, request, response);
+::grpc::Status grpcIMapsManagerService::Stub::mapPoseToGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest& request, ::grpcIMapsManager::mapPoseToGeoPoseResponse* response) {
+  return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::mapPoseToGeoPoseRequest, ::grpcIMapsManager::mapPoseToGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_mapPoseToGeoPose_, context, request, response);
 }
 
-void grpcIMapsManagerService::Stub::async::getClientGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::getClientGeoPoseRequest* request, ::grpcIMapsManager::getClientGeoPoseResponse* response, std::function<void(::grpc::Status)> f) {
-  ::grpc::internal::CallbackUnaryCall< ::grpcIMapsManager::getClientGeoPoseRequest, ::grpcIMapsManager::getClientGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_getClientGeoPose_, context, request, response, std::move(f));
+void grpcIMapsManagerService::Stub::async::mapPoseToGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest* request, ::grpcIMapsManager::mapPoseToGeoPoseResponse* response, std::function<void(::grpc::Status)> f) {
+  ::grpc::internal::CallbackUnaryCall< ::grpcIMapsManager::mapPoseToGeoPoseRequest, ::grpcIMapsManager::mapPoseToGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_mapPoseToGeoPose_, context, request, response, std::move(f));
 }
 
-void grpcIMapsManagerService::Stub::async::getClientGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::getClientGeoPoseRequest* request, ::grpcIMapsManager::getClientGeoPoseResponse* response, ::grpc::ClientUnaryReactor* reactor) {
-  ::grpc::internal::ClientCallbackUnaryFactory::Create< ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_getClientGeoPose_, context, request, response, reactor);
+void grpcIMapsManagerService::Stub::async::mapPoseToGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest* request, ::grpcIMapsManager::mapPoseToGeoPoseResponse* response, ::grpc::ClientUnaryReactor* reactor) {
+  ::grpc::internal::ClientCallbackUnaryFactory::Create< ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_mapPoseToGeoPose_, context, request, response, reactor);
 }
 
-::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::getClientGeoPoseResponse>* grpcIMapsManagerService::Stub::PrepareAsyncgetClientGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
-  return ::grpc::internal::ClientAsyncResponseReaderHelper::Create< ::grpcIMapsManager::getClientGeoPoseResponse, ::grpcIMapsManager::getClientGeoPoseRequest, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), cq, rpcmethod_getClientGeoPose_, context, request);
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::mapPoseToGeoPoseResponse>* grpcIMapsManagerService::Stub::PrepareAsyncmapPoseToGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
+  return ::grpc::internal::ClientAsyncResponseReaderHelper::Create< ::grpcIMapsManager::mapPoseToGeoPoseResponse, ::grpcIMapsManager::mapPoseToGeoPoseRequest, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), cq, rpcmethod_mapPoseToGeoPose_, context, request);
 }
 
-::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::getClientGeoPoseResponse>* grpcIMapsManagerService::Stub::AsyncgetClientGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::mapPoseToGeoPoseResponse>* grpcIMapsManagerService::Stub::AsyncmapPoseToGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
   auto* result =
-    this->PrepareAsyncgetClientGeoPoseRaw(context, request, cq);
+    this->PrepareAsyncmapPoseToGeoPoseRaw(context, request, cq);
   result->StartCall();
   return result;
 }
@@ -867,12 +867,12 @@ grpcIMapsManagerService::Service::Service() {
   AddMethod(new ::grpc::internal::RpcServiceMethod(
       grpcIMapsManagerService_method_names[23],
       ::grpc::internal::RpcMethod::NORMAL_RPC,
-      new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::getClientGeoPoseRequest, ::grpcIMapsManager::getClientGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
+      new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::mapPoseToGeoPoseRequest, ::grpcIMapsManager::mapPoseToGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
           [](grpcIMapsManagerService::Service* service,
              ::grpc::ServerContext* ctx,
-             const ::grpcIMapsManager::getClientGeoPoseRequest* req,
-             ::grpcIMapsManager::getClientGeoPoseResponse* resp) {
-               return service->getClientGeoPose(ctx, req, resp);
+             const ::grpcIMapsManager::mapPoseToGeoPoseRequest* req,
+             ::grpcIMapsManager::mapPoseToGeoPoseResponse* resp) {
+               return service->mapPoseToGeoPose(ctx, req, resp);
              }, this)));
 }
 
@@ -1040,7 +1040,7 @@ grpcIMapsManagerService::Service::~Service() {
   return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
 }
 
-::grpc::Status grpcIMapsManagerService::Service::getClientGeoPose(::grpc::ServerContext* context, const ::grpcIMapsManager::getClientGeoPoseRequest* request, ::grpcIMapsManager::getClientGeoPoseResponse* response) {
+::grpc::Status grpcIMapsManagerService::Service::mapPoseToGeoPose(::grpc::ServerContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest* request, ::grpcIMapsManager::mapPoseToGeoPoseResponse* response) {
   (void) context;
   (void) request;
   (void) response;

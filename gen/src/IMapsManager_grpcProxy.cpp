@@ -1623,7 +1623,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::setMapGeoReference(std::stri
 }
 
 
-SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapGeoReference(std::string const& clientUUID, SRef<SolAR::datastructure::GeoReference>& geoReference) const
+SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapGeoReference(std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference>& geoReference) const
 {
   ::grpc::ClientContext context;
   ::grpcIMapsManager::getMapGeoReferenceRequest reqIn;
@@ -1633,7 +1633,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapGeoReference(std::stri
   xpcf::grpcCompressType serverCompressionType = xpcf::prepareClientCompressionContext(context, proxyCompressionInfo);
   reqIn.set_grpcservercompressionformat (static_cast<int32_t>(serverCompressionType));
   #endif
-  reqIn.set_clientuuid(clientUUID);
+  reqIn.set_mapuuid(mapUUID);
   reqIn.set_georeference(xpcf::serialize<SRef<SolAR::datastructure::GeoReference>>(geoReference));
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
@@ -1696,7 +1696,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapGeoReference(std::stri
 }
 
 
-SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::isMapGeoReferenced(std::string const& clientUUID, bool isGeoReferenced) const
+SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::isMapGeoReferenced(std::string const& mapUUID, bool isGeoReferenced) const
 {
   ::grpc::ClientContext context;
   ::grpcIMapsManager::isMapGeoReferencedRequest reqIn;
@@ -1706,7 +1706,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::isMapGeoReferenced(std::stri
   xpcf::grpcCompressType serverCompressionType = xpcf::prepareClientCompressionContext(context, proxyCompressionInfo);
   reqIn.set_grpcservercompressionformat (static_cast<int32_t>(serverCompressionType));
   #endif
-  reqIn.set_clientuuid(clientUUID);
+  reqIn.set_mapuuid(mapUUID);
   reqIn.set_isgeoreferenced(isGeoReferenced);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
@@ -1768,21 +1768,22 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::isMapGeoReferenced(std::stri
 }
 
 
-SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getClientGeoPose(std::string const& clientUUID, SolAR::datastructure::GeoPose& geoPose) const
+SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::mapPoseToGeoPose(std::string const& mapUUID, SolAR::datastructure::Transform3Df const& mapPose, SolAR::datastructure::GeoPose& geoPose) const
 {
   ::grpc::ClientContext context;
-  ::grpcIMapsManager::getClientGeoPoseRequest reqIn;
-  ::grpcIMapsManager::getClientGeoPoseResponse respOut;
+  ::grpcIMapsManager::mapPoseToGeoPoseRequest reqIn;
+  ::grpcIMapsManager::mapPoseToGeoPoseResponse respOut;
   #ifndef DISABLE_GRPC_COMPRESSION
-  xpcf::grpcCompressionInfos proxyCompressionInfo = xpcf::deduceClientCompressionInfo(m_serviceCompressionInfos, "getClientGeoPose", m_methodCompressionInfosMap);
+  xpcf::grpcCompressionInfos proxyCompressionInfo = xpcf::deduceClientCompressionInfo(m_serviceCompressionInfos, "mapPoseToGeoPose", m_methodCompressionInfosMap);
   xpcf::grpcCompressType serverCompressionType = xpcf::prepareClientCompressionContext(context, proxyCompressionInfo);
   reqIn.set_grpcservercompressionformat (static_cast<int32_t>(serverCompressionType));
   #endif
-  reqIn.set_clientuuid(clientUUID);
+  reqIn.set_mapuuid(mapUUID);
+  reqIn.set_mappose(xpcf::serialize<SolAR::datastructure::Transform3Df>(mapPose));
   reqIn.set_geopose(xpcf::serialize<SolAR::datastructure::GeoPose>(geoPose));
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IMapsManager_grpcProxy::getClientGeoPose request sent at " << to_simple_string(start) << std::endl;
+  std::cout << "====> IMapsManager_grpcProxy::mapPoseToGeoPose request sent at " << to_simple_string(start) << std::endl;
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
@@ -1795,10 +1796,10 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getClientGeoPose(std::string
   
   opentelemetry::trace::StartSpanOptions spanOptions;
   spanOptions.kind = opentelemetry::trace::SpanKind::kClient;
-  auto span = tracer->StartSpan("IMapsManager_grpcProxy.getClientGeoPose",
+  auto span = tracer->StartSpan("IMapsManager_grpcProxy.mapPoseToGeoPose",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMapsManager.grpcIMapsManagerService"},
-                                 {opentelemetry::semconv::rpc::kRpcMethod, "getClientGeoPose"},
+                                 {opentelemetry::semconv::rpc::kRpcMethod, "mapPoseToGeoPose"},
                                  {opentelemetry::semconv::network::kNetworkPeerAddress, networkAddress},
                                  {opentelemetry::semconv::network::kNetworkPeerPort, std::stoi(networkPort)}},
                                 spanOptions);
@@ -1814,22 +1815,22 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getClientGeoPose(std::string
   // check grpc input message size
   ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
   if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getClientGeoPose() rpc failed.");
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.mapPoseToGeoPose() rpc failed.");
     span->End();
-    throw xpcf::RemotingException("grpcIMapsManagerService","getClientGeoPose",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+    throw xpcf::RemotingException("grpcIMapsManagerService","mapPoseToGeoPose",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
   }
 
-  grpcRemoteStatus = m_grpcStub->getClientGeoPose(&context, reqIn, &respOut);
+  grpcRemoteStatus = m_grpcStub->mapPoseToGeoPose(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IMapsManager_grpcProxy::getClientGeoPose response received at " << to_simple_string(end) << std::endl;
+  std::cout << "====> IMapsManager_grpcProxy::mapPoseToGeoPose response received at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
   if (!grpcRemoteStatus.ok())  {
-    std::cout << "getClientGeoPose rpc failed." << std::endl;
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.getClientGeoPose() rpc failed.");
+    std::cout << "mapPoseToGeoPose rpc failed." << std::endl;
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapsManagerService.mapPoseToGeoPose() rpc failed.");
     span->End();
-    throw xpcf::RemotingException("grpcIMapsManagerService","getClientGeoPose",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+    throw xpcf::RemotingException("grpcIMapsManagerService","mapPoseToGeoPose",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
   }
 
   

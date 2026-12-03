@@ -549,7 +549,7 @@ message getMapGeoReferenceRequest
 {
 int32 grpcServerCompressionFormat  = 1;
 string accessToken = 2;
-string clientUUID = 3;
+string mapUUID = 3;
 bytes geoReference = 4;
 }
 
@@ -563,7 +563,7 @@ message isMapGeoReferencedRequest
 {
 int32 grpcServerCompressionFormat  = 1;
 string accessToken = 2;
-string clientUUID = 3;
+string mapUUID = 3;
 bool isGeoReferenced = 4;
 }
 

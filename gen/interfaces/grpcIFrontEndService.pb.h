@@ -5514,7 +5514,7 @@ class isMapGeoReferencedRequest final : public ::google::protobuf::Message
   // accessors -------------------------------------------------------
   enum : int {
     kAccessTokenFieldNumber = 2,
-    kClientUUIDFieldNumber = 3,
+    kMapUUIDFieldNumber = 3,
     kGrpcServerCompressionFormatFieldNumber = 1,
     kIsGeoReferencedFieldNumber = 4,
   };
@@ -5533,19 +5533,19 @@ class isMapGeoReferencedRequest final : public ::google::protobuf::Message
   ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
 
   public:
-  // string clientUUID = 3;
-  void clear_clientuuid() ;
-  const ::std::string& clientuuid() const;
+  // string mapUUID = 3;
+  void clear_mapuuid() ;
+  const ::std::string& mapuuid() const;
   template <typename Arg_ = const ::std::string&, typename... Args_>
-  void set_clientuuid(Arg_&& arg, Args_... args);
-  ::std::string* PROTOBUF_NONNULL mutable_clientuuid();
-  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_clientuuid();
-  void set_allocated_clientuuid(::std::string* PROTOBUF_NULLABLE value);
+  void set_mapuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_mapuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_mapuuid();
+  void set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value);
 
   private:
-  const ::std::string& _internal_clientuuid() const;
-  PROTOBUF_ALWAYS_INLINE void _internal_set_clientuuid(const ::std::string& value);
-  ::std::string* PROTOBUF_NONNULL _internal_mutable_clientuuid();
+  const ::std::string& _internal_mapuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_mapuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_mapuuid();
 
   public:
   // int32 grpcServerCompressionFormat = 1;
@@ -5573,7 +5573,7 @@ class isMapGeoReferencedRequest final : public ::google::protobuf::Message
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
   static const ::google::protobuf::internal::TcParseTable<2, 4,
-                                   0, 69,
+                                   0, 66,
                                    2>
       _table_;
 
@@ -5595,7 +5595,7 @@ class isMapGeoReferencedRequest final : public ::google::protobuf::Message
     ::google::protobuf::internal::HasBits<1> _has_bits_;
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr accesstoken_;
-    ::google::protobuf::internal::ArenaStringPtr clientuuid_;
+    ::google::protobuf::internal::ArenaStringPtr mapuuid_;
     ::int32_t grpcservercompressionformat_;
     bool isgeoreferenced_;
     PROTOBUF_TSAN_DECLARE_MEMBER
@@ -11282,7 +11282,7 @@ class getMapGeoReferenceRequest final : public ::google::protobuf::Message
   // accessors -------------------------------------------------------
   enum : int {
     kAccessTokenFieldNumber = 2,
-    kClientUUIDFieldNumber = 3,
+    kMapUUIDFieldNumber = 3,
     kGeoReferenceFieldNumber = 4,
     kGrpcServerCompressionFormatFieldNumber = 1,
   };
@@ -11301,19 +11301,19 @@ class getMapGeoReferenceRequest final : public ::google::protobuf::Message
   ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
 
   public:
-  // string clientUUID = 3;
-  void clear_clientuuid() ;
-  const ::std::string& clientuuid() const;
+  // string mapUUID = 3;
+  void clear_mapuuid() ;
+  const ::std::string& mapuuid() const;
   template <typename Arg_ = const ::std::string&, typename... Args_>
-  void set_clientuuid(Arg_&& arg, Args_... args);
-  ::std::string* PROTOBUF_NONNULL mutable_clientuuid();
-  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_clientuuid();
-  void set_allocated_clientuuid(::std::string* PROTOBUF_NULLABLE value);
+  void set_mapuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_mapuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_mapuuid();
+  void set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value);
 
   private:
-  const ::std::string& _internal_clientuuid() const;
-  PROTOBUF_ALWAYS_INLINE void _internal_set_clientuuid(const ::std::string& value);
-  ::std::string* PROTOBUF_NONNULL _internal_mutable_clientuuid();
+  const ::std::string& _internal_mapuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_mapuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_mapuuid();
 
   public:
   // bytes geoReference = 4;
@@ -11346,7 +11346,7 @@ class getMapGeoReferenceRequest final : public ::google::protobuf::Message
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
   static const ::google::protobuf::internal::TcParseTable<2, 4,
-                                   0, 69,
+                                   0, 66,
                                    2>
       _table_;
 
@@ -11368,7 +11368,7 @@ class getMapGeoReferenceRequest final : public ::google::protobuf::Message
     ::google::protobuf::internal::HasBits<1> _has_bits_;
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr accesstoken_;
-    ::google::protobuf::internal::ArenaStringPtr clientuuid_;
+    ::google::protobuf::internal::ArenaStringPtr mapuuid_;
     ::google::protobuf::internal::ArenaStringPtr georeference_;
     ::int32_t grpcservercompressionformat_;
     PROTOBUF_TSAN_DECLARE_MEMBER
@@ -30529,69 +30529,69 @@ inline void getMapGeoReferenceRequest::set_allocated_accesstoken(::std::string* 
   // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapGeoReferenceRequest.accessToken)
 }
 
-// string clientUUID = 3;
-inline void getMapGeoReferenceRequest::clear_clientuuid() {
+// string mapUUID = 3;
+inline void getMapGeoReferenceRequest::clear_mapuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.clientuuid_.ClearToEmpty();
+  _impl_.mapuuid_.ClearToEmpty();
   _impl_._has_bits_[0] &= ~0x00000002U;
 }
-inline const ::std::string& getMapGeoReferenceRequest::clientuuid() const
+inline const ::std::string& getMapGeoReferenceRequest::mapuuid() const
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapGeoReferenceRequest.clientUUID)
-  return _internal_clientuuid();
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
+  return _internal_mapuuid();
 }
 template <typename Arg_, typename... Args_>
-PROTOBUF_ALWAYS_INLINE void getMapGeoReferenceRequest::set_clientuuid(Arg_&& arg, Args_... args) {
+PROTOBUF_ALWAYS_INLINE void getMapGeoReferenceRequest::set_mapuuid(Arg_&& arg, Args_... args) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  _impl_.clientuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
-  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapGeoReferenceRequest.clientUUID)
+  _impl_.mapuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
 }
-inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::mutable_clientuuid()
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::mutable_mapuuid()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  ::std::string* _s = _internal_mutable_clientuuid();
-  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getMapGeoReferenceRequest.clientUUID)
+  ::std::string* _s = _internal_mutable_mapuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
   return _s;
 }
-inline const ::std::string& getMapGeoReferenceRequest::_internal_clientuuid() const {
+inline const ::std::string& getMapGeoReferenceRequest::_internal_mapuuid() const {
   ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.clientuuid_.Get();
+  return _impl_.mapuuid_.Get();
 }
-inline void getMapGeoReferenceRequest::_internal_set_clientuuid(const ::std::string& value) {
+inline void getMapGeoReferenceRequest::_internal_set_mapuuid(const ::std::string& value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  _impl_.clientuuid_.Set(value, GetArena());
+  _impl_.mapuuid_.Set(value, GetArena());
 }
-inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::_internal_mutable_clientuuid() {
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::_internal_mutable_mapuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  return _impl_.clientuuid_.Mutable( GetArena());
+  return _impl_.mapuuid_.Mutable( GetArena());
 }
-inline ::std::string* PROTOBUF_NULLABLE getMapGeoReferenceRequest::release_clientuuid() {
+inline ::std::string* PROTOBUF_NULLABLE getMapGeoReferenceRequest::release_mapuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getMapGeoReferenceRequest.clientUUID)
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
   if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
     return nullptr;
   }
   _impl_._has_bits_[0] &= ~0x00000002U;
-  auto* released = _impl_.clientuuid_.Release();
+  auto* released = _impl_.mapuuid_.Release();
   if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
-    _impl_.clientuuid_.Set("", GetArena());
+    _impl_.mapuuid_.Set("", GetArena());
   }
   return released;
 }
-inline void getMapGeoReferenceRequest::set_allocated_clientuuid(::std::string* PROTOBUF_NULLABLE value) {
+inline void getMapGeoReferenceRequest::set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (value != nullptr) {
     _impl_._has_bits_[0] |= 0x00000002U;
   } else {
     _impl_._has_bits_[0] &= ~0x00000002U;
   }
-  _impl_.clientuuid_.SetAllocated(value, GetArena());
-  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.clientuuid_.IsDefault()) {
-    _impl_.clientuuid_.Set("", GetArena());
+  _impl_.mapuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.mapuuid_.IsDefault()) {
+    _impl_.mapuuid_.Set("", GetArena());
   }
-  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapGeoReferenceRequest.clientUUID)
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
 }
 
 // bytes geoReference = 4;
@@ -30845,69 +30845,69 @@ inline void isMapGeoReferencedRequest::set_allocated_accesstoken(::std::string* 
   // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.isMapGeoReferencedRequest.accessToken)
 }
 
-// string clientUUID = 3;
-inline void isMapGeoReferencedRequest::clear_clientuuid() {
+// string mapUUID = 3;
+inline void isMapGeoReferencedRequest::clear_mapuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.clientuuid_.ClearToEmpty();
+  _impl_.mapuuid_.ClearToEmpty();
   _impl_._has_bits_[0] &= ~0x00000002U;
 }
-inline const ::std::string& isMapGeoReferencedRequest::clientuuid() const
+inline const ::std::string& isMapGeoReferencedRequest::mapuuid() const
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  // @@protoc_insertion_point(field_get:grpcIFrontEnd.isMapGeoReferencedRequest.clientUUID)
-  return _internal_clientuuid();
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
+  return _internal_mapuuid();
 }
 template <typename Arg_, typename... Args_>
-PROTOBUF_ALWAYS_INLINE void isMapGeoReferencedRequest::set_clientuuid(Arg_&& arg, Args_... args) {
+PROTOBUF_ALWAYS_INLINE void isMapGeoReferencedRequest::set_mapuuid(Arg_&& arg, Args_... args) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  _impl_.clientuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
-  // @@protoc_insertion_point(field_set:grpcIFrontEnd.isMapGeoReferencedRequest.clientUUID)
+  _impl_.mapuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
 }
-inline ::std::string* PROTOBUF_NONNULL isMapGeoReferencedRequest::mutable_clientuuid()
+inline ::std::string* PROTOBUF_NONNULL isMapGeoReferencedRequest::mutable_mapuuid()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  ::std::string* _s = _internal_mutable_clientuuid();
-  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.isMapGeoReferencedRequest.clientUUID)
+  ::std::string* _s = _internal_mutable_mapuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
   return _s;
 }
-inline const ::std::string& isMapGeoReferencedRequest::_internal_clientuuid() const {
+inline const ::std::string& isMapGeoReferencedRequest::_internal_mapuuid() const {
   ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.clientuuid_.Get();
+  return _impl_.mapuuid_.Get();
 }
-inline void isMapGeoReferencedRequest::_internal_set_clientuuid(const ::std::string& value) {
+inline void isMapGeoReferencedRequest::_internal_set_mapuuid(const ::std::string& value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  _impl_.clientuuid_.Set(value, GetArena());
+  _impl_.mapuuid_.Set(value, GetArena());
 }
-inline ::std::string* PROTOBUF_NONNULL isMapGeoReferencedRequest::_internal_mutable_clientuuid() {
+inline ::std::string* PROTOBUF_NONNULL isMapGeoReferencedRequest::_internal_mutable_mapuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  return _impl_.clientuuid_.Mutable( GetArena());
+  return _impl_.mapuuid_.Mutable( GetArena());
 }
-inline ::std::string* PROTOBUF_NULLABLE isMapGeoReferencedRequest::release_clientuuid() {
+inline ::std::string* PROTOBUF_NULLABLE isMapGeoReferencedRequest::release_mapuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  // @@protoc_insertion_point(field_release:grpcIFrontEnd.isMapGeoReferencedRequest.clientUUID)
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
   if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
     return nullptr;
   }
   _impl_._has_bits_[0] &= ~0x00000002U;
-  auto* released = _impl_.clientuuid_.Release();
+  auto* released = _impl_.mapuuid_.Release();
   if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
-    _impl_.clientuuid_.Set("", GetArena());
+    _impl_.mapuuid_.Set("", GetArena());
   }
   return released;
 }
-inline void isMapGeoReferencedRequest::set_allocated_clientuuid(::std::string* PROTOBUF_NULLABLE value) {
+inline void isMapGeoReferencedRequest::set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (value != nullptr) {
     _impl_._has_bits_[0] |= 0x00000002U;
   } else {
     _impl_._has_bits_[0] &= ~0x00000002U;
   }
-  _impl_.clientuuid_.SetAllocated(value, GetArena());
-  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.clientuuid_.IsDefault()) {
-    _impl_.clientuuid_.Set("", GetArena());
+  _impl_.mapuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.mapuuid_.IsDefault()) {
+    _impl_.mapuuid_.Set("", GetArena());
   }
-  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.isMapGeoReferencedRequest.clientUUID)
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
 }
 
 // bool isGeoReferenced = 4;

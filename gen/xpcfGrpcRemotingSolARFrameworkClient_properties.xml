@@ -200,7 +200,7 @@
         <value>method|setMapGeoReference|none|none</value>
         <value>method|getMapGeoReference|none|none</value>
         <value>method|isMapGeoReferenced|none|none</value>
-        <value>method|getClientGeoPose|none|none</value>
+        <value>method|mapPoseToGeoPose|none|none</value>
       </property>
     </configure>
     <configure component="IServiceManager_grpcProxy">

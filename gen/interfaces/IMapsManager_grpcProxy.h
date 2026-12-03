@@ -43,9 +43,9 @@ class IMapsManager_grpcProxy:  public org::bcom::xpcf::ConfigurableBase, virtual
     SolAR::FrameworkReturnCode exportMapToFormat(std::string const& mapUUID, SolAR::api::service::MapExportImportFormat const& exportFormat, std::vector<unsigned char>& compressedZipExport)     const     override;
     SolAR::FrameworkReturnCode importMapFromFormat(std::string const& mapUUID, SolAR::api::service::MapExportImportFormat const& importFormat, std::vector<unsigned char> const& compressedZipImport)     const     override;
     SolAR::FrameworkReturnCode setMapGeoReference(std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference> const& geoReference)     override;
-    SolAR::FrameworkReturnCode getMapGeoReference(std::string const& clientUUID, SRef<SolAR::datastructure::GeoReference>& geoReference)     const     override;
-    SolAR::FrameworkReturnCode isMapGeoReferenced(std::string const& clientUUID, bool isGeoReferenced)     const     override;
-    SolAR::FrameworkReturnCode getClientGeoPose(std::string const& clientUUID, SolAR::datastructure::GeoPose& geoPose)     const     override;
+    SolAR::FrameworkReturnCode getMapGeoReference(std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference>& geoReference)     const     override;
+    SolAR::FrameworkReturnCode isMapGeoReferenced(std::string const& mapUUID, bool isGeoReferenced)     const     override;
+    SolAR::FrameworkReturnCode mapPoseToGeoPose(std::string const& mapUUID, SolAR::datastructure::Transform3Df const& mapPose, SolAR::datastructure::GeoPose& geoPose)     const     override;
 
 
   private:

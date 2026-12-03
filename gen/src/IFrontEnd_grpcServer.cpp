@@ -2249,9 +2249,9 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getMapGeoReference request received at " << to_simple_string(start) << std::endl;
   #endif
   std::string accessToken = request->accesstoken();
-  std::string clientUUID = request->clientuuid();
+  std::string mapUUID = request->mapuuid();
   SRef<SolAR::datastructure::GeoReference> geoReference = xpcf::deserialize<SRef<SolAR::datastructure::GeoReference>>(request->georeference());
-  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->getMapGeoReference(accessToken, clientUUID, geoReference);
+  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->getMapGeoReference(accessToken, mapUUID, geoReference);
   response->set_georeference(xpcf::serialize<SRef<SolAR::datastructure::GeoReference>>(geoReference));
   response->set_xpcfgrpcreturnvalue(static_cast<int32_t>(returnValue));
   #ifdef ENABLE_SERVER_TIMERS
@@ -2305,9 +2305,9 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::isMapGeoReferenced request received at " << to_simple_string(start) << std::endl;
   #endif
   std::string accessToken = request->accesstoken();
-  std::string clientUUID = request->clientuuid();
+  std::string mapUUID = request->mapuuid();
   bool isGeoReferenced = request->isgeoreferenced();
-  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->isMapGeoReferenced(accessToken, clientUUID, isGeoReferenced);
+  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->isMapGeoReferenced(accessToken, mapUUID, isGeoReferenced);
   response->set_xpcfgrpcreturnvalue(static_cast<int32_t>(returnValue));
   #ifdef ENABLE_SERVER_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();

@@ -289,7 +289,7 @@ sint32 xpcfGrpcReturnValue = 1;
 message getMapGeoReferenceRequest
 {
 int32 grpcServerCompressionFormat  = 1;
-string clientUUID = 2;
+string mapUUID = 2;
 bytes geoReference = 3;
 }
 
@@ -302,7 +302,7 @@ sint32 xpcfGrpcReturnValue = 2;
 message isMapGeoReferencedRequest
 {
 int32 grpcServerCompressionFormat  = 1;
-string clientUUID = 2;
+string mapUUID = 2;
 bool isGeoReferenced = 3;
 }
 
@@ -311,14 +311,15 @@ message isMapGeoReferencedResponse
 sint32 xpcfGrpcReturnValue = 1;
 }
 
-message getClientGeoPoseRequest
+message mapPoseToGeoPoseRequest
 {
 int32 grpcServerCompressionFormat  = 1;
-string clientUUID = 2;
-bytes geoPose = 3;
+string mapUUID = 2;
+bytes mapPose = 3;
+bytes geoPose = 4;
 }
 
-message getClientGeoPoseResponse
+message mapPoseToGeoPoseResponse
 {
 bytes geoPose = 1;
 sint32 xpcfGrpcReturnValue = 2;
@@ -348,6 +349,6 @@ rpc importMapFromFormat(importMapFromFormatRequest) returns(importMapFromFormatR
 rpc setMapGeoReference(setMapGeoReferenceRequest) returns(setMapGeoReferenceResponse) {}
 rpc getMapGeoReference(getMapGeoReferenceRequest) returns(getMapGeoReferenceResponse) {}
 rpc isMapGeoReferenced(isMapGeoReferencedRequest) returns(isMapGeoReferencedResponse) {}
-rpc getClientGeoPose(getClientGeoPoseRequest) returns(getClientGeoPoseResponse) {}
+rpc mapPoseToGeoPose(mapPoseToGeoPoseRequest) returns(mapPoseToGeoPoseResponse) {}
 }
 

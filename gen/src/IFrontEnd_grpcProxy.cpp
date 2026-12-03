@@ -2842,7 +2842,7 @@ SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::setMapGeoReference(std::string 
 }
 
 
-SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::getMapGeoReference(std::string const& accessToken, std::string const& clientUUID, SRef<SolAR::datastructure::GeoReference>& geoReference) const
+SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::getMapGeoReference(std::string const& accessToken, std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference>& geoReference) const
 {
   ::grpc::ClientContext context;
   ::grpcIFrontEnd::getMapGeoReferenceRequest reqIn;
@@ -2853,7 +2853,7 @@ SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::getMapGeoReference(std::string 
   reqIn.set_grpcservercompressionformat (static_cast<int32_t>(serverCompressionType));
   #endif
   reqIn.set_accesstoken(accessToken);
-  reqIn.set_clientuuid(clientUUID);
+  reqIn.set_mapuuid(mapUUID);
   reqIn.set_georeference(xpcf::serialize<SRef<SolAR::datastructure::GeoReference>>(geoReference));
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
@@ -2916,7 +2916,7 @@ SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::getMapGeoReference(std::string 
 }
 
 
-SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::isMapGeoReferenced(std::string const& accessToken, std::string const& clientUUID, bool isGeoReferenced) const
+SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::isMapGeoReferenced(std::string const& accessToken, std::string const& mapUUID, bool isGeoReferenced) const
 {
   ::grpc::ClientContext context;
   ::grpcIFrontEnd::isMapGeoReferencedRequest reqIn;
@@ -2927,7 +2927,7 @@ SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::isMapGeoReferenced(std::string 
   reqIn.set_grpcservercompressionformat (static_cast<int32_t>(serverCompressionType));
   #endif
   reqIn.set_accesstoken(accessToken);
-  reqIn.set_clientuuid(clientUUID);
+  reqIn.set_mapuuid(mapUUID);
   reqIn.set_isgeoreferenced(isGeoReferenced);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
