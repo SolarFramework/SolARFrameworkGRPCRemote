@@ -5618,11 +5618,12 @@ class getMapInfoResponse final : public ::google::protobuf::Message
   enum : int {
     kVersionFieldNumber = 1,
     kMapProcessingHistoryFieldNumber = 6,
+    kGeoReferenceFieldNumber = 7,
     kGlobalDescriptorTypeFieldNumber = 2,
     kDescriptorTypeFieldNumber = 3,
     kDataSizeFieldNumber = 4,
     kAreImageSavedFieldNumber = 5,
-    kXpcfGrpcReturnValueFieldNumber = 7,
+    kXpcfGrpcReturnValueFieldNumber = 8,
   };
   // string version = 1;
   void clear_version() ;
@@ -5652,6 +5653,21 @@ class getMapInfoResponse final : public ::google::protobuf::Message
   const ::std::string& _internal_mapprocessinghistory() const;
   PROTOBUF_ALWAYS_INLINE void _internal_set_mapprocessinghistory(const ::std::string& value);
   ::std::string* PROTOBUF_NONNULL _internal_mutable_mapprocessinghistory();
+
+  public:
+  // bytes geoReference = 7;
+  void clear_georeference() ;
+  const ::std::string& georeference() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_georeference(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_georeference();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_georeference();
+  void set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_georeference() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_georeference(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_georeference();
 
   public:
   // sint32 globalDescriptorType = 2;
@@ -5694,7 +5710,7 @@ class getMapInfoResponse final : public ::google::protobuf::Message
   void _internal_set_areimagesaved(bool value);
 
   public:
-  // sint32 xpcfGrpcReturnValue = 7;
+  // sint32 xpcfGrpcReturnValue = 8;
   void clear_xpcfgrpcreturnvalue() ;
   ::int32_t xpcfgrpcreturnvalue() const;
   void set_xpcfgrpcreturnvalue(::int32_t value);
@@ -5708,8 +5724,8 @@ class getMapInfoResponse final : public ::google::protobuf::Message
  private:
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
-  static const ::google::protobuf::internal::TcParseTable<3, 7,
-                                   0, 51,
+  static const ::google::protobuf::internal::TcParseTable<3, 8,
+                                   0, 59,
                                    2>
       _table_;
 
@@ -5732,6 +5748,7 @@ class getMapInfoResponse final : public ::google::protobuf::Message
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr version_;
     ::google::protobuf::internal::ArenaStringPtr mapprocessinghistory_;
+    ::google::protobuf::internal::ArenaStringPtr georeference_;
     ::int32_t globaldescriptortype_;
     ::int32_t descriptortype_;
     ::uint32_t datasize_;
@@ -5892,6 +5909,7 @@ class getMapInfoRequest final : public ::google::protobuf::Message
     kMapUUIDFieldNumber = 2,
     kVersionFieldNumber = 3,
     kMapProcessingHistoryFieldNumber = 8,
+    kGeoReferenceFieldNumber = 9,
     kGrpcServerCompressionFormatFieldNumber = 1,
     kGlobalDescriptorTypeFieldNumber = 4,
     kDescriptorTypeFieldNumber = 5,
@@ -5941,6 +5959,21 @@ class getMapInfoRequest final : public ::google::protobuf::Message
   const ::std::string& _internal_mapprocessinghistory() const;
   PROTOBUF_ALWAYS_INLINE void _internal_set_mapprocessinghistory(const ::std::string& value);
   ::std::string* PROTOBUF_NONNULL _internal_mutable_mapprocessinghistory();
+
+  public:
+  // bytes geoReference = 9;
+  void clear_georeference() ;
+  const ::std::string& georeference() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_georeference(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_georeference();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_georeference();
+  void set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_georeference() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_georeference(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_georeference();
 
   public:
   // int32 grpcServerCompressionFormat = 1;
@@ -5997,7 +6030,7 @@ class getMapInfoRequest final : public ::google::protobuf::Message
  private:
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
-  static const ::google::protobuf::internal::TcParseTable<3, 8,
+  static const ::google::protobuf::internal::TcParseTable<4, 9,
                                    0, 65,
                                    2>
       _table_;
@@ -6022,6 +6055,7 @@ class getMapInfoRequest final : public ::google::protobuf::Message
     ::google::protobuf::internal::ArenaStringPtr mapuuid_;
     ::google::protobuf::internal::ArenaStringPtr version_;
     ::google::protobuf::internal::ArenaStringPtr mapprocessinghistory_;
+    ::google::protobuf::internal::ArenaStringPtr georeference_;
     ::int32_t grpcservercompressionformat_;
     ::int32_t globaldescriptortype_;
     ::int32_t descriptortype_;
@@ -12220,7 +12254,7 @@ inline void getPointCloudRequestResponse::_internal_set_xpcfgrpcreturnvalue(::in
 inline void getMapInfoRequest::clear_grpcservercompressionformat() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.grpcservercompressionformat_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000008U;
+  _impl_._has_bits_[0] &= ~0x00000010U;
 }
 inline ::int32_t getMapInfoRequest::grpcservercompressionformat() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoRequest.grpcServerCompressionFormat)
@@ -12228,7 +12262,7 @@ inline ::int32_t getMapInfoRequest::grpcservercompressionformat() const {
 }
 inline void getMapInfoRequest::set_grpcservercompressionformat(::int32_t value) {
   _internal_set_grpcservercompressionformat(value);
-  _impl_._has_bits_[0] |= 0x00000008U;
+  _impl_._has_bits_[0] |= 0x00000010U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoRequest.grpcServerCompressionFormat)
 }
 inline ::int32_t getMapInfoRequest::_internal_grpcservercompressionformat() const {
@@ -12374,7 +12408,7 @@ inline void getMapInfoRequest::set_allocated_version(::std::string* PROTOBUF_NUL
 inline void getMapInfoRequest::clear_globaldescriptortype() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.globaldescriptortype_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000010U;
+  _impl_._has_bits_[0] &= ~0x00000020U;
 }
 inline ::int32_t getMapInfoRequest::globaldescriptortype() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoRequest.globalDescriptorType)
@@ -12382,7 +12416,7 @@ inline ::int32_t getMapInfoRequest::globaldescriptortype() const {
 }
 inline void getMapInfoRequest::set_globaldescriptortype(::int32_t value) {
   _internal_set_globaldescriptortype(value);
-  _impl_._has_bits_[0] |= 0x00000010U;
+  _impl_._has_bits_[0] |= 0x00000020U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoRequest.globalDescriptorType)
 }
 inline ::int32_t getMapInfoRequest::_internal_globaldescriptortype() const {
@@ -12398,7 +12432,7 @@ inline void getMapInfoRequest::_internal_set_globaldescriptortype(::int32_t valu
 inline void getMapInfoRequest::clear_descriptortype() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.descriptortype_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000020U;
+  _impl_._has_bits_[0] &= ~0x00000040U;
 }
 inline ::int32_t getMapInfoRequest::descriptortype() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoRequest.descriptorType)
@@ -12406,7 +12440,7 @@ inline ::int32_t getMapInfoRequest::descriptortype() const {
 }
 inline void getMapInfoRequest::set_descriptortype(::int32_t value) {
   _internal_set_descriptortype(value);
-  _impl_._has_bits_[0] |= 0x00000020U;
+  _impl_._has_bits_[0] |= 0x00000040U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoRequest.descriptorType)
 }
 inline ::int32_t getMapInfoRequest::_internal_descriptortype() const {
@@ -12422,7 +12456,7 @@ inline void getMapInfoRequest::_internal_set_descriptortype(::int32_t value) {
 inline void getMapInfoRequest::clear_datasize() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.datasize_ = 0u;
-  _impl_._has_bits_[0] &= ~0x00000040U;
+  _impl_._has_bits_[0] &= ~0x00000080U;
 }
 inline ::uint32_t getMapInfoRequest::datasize() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoRequest.dataSize)
@@ -12430,7 +12464,7 @@ inline ::uint32_t getMapInfoRequest::datasize() const {
 }
 inline void getMapInfoRequest::set_datasize(::uint32_t value) {
   _internal_set_datasize(value);
-  _impl_._has_bits_[0] |= 0x00000040U;
+  _impl_._has_bits_[0] |= 0x00000080U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoRequest.dataSize)
 }
 inline ::uint32_t getMapInfoRequest::_internal_datasize() const {
@@ -12446,7 +12480,7 @@ inline void getMapInfoRequest::_internal_set_datasize(::uint32_t value) {
 inline void getMapInfoRequest::clear_areimagesaved() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.areimagesaved_ = false;
-  _impl_._has_bits_[0] &= ~0x00000080U;
+  _impl_._has_bits_[0] &= ~0x00000100U;
 }
 inline bool getMapInfoRequest::areimagesaved() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoRequest.areImageSaved)
@@ -12454,7 +12488,7 @@ inline bool getMapInfoRequest::areimagesaved() const {
 }
 inline void getMapInfoRequest::set_areimagesaved(bool value) {
   _internal_set_areimagesaved(value);
-  _impl_._has_bits_[0] |= 0x00000080U;
+  _impl_._has_bits_[0] |= 0x00000100U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoRequest.areImageSaved)
 }
 inline bool getMapInfoRequest::_internal_areimagesaved() const {
@@ -12531,6 +12565,71 @@ inline void getMapInfoRequest::set_allocated_mapprocessinghistory(::std::string*
   // @@protoc_insertion_point(field_set_allocated:grpcIMapsManager.getMapInfoRequest.mapProcessingHistory)
 }
 
+// bytes geoReference = 9;
+inline void getMapInfoRequest::clear_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.georeference_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000008U;
+}
+inline const ::std::string& getMapInfoRequest::georeference() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoRequest.geoReference)
+  return _internal_georeference();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getMapInfoRequest::set_georeference(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  _impl_.georeference_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoRequest.geoReference)
+}
+inline ::std::string* PROTOBUF_NONNULL getMapInfoRequest::mutable_georeference()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_georeference();
+  // @@protoc_insertion_point(field_mutable:grpcIMapsManager.getMapInfoRequest.geoReference)
+  return _s;
+}
+inline const ::std::string& getMapInfoRequest::_internal_georeference() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.georeference_.Get();
+}
+inline void getMapInfoRequest::_internal_set_georeference(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  _impl_.georeference_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getMapInfoRequest::_internal_mutable_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  return _impl_.georeference_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getMapInfoRequest::release_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIMapsManager.getMapInfoRequest.geoReference)
+  if ((_impl_._has_bits_[0] & 0x00000008U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000008U;
+  auto* released = _impl_.georeference_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getMapInfoRequest::set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000008U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000008U;
+  }
+  _impl_.georeference_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.georeference_.IsDefault()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIMapsManager.getMapInfoRequest.geoReference)
+}
+
 // -------------------------------------------------------------------
 
 // getMapInfoResponse
@@ -12604,7 +12703,7 @@ inline void getMapInfoResponse::set_allocated_version(::std::string* PROTOBUF_NU
 inline void getMapInfoResponse::clear_globaldescriptortype() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.globaldescriptortype_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000004U;
+  _impl_._has_bits_[0] &= ~0x00000008U;
 }
 inline ::int32_t getMapInfoResponse::globaldescriptortype() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoResponse.globalDescriptorType)
@@ -12612,7 +12711,7 @@ inline ::int32_t getMapInfoResponse::globaldescriptortype() const {
 }
 inline void getMapInfoResponse::set_globaldescriptortype(::int32_t value) {
   _internal_set_globaldescriptortype(value);
-  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_._has_bits_[0] |= 0x00000008U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoResponse.globalDescriptorType)
 }
 inline ::int32_t getMapInfoResponse::_internal_globaldescriptortype() const {
@@ -12628,7 +12727,7 @@ inline void getMapInfoResponse::_internal_set_globaldescriptortype(::int32_t val
 inline void getMapInfoResponse::clear_descriptortype() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.descriptortype_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000008U;
+  _impl_._has_bits_[0] &= ~0x00000010U;
 }
 inline ::int32_t getMapInfoResponse::descriptortype() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoResponse.descriptorType)
@@ -12636,7 +12735,7 @@ inline ::int32_t getMapInfoResponse::descriptortype() const {
 }
 inline void getMapInfoResponse::set_descriptortype(::int32_t value) {
   _internal_set_descriptortype(value);
-  _impl_._has_bits_[0] |= 0x00000008U;
+  _impl_._has_bits_[0] |= 0x00000010U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoResponse.descriptorType)
 }
 inline ::int32_t getMapInfoResponse::_internal_descriptortype() const {
@@ -12652,7 +12751,7 @@ inline void getMapInfoResponse::_internal_set_descriptortype(::int32_t value) {
 inline void getMapInfoResponse::clear_datasize() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.datasize_ = 0u;
-  _impl_._has_bits_[0] &= ~0x00000010U;
+  _impl_._has_bits_[0] &= ~0x00000020U;
 }
 inline ::uint32_t getMapInfoResponse::datasize() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoResponse.dataSize)
@@ -12660,7 +12759,7 @@ inline ::uint32_t getMapInfoResponse::datasize() const {
 }
 inline void getMapInfoResponse::set_datasize(::uint32_t value) {
   _internal_set_datasize(value);
-  _impl_._has_bits_[0] |= 0x00000010U;
+  _impl_._has_bits_[0] |= 0x00000020U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoResponse.dataSize)
 }
 inline ::uint32_t getMapInfoResponse::_internal_datasize() const {
@@ -12676,7 +12775,7 @@ inline void getMapInfoResponse::_internal_set_datasize(::uint32_t value) {
 inline void getMapInfoResponse::clear_areimagesaved() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.areimagesaved_ = false;
-  _impl_._has_bits_[0] &= ~0x00000020U;
+  _impl_._has_bits_[0] &= ~0x00000040U;
 }
 inline bool getMapInfoResponse::areimagesaved() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoResponse.areImageSaved)
@@ -12684,7 +12783,7 @@ inline bool getMapInfoResponse::areimagesaved() const {
 }
 inline void getMapInfoResponse::set_areimagesaved(bool value) {
   _internal_set_areimagesaved(value);
-  _impl_._has_bits_[0] |= 0x00000020U;
+  _impl_._has_bits_[0] |= 0x00000040U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoResponse.areImageSaved)
 }
 inline bool getMapInfoResponse::_internal_areimagesaved() const {
@@ -12761,11 +12860,76 @@ inline void getMapInfoResponse::set_allocated_mapprocessinghistory(::std::string
   // @@protoc_insertion_point(field_set_allocated:grpcIMapsManager.getMapInfoResponse.mapProcessingHistory)
 }
 
-// sint32 xpcfGrpcReturnValue = 7;
+// bytes geoReference = 7;
+inline void getMapInfoResponse::clear_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.georeference_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline const ::std::string& getMapInfoResponse::georeference() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoResponse.geoReference)
+  return _internal_georeference();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getMapInfoResponse::set_georeference(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.georeference_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoResponse.geoReference)
+}
+inline ::std::string* PROTOBUF_NONNULL getMapInfoResponse::mutable_georeference()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_georeference();
+  // @@protoc_insertion_point(field_mutable:grpcIMapsManager.getMapInfoResponse.geoReference)
+  return _s;
+}
+inline const ::std::string& getMapInfoResponse::_internal_georeference() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.georeference_.Get();
+}
+inline void getMapInfoResponse::_internal_set_georeference(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.georeference_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getMapInfoResponse::_internal_mutable_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  return _impl_.georeference_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getMapInfoResponse::release_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIMapsManager.getMapInfoResponse.geoReference)
+  if ((_impl_._has_bits_[0] & 0x00000004U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000004U;
+  auto* released = _impl_.georeference_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getMapInfoResponse::set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000004U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000004U;
+  }
+  _impl_.georeference_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.georeference_.IsDefault()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIMapsManager.getMapInfoResponse.geoReference)
+}
+
+// sint32 xpcfGrpcReturnValue = 8;
 inline void getMapInfoResponse::clear_xpcfgrpcreturnvalue() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.xpcfgrpcreturnvalue_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000040U;
+  _impl_._has_bits_[0] &= ~0x00000080U;
 }
 inline ::int32_t getMapInfoResponse::xpcfgrpcreturnvalue() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.getMapInfoResponse.xpcfGrpcReturnValue)
@@ -12773,7 +12937,7 @@ inline ::int32_t getMapInfoResponse::xpcfgrpcreturnvalue() const {
 }
 inline void getMapInfoResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
   _internal_set_xpcfgrpcreturnvalue(value);
-  _impl_._has_bits_[0] |= 0x00000040U;
+  _impl_._has_bits_[0] |= 0x00000080U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.getMapInfoResponse.xpcfGrpcReturnValue)
 }
 inline ::int32_t getMapInfoResponse::_internal_xpcfgrpcreturnvalue() const {

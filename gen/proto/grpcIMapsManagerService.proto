@@ -111,6 +111,7 @@ sint32 descriptorType = 5;
 uint32 dataSize = 6;
 bool areImageSaved = 7;
 bytes mapProcessingHistory = 8;
+bytes geoReference = 9;
 }
 
 message getMapInfoResponse
@@ -121,7 +122,8 @@ sint32 descriptorType = 3;
 uint32 dataSize = 4;
 bool areImageSaved = 5;
 bytes mapProcessingHistory = 6;
-sint32 xpcfGrpcReturnValue = 7;
+bytes geoReference = 7;
+sint32 xpcfGrpcReturnValue = 8;
 }
 
 message backupMapRequest

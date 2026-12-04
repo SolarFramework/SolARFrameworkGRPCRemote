@@ -658,7 +658,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getPointCloudRequest(std::st
 }
 
 
-SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapInfo(std::string const& mapUUID, std::string& version, SolAR::datastructure::GlobalDescriptorType& globalDescriptorType, SolAR::datastructure::DescriptorType& descriptorType, uint32_t& dataSize, bool& areImageSaved, std::vector<SolAR::datastructure::MapProcessingStep>& mapProcessingHistory) const
+SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapInfo(std::string const& mapUUID, std::string& version, SolAR::datastructure::GlobalDescriptorType& globalDescriptorType, SolAR::datastructure::DescriptorType& descriptorType, uint32_t& dataSize, bool& areImageSaved, std::vector<SolAR::datastructure::MapProcessingStep>& mapProcessingHistory, SRef<SolAR::datastructure::GeoReference>& geoReference) const
 {
   ::grpc::ClientContext context;
   ::grpcIMapsManager::getMapInfoRequest reqIn;
@@ -675,6 +675,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapInfo(std::string const
   reqIn.set_datasize(dataSize);
   reqIn.set_areimagesaved(areImageSaved);
   reqIn.set_mapprocessinghistory(xpcf::serialize<std::vector<SolAR::datastructure::MapProcessingStep>>(mapProcessingHistory));
+  reqIn.set_georeference(xpcf::serialize<SRef<SolAR::datastructure::GeoReference>>(geoReference));
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMapsManager_grpcProxy::getMapInfo request sent at " << to_simple_string(start) << std::endl;
@@ -737,6 +738,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapInfo(std::string const
   dataSize = respOut.datasize();
   areImageSaved = respOut.areimagesaved();
   mapProcessingHistory = xpcf::deserialize<std::vector<SolAR::datastructure::MapProcessingStep>>(respOut.mapprocessinghistory());
+  geoReference = xpcf::deserialize<SRef<SolAR::datastructure::GeoReference>>(respOut.georeference());
   return static_cast<SolAR::FrameworkReturnCode>(respOut.xpcfgrpcreturnvalue());
 }
 
