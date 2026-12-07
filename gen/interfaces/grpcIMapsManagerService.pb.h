@@ -2528,9 +2528,20 @@ class isMapGeoReferencedResponse final : public ::google::protobuf::Message
 
   // accessors -------------------------------------------------------
   enum : int {
-    kXpcfGrpcReturnValueFieldNumber = 1,
+    kIsGeoReferencedFieldNumber = 1,
+    kXpcfGrpcReturnValueFieldNumber = 2,
   };
-  // sint32 xpcfGrpcReturnValue = 1;
+  // bool isGeoReferenced = 1;
+  void clear_isgeoreferenced() ;
+  bool isgeoreferenced() const;
+  void set_isgeoreferenced(bool value);
+
+  private:
+  bool _internal_isgeoreferenced() const;
+  void _internal_set_isgeoreferenced(bool value);
+
+  public:
+  // sint32 xpcfGrpcReturnValue = 2;
   void clear_xpcfgrpcreturnvalue() ;
   ::int32_t xpcfgrpcreturnvalue() const;
   void set_xpcfgrpcreturnvalue(::int32_t value);
@@ -2544,7 +2555,7 @@ class isMapGeoReferencedResponse final : public ::google::protobuf::Message
  private:
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
-  static const ::google::protobuf::internal::TcParseTable<0, 1,
+  static const ::google::protobuf::internal::TcParseTable<1, 2,
                                    0, 0,
                                    2>
       _table_;
@@ -2566,6 +2577,7 @@ class isMapGeoReferencedResponse final : public ::google::protobuf::Message
         const isMapGeoReferencedResponse& from_msg);
     ::google::protobuf::internal::HasBits<1> _has_bits_;
     ::google::protobuf::internal::CachedSize _cached_size_;
+    bool isgeoreferenced_;
     ::int32_t xpcfgrpcreturnvalue_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
@@ -16190,11 +16202,35 @@ inline void isMapGeoReferencedRequest::_internal_set_isgeoreferenced(bool value)
 
 // isMapGeoReferencedResponse
 
-// sint32 xpcfGrpcReturnValue = 1;
+// bool isGeoReferenced = 1;
+inline void isMapGeoReferencedResponse::clear_isgeoreferenced() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.isgeoreferenced_ = false;
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline bool isMapGeoReferencedResponse::isgeoreferenced() const {
+  // @@protoc_insertion_point(field_get:grpcIMapsManager.isMapGeoReferencedResponse.isGeoReferenced)
+  return _internal_isgeoreferenced();
+}
+inline void isMapGeoReferencedResponse::set_isgeoreferenced(bool value) {
+  _internal_set_isgeoreferenced(value);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  // @@protoc_insertion_point(field_set:grpcIMapsManager.isMapGeoReferencedResponse.isGeoReferenced)
+}
+inline bool isMapGeoReferencedResponse::_internal_isgeoreferenced() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.isgeoreferenced_;
+}
+inline void isMapGeoReferencedResponse::_internal_set_isgeoreferenced(bool value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.isgeoreferenced_ = value;
+}
+
+// sint32 xpcfGrpcReturnValue = 2;
 inline void isMapGeoReferencedResponse::clear_xpcfgrpcreturnvalue() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.xpcfgrpcreturnvalue_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000001U;
+  _impl_._has_bits_[0] &= ~0x00000002U;
 }
 inline ::int32_t isMapGeoReferencedResponse::xpcfgrpcreturnvalue() const {
   // @@protoc_insertion_point(field_get:grpcIMapsManager.isMapGeoReferencedResponse.xpcfGrpcReturnValue)
@@ -16202,7 +16238,7 @@ inline ::int32_t isMapGeoReferencedResponse::xpcfgrpcreturnvalue() const {
 }
 inline void isMapGeoReferencedResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
   _internal_set_xpcfgrpcreturnvalue(value);
-  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_._has_bits_[0] |= 0x00000002U;
   // @@protoc_insertion_point(field_set:grpcIMapsManager.isMapGeoReferencedResponse.xpcfGrpcReturnValue)
 }
 inline ::int32_t isMapGeoReferencedResponse::_internal_xpcfgrpcreturnvalue() const {

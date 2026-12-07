@@ -2310,6 +2310,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::string mapUUID = request->mapuuid();
   bool isGeoReferenced = request->isgeoreferenced();
   SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->isMapGeoReferenced(accessToken, mapUUID, isGeoReferenced);
+  response->set_isgeoreferenced(isGeoReferenced);
   response->set_xpcfgrpcreturnvalue(static_cast<int32_t>(returnValue));
   #ifdef ENABLE_SERVER_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();

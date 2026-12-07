@@ -2918,7 +2918,7 @@ SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::getMapGeoReference(std::string 
 }
 
 
-SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::isMapGeoReferenced(std::string const& accessToken, std::string const& mapUUID, bool isGeoReferenced) const
+SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::isMapGeoReferenced(std::string const& accessToken, std::string const& mapUUID, bool& isGeoReferenced) const
 {
   ::grpc::ClientContext context;
   ::grpcIFrontEnd::isMapGeoReferencedRequest reqIn;
@@ -2987,6 +2987,7 @@ SolAR::FrameworkReturnCode  IFrontEnd_grpcProxy::isMapGeoReferenced(std::string 
   span->SetStatus(opentelemetry::trace::StatusCode::kOk);
   span->End();
   
+  isGeoReferenced = respOut.isgeoreferenced();
   return static_cast<SolAR::FrameworkReturnCode>(respOut.xpcfgrpcreturnvalue());
 }
 

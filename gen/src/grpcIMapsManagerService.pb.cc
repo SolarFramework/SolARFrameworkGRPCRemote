@@ -316,6 +316,7 @@ PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
 inline constexpr isMapGeoReferencedResponse::Impl_::Impl_(
     ::_pbi::ConstantInitialized) noexcept
       : _cached_size_{0},
+        isgeoreferenced_{false},
         xpcfgrpcreturnvalue_{0} {}
 
 template <typename>
@@ -1821,9 +1822,11 @@ const ::uint32_t
         2,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::grpcIMapsManager::isMapGeoReferencedResponse, _impl_._has_bits_),
-        4, // hasbit index offset
+        5, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIMapsManager::isMapGeoReferencedResponse, _impl_.isgeoreferenced_),
         PROTOBUF_FIELD_OFFSET(::grpcIMapsManager::isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_),
         0,
+        1,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::grpcIMapsManager::mapPoseToGeoPoseRequest, _impl_._has_bits_),
         7, // hasbit index offset
@@ -1892,8 +1895,8 @@ static const ::_pbi::MigrationSchema
         {367, sizeof(::grpcIMapsManager::getMapGeoReferenceResponse)},
         {374, sizeof(::grpcIMapsManager::isMapGeoReferencedRequest)},
         {383, sizeof(::grpcIMapsManager::isMapGeoReferencedResponse)},
-        {388, sizeof(::grpcIMapsManager::mapPoseToGeoPoseRequest)},
-        {399, sizeof(::grpcIMapsManager::mapPoseToGeoPoseResponse)},
+        {390, sizeof(::grpcIMapsManager::mapPoseToGeoPoseRequest)},
+        {401, sizeof(::grpcIMapsManager::mapPoseToGeoPoseResponse)},
 };
 static const ::_pb::Message* PROTOBUF_NONNULL const file_default_instances[] = {
     &::grpcIMapsManager::_createMapRequest_default_instance_._instance,
@@ -2061,82 +2064,83 @@ const char descriptor_table_protodef_grpcIMapsManagerService_2eproto[] ABSL_ATTR
     "Value\030\002 \001(\021\"j\n\031isMapGeoReferencedRequest"
     "\022#\n\033grpcServerCompressionFormat\030\001 \001(\005\022\017\n"
     "\007mapUUID\030\002 \001(\t\022\027\n\017isGeoReferenced\030\003 \001(\010\""
-    "9\n\032isMapGeoReferencedResponse\022\033\n\023xpcfGrp"
-    "cReturnValue\030\001 \001(\021\"q\n\027mapPoseToGeoPoseRe"
-    "quest\022#\n\033grpcServerCompressionFormat\030\001 \001"
-    "(\005\022\017\n\007mapUUID\030\002 \001(\t\022\017\n\007mapPose\030\003 \001(\014\022\017\n\007"
-    "geoPose\030\004 \001(\014\"H\n\030mapPoseToGeoPoseRespons"
-    "e\022\017\n\007geoPose\030\001 \001(\014\022\033\n\023xpcfGrpcReturnValu"
-    "e\030\002 \001(\0212\314\025\n\027grpcIMapsManagerService\022V\n\tc"
-    "reateMap\022\".grpcIMapsManager.createMapReq"
-    "uest\032#.grpcIMapsManager.createMapRespons"
-    "e\"\000\022V\n\tdeleteMap\022\".grpcIMapsManager.dele"
-    "teMapRequest\032#.grpcIMapsManager.deleteMa"
-    "pResponse\"\000\022Y\n\ngetAllMaps\022#.grpcIMapsMan"
-    "ager.getAllMapsRequest\032$.grpcIMapsManage"
-    "r.getAllMapsResponse\"\000\022q\n\022increaseMapCli"
-    "ents\022+.grpcIMapsManager.increaseMapClien"
-    "tsRequest\032,.grpcIMapsManager.increaseMap"
-    "ClientsResponse\"\000\022q\n\022decreaseMapClients\022"
-    "+.grpcIMapsManager.decreaseMapClientsReq"
-    "uest\032,.grpcIMapsManager.decreaseMapClien"
-    "tsResponse\"\000\022b\n\rgetMapRequest\022&.grpcIMap"
-    "sManager.getMapRequestRequest\032\'.grpcIMap"
-    "sManager.getMapRequestResponse\"\000\022b\n\rsetM"
-    "apRequest\022&.grpcIMapsManager.setMapReque"
-    "stRequest\032\'.grpcIMapsManager.setMapReque"
-    "stResponse\"\000\022w\n\024getPointCloudRequest\022-.g"
-    "rpcIMapsManager.getPointCloudRequestRequ"
-    "est\032..grpcIMapsManager.getPointCloudRequ"
-    "estResponse\"\000\022Y\n\ngetMapInfo\022#.grpcIMapsM"
-    "anager.getMapInfoRequest\032$.grpcIMapsMana"
-    "ger.getMapInfoResponse\"\000\022V\n\tbackupMap\022\"."
-    "grpcIMapsManager.backupMapRequest\032#.grpc"
-    "IMapsManager.backupMapResponse\"\000\022Y\n\nrest"
-    "oreMap\022#.grpcIMapsManager.restoreMapRequ"
-    "est\032$.grpcIMapsManager.restoreMapRespons"
-    "e\"\000\022\225\001\n\036getAvailableMapProcessingTypes\0227"
-    ".grpcIMapsManager.getAvailableMapProcess"
-    "ingTypesRequest\0328.grpcIMapsManager.getAv"
-    "ailableMapProcessingTypesResponse\"\000\022}\n\026e"
-    "xtractImagesFromVideo\022/.grpcIMapsManager"
-    ".extractImagesFromVideoRequest\0320.grpcIMa"
-    "psManager.extractImagesFromVideoResponse"
-    "\"\000\022\230\001\n\037getExtractImagesFromVideoStatus\0228"
-    ".grpcIMapsManager.getExtractImagesFromVi"
-    "deoStatusRequest\0329.grpcIMapsManager.getE"
-    "xtractImagesFromVideoStatusResponse\"\000\022w\n"
-    "\024requestMapProcessing\022-.grpcIMapsManager"
-    ".requestMapProcessingRequest\032..grpcIMaps"
-    "Manager.requestMapProcessingResponse\"\000\022}"
-    "\n\026getMapProcessingStatus\022/.grpcIMapsMana"
-    "ger.getMapProcessingStatusRequest\0320.grpc"
-    "IMapsManager.getMapProcessingStatusRespo"
-    "nse\"\000\022w\n\024getMapProcessingData\022-.grpcIMap"
-    "sManager.getMapProcessingDataRequest\032..g"
-    "rpcIMapsManager.getMapProcessingDataResp"
-    "onse\"\000\022\241\001\n\"getAvailableMapExportImportFo"
-    "rmats\022;.grpcIMapsManager.getAvailableMap"
-    "ExportImportFormatsRequest\032<.grpcIMapsMa"
-    "nager.getAvailableMapExportImportFormats"
-    "Response\"\000\022n\n\021exportMapToFormat\022*.grpcIM"
-    "apsManager.exportMapToFormatRequest\032+.gr"
-    "pcIMapsManager.exportMapToFormatResponse"
-    "\"\000\022t\n\023importMapFromFormat\022,.grpcIMapsMan"
-    "ager.importMapFromFormatRequest\032-.grpcIM"
-    "apsManager.importMapFromFormatResponse\"\000"
-    "\022q\n\022setMapGeoReference\022+.grpcIMapsManage"
-    "r.setMapGeoReferenceRequest\032,.grpcIMapsM"
-    "anager.setMapGeoReferenceResponse\"\000\022q\n\022g"
-    "etMapGeoReference\022+.grpcIMapsManager.get"
-    "MapGeoReferenceRequest\032,.grpcIMapsManage"
-    "r.getMapGeoReferenceResponse\"\000\022q\n\022isMapG"
-    "eoReferenced\022+.grpcIMapsManager.isMapGeo"
-    "ReferencedRequest\032,.grpcIMapsManager.isM"
-    "apGeoReferencedResponse\"\000\022k\n\020mapPoseToGe"
-    "oPose\022).grpcIMapsManager.mapPoseToGeoPos"
-    "eRequest\032*.grpcIMapsManager.mapPoseToGeo"
-    "PoseResponse\"\000b\006proto3"
+    "R\n\032isMapGeoReferencedResponse\022\027\n\017isGeoRe"
+    "ferenced\030\001 \001(\010\022\033\n\023xpcfGrpcReturnValue\030\002 "
+    "\001(\021\"q\n\027mapPoseToGeoPoseRequest\022#\n\033grpcSe"
+    "rverCompressionFormat\030\001 \001(\005\022\017\n\007mapUUID\030\002"
+    " \001(\t\022\017\n\007mapPose\030\003 \001(\014\022\017\n\007geoPose\030\004 \001(\014\"H"
+    "\n\030mapPoseToGeoPoseResponse\022\017\n\007geoPose\030\001 "
+    "\001(\014\022\033\n\023xpcfGrpcReturnValue\030\002 \001(\0212\314\025\n\027grp"
+    "cIMapsManagerService\022V\n\tcreateMap\022\".grpc"
+    "IMapsManager.createMapRequest\032#.grpcIMap"
+    "sManager.createMapResponse\"\000\022V\n\tdeleteMa"
+    "p\022\".grpcIMapsManager.deleteMapRequest\032#."
+    "grpcIMapsManager.deleteMapResponse\"\000\022Y\n\n"
+    "getAllMaps\022#.grpcIMapsManager.getAllMaps"
+    "Request\032$.grpcIMapsManager.getAllMapsRes"
+    "ponse\"\000\022q\n\022increaseMapClients\022+.grpcIMap"
+    "sManager.increaseMapClientsRequest\032,.grp"
+    "cIMapsManager.increaseMapClientsResponse"
+    "\"\000\022q\n\022decreaseMapClients\022+.grpcIMapsMana"
+    "ger.decreaseMapClientsRequest\032,.grpcIMap"
+    "sManager.decreaseMapClientsResponse\"\000\022b\n"
+    "\rgetMapRequest\022&.grpcIMapsManager.getMap"
+    "RequestRequest\032\'.grpcIMapsManager.getMap"
+    "RequestResponse\"\000\022b\n\rsetMapRequest\022&.grp"
+    "cIMapsManager.setMapRequestRequest\032\'.grp"
+    "cIMapsManager.setMapRequestResponse\"\000\022w\n"
+    "\024getPointCloudRequest\022-.grpcIMapsManager"
+    ".getPointCloudRequestRequest\032..grpcIMaps"
+    "Manager.getPointCloudRequestResponse\"\000\022Y"
+    "\n\ngetMapInfo\022#.grpcIMapsManager.getMapIn"
+    "foRequest\032$.grpcIMapsManager.getMapInfoR"
+    "esponse\"\000\022V\n\tbackupMap\022\".grpcIMapsManage"
+    "r.backupMapRequest\032#.grpcIMapsManager.ba"
+    "ckupMapResponse\"\000\022Y\n\nrestoreMap\022#.grpcIM"
+    "apsManager.restoreMapRequest\032$.grpcIMaps"
+    "Manager.restoreMapResponse\"\000\022\225\001\n\036getAvai"
+    "lableMapProcessingTypes\0227.grpcIMapsManag"
+    "er.getAvailableMapProcessingTypesRequest"
+    "\0328.grpcIMapsManager.getAvailableMapProce"
+    "ssingTypesResponse\"\000\022}\n\026extractImagesFro"
+    "mVideo\022/.grpcIMapsManager.extractImagesF"
+    "romVideoRequest\0320.grpcIMapsManager.extra"
+    "ctImagesFromVideoResponse\"\000\022\230\001\n\037getExtra"
+    "ctImagesFromVideoStatus\0228.grpcIMapsManag"
+    "er.getExtractImagesFromVideoStatusReques"
+    "t\0329.grpcIMapsManager.getExtractImagesFro"
+    "mVideoStatusResponse\"\000\022w\n\024requestMapProc"
+    "essing\022-.grpcIMapsManager.requestMapProc"
+    "essingRequest\032..grpcIMapsManager.request"
+    "MapProcessingResponse\"\000\022}\n\026getMapProcess"
+    "ingStatus\022/.grpcIMapsManager.getMapProce"
+    "ssingStatusRequest\0320.grpcIMapsManager.ge"
+    "tMapProcessingStatusResponse\"\000\022w\n\024getMap"
+    "ProcessingData\022-.grpcIMapsManager.getMap"
+    "ProcessingDataRequest\032..grpcIMapsManager"
+    ".getMapProcessingDataResponse\"\000\022\241\001\n\"getA"
+    "vailableMapExportImportFormats\022;.grpcIMa"
+    "psManager.getAvailableMapExportImportFor"
+    "matsRequest\032<.grpcIMapsManager.getAvaila"
+    "bleMapExportImportFormatsResponse\"\000\022n\n\021e"
+    "xportMapToFormat\022*.grpcIMapsManager.expo"
+    "rtMapToFormatRequest\032+.grpcIMapsManager."
+    "exportMapToFormatResponse\"\000\022t\n\023importMap"
+    "FromFormat\022,.grpcIMapsManager.importMapF"
+    "romFormatRequest\032-.grpcIMapsManager.impo"
+    "rtMapFromFormatResponse\"\000\022q\n\022setMapGeoRe"
+    "ference\022+.grpcIMapsManager.setMapGeoRefe"
+    "renceRequest\032,.grpcIMapsManager.setMapGe"
+    "oReferenceResponse\"\000\022q\n\022getMapGeoReferen"
+    "ce\022+.grpcIMapsManager.getMapGeoReference"
+    "Request\032,.grpcIMapsManager.getMapGeoRefe"
+    "renceResponse\"\000\022q\n\022isMapGeoReferenced\022+."
+    "grpcIMapsManager.isMapGeoReferencedReque"
+    "st\032,.grpcIMapsManager.isMapGeoReferenced"
+    "Response\"\000\022k\n\020mapPoseToGeoPose\022).grpcIMa"
+    "psManager.mapPoseToGeoPoseRequest\032*.grpc"
+    "IMapsManager.mapPoseToGeoPoseResponse\"\000b"
+    "\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_grpcIMapsManagerService_2eproto_deps[1] = {
@@ -2146,7 +2150,7 @@ static ::absl::once_flag descriptor_table_grpcIMapsManagerService_2eproto_once;
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_grpcIMapsManagerService_2eproto = {
     false,
     false,
-    7582,
+    7607,
     descriptor_table_protodef_grpcIMapsManagerService_2eproto,
     "grpcIMapsManagerService.proto",
     &descriptor_table_grpcIMapsManagerService_2eproto_once,
@@ -16805,7 +16809,12 @@ PROTOBUF_NDEBUG_INLINE isMapGeoReferencedResponse::Impl_::Impl_(
 
 inline void isMapGeoReferencedResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
   new (&_impl_) Impl_(internal_visibility(), arena);
-  _impl_.xpcfgrpcreturnvalue_ = {};
+  ::memset(reinterpret_cast<char *>(&_impl_) +
+               offsetof(Impl_, isgeoreferenced_),
+           0,
+           offsetof(Impl_, xpcfgrpcreturnvalue_) -
+               offsetof(Impl_, isgeoreferenced_) +
+               sizeof(Impl_::xpcfgrpcreturnvalue_));
 }
 isMapGeoReferencedResponse::~isMapGeoReferencedResponse() {
   // @@protoc_insertion_point(destructor:grpcIMapsManager.isMapGeoReferencedResponse)
@@ -16864,16 +16873,16 @@ isMapGeoReferencedResponse::GetClassData() const {
   return isMapGeoReferencedResponse_class_data_.base();
 }
 PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
-const ::_pbi::TcParseTable<0, 1, 0, 0, 2>
+const ::_pbi::TcParseTable<1, 2, 0, 0, 2>
 isMapGeoReferencedResponse::_table_ = {
   {
     PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_._has_bits_),
     0, // no _extensions_
-    1, 0,  // max_field_number, fast_idx_mask
+    2, 8,  // max_field_number, fast_idx_mask
     offsetof(decltype(_table_), field_lookup_table),
-    4294967294,  // skipmap
+    4294967292,  // skipmap
     offsetof(decltype(_table_), field_entries),
-    1,  // num_field_entries
+    2,  // num_field_entries
     0,  // num_aux_entries
     offsetof(decltype(_table_), field_names),  // no aux_entries
     isMapGeoReferencedResponse_class_data_.base(),
@@ -16883,14 +16892,19 @@ isMapGeoReferencedResponse::_table_ = {
     ::_pbi::TcParser::GetTable<::grpcIMapsManager::isMapGeoReferencedResponse>(),  // to_prefetch
     #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
   }, {{
-    // sint32 xpcfGrpcReturnValue = 1;
+    // sint32 xpcfGrpcReturnValue = 2;
     {::_pbi::TcParser::FastZ32S1,
-     {8, 0, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_)}},
+     {16, 1, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_)}},
+    // bool isGeoReferenced = 1;
+    {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(isMapGeoReferencedResponse, _impl_.isgeoreferenced_), 0>(),
+     {8, 0, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.isgeoreferenced_)}},
   }}, {{
     65535, 65535
   }}, {{
-    // sint32 xpcfGrpcReturnValue = 1;
-    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+    // bool isGeoReferenced = 1;
+    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.isgeoreferenced_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+    // sint32 xpcfGrpcReturnValue = 2;
+    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
   }},
   // no aux_entries
   {{
@@ -16903,7 +16917,12 @@ PROTOBUF_NOINLINE void isMapGeoReferencedResponse::Clear() {
   // Prevent compiler warnings about cached_has_bits being unused
   (void) cached_has_bits;
 
-  _impl_.xpcfgrpcreturnvalue_ = 0;
+  cached_has_bits = _impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    ::memset(&_impl_.isgeoreferenced_, 0, static_cast<::size_t>(
+        reinterpret_cast<char*>(&_impl_.xpcfgrpcreturnvalue_) -
+        reinterpret_cast<char*>(&_impl_.isgeoreferenced_)) + sizeof(_impl_.xpcfgrpcreturnvalue_));
+  }
   _impl_._has_bits_.Clear();
   _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
 }
@@ -16926,12 +16945,21 @@ PROTOBUF_NOINLINE void isMapGeoReferencedResponse::Clear() {
   ::uint32_t cached_has_bits = 0;
   (void)cached_has_bits;
 
-  // sint32 xpcfGrpcReturnValue = 1;
+  // bool isGeoReferenced = 1;
   if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (this_._internal_isgeoreferenced() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteBoolToArray(
+          1, this_._internal_isgeoreferenced(), target);
+    }
+  }
+
+  // sint32 xpcfGrpcReturnValue = 2;
+  if ((this_._impl_._has_bits_[0] & 0x00000002U) != 0) {
     if (this_._internal_xpcfgrpcreturnvalue() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
-          1, this_._internal_xpcfgrpcreturnvalue(), target);
+          2, this_._internal_xpcfgrpcreturnvalue(), target);
     }
   }
 
@@ -16958,10 +16986,17 @@ PROTOBUF_NOINLINE void isMapGeoReferencedResponse::Clear() {
   // Prevent compiler warnings about cached_has_bits being unused
   (void)cached_has_bits;
 
-   {
-    // sint32 xpcfGrpcReturnValue = 1;
-    cached_has_bits = this_._impl_._has_bits_[0];
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    // bool isGeoReferenced = 1;
     if ((cached_has_bits & 0x00000001U) != 0) {
+      if (this_._internal_isgeoreferenced() != 0) {
+        total_size += 2;
+      }
+    }
+    // sint32 xpcfGrpcReturnValue = 2;
+    if ((cached_has_bits & 0x00000002U) != 0) {
       if (this_._internal_xpcfgrpcreturnvalue() != 0) {
         total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
             this_._internal_xpcfgrpcreturnvalue());
@@ -16984,9 +17019,16 @@ void isMapGeoReferencedResponse::MergeImpl(::google::protobuf::MessageLite& to_m
   (void) cached_has_bits;
 
   cached_has_bits = from._impl_._has_bits_[0];
-  if ((cached_has_bits & 0x00000001U) != 0) {
-    if (from._internal_xpcfgrpcreturnvalue() != 0) {
-      _this->_impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (from._internal_isgeoreferenced() != 0) {
+        _this->_impl_.isgeoreferenced_ = from._impl_.isgeoreferenced_;
+      }
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (from._internal_xpcfgrpcreturnvalue() != 0) {
+        _this->_impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
+      }
     }
   }
   _this->_impl_._has_bits_[0] |= cached_has_bits;
@@ -17005,7 +17047,12 @@ void isMapGeoReferencedResponse::InternalSwap(isMapGeoReferencedResponse* PROTOB
   using ::std::swap;
   _internal_metadata_.InternalSwap(&other->_internal_metadata_);
   swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
-  swap(_impl_.xpcfgrpcreturnvalue_, other->_impl_.xpcfgrpcreturnvalue_);
+  ::google::protobuf::internal::memswap<
+      PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_)
+      + sizeof(isMapGeoReferencedResponse::_impl_.xpcfgrpcreturnvalue_)
+      - PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.isgeoreferenced_)>(
+          reinterpret_cast<char*>(&_impl_.isgeoreferenced_),
+          reinterpret_cast<char*>(&other->_impl_.isgeoreferenced_));
 }
 
 ::google::protobuf::Metadata isMapGeoReferencedResponse::GetMetadata() const {

@@ -310,7 +310,8 @@ bool isGeoReferenced = 3;
 
 message isMapGeoReferencedResponse
 {
-sint32 xpcfGrpcReturnValue = 1;
+bool isGeoReferenced = 1;
+sint32 xpcfGrpcReturnValue = 2;
 }
 
 message mapPoseToGeoPoseRequest

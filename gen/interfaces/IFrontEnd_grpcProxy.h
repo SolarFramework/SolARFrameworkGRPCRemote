@@ -60,7 +60,7 @@ class IFrontEnd_grpcProxy:  public org::bcom::xpcf::ConfigurableBase, virtual pu
     SolAR::FrameworkReturnCode importMapFromFormat(std::string const& accessToken, std::string const& mapUUID, SolAR::api::service::MapExportImportFormat const& importFormat, std::vector<unsigned char> const& compressedZipImport)     const     override;
     SolAR::FrameworkReturnCode setMapGeoReference(std::string const& accessToken, std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference> const& geoReference)     override;
     SolAR::FrameworkReturnCode getMapGeoReference(std::string const& accessToken, std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference>& geoReference)     const     override;
-    SolAR::FrameworkReturnCode isMapGeoReferenced(std::string const& accessToken, std::string const& mapUUID, bool isGeoReferenced)     const     override;
+    SolAR::FrameworkReturnCode isMapGeoReferenced(std::string const& accessToken, std::string const& mapUUID, bool& isGeoReferenced)     const     override;
     SolAR::FrameworkReturnCode getClientGeoPose(std::string const& accessToken, std::string const& clientUUID, SolAR::datastructure::GeoPose& geoPose)     const     override;
 
 
