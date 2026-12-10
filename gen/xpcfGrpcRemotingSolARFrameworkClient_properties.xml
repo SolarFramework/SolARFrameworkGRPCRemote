@@ -168,6 +168,10 @@
         <value>method|getAvailableMapExportImportFormats|none|none</value>
         <value>method|exportMapToFormat|none|none</value>
         <value>method|importMapFromFormat|none|none</value>
+        <value>method|setMapGeoReference|none|none</value>
+        <value>method|getMapGeoReference|none|none</value>
+        <value>method|isMapGeoReferenced|none|none</value>
+        <value>method|getClientGeoPose|none|none</value>
       </property>
     </configure>
     <configure component="IMapsManager_grpcProxy">
@@ -193,6 +197,10 @@
         <value>method|getAvailableMapExportImportFormats|none|none</value>
         <value>method|exportMapToFormat|none|none</value>
         <value>method|importMapFromFormat|none|none</value>
+        <value>method|setMapGeoReference|none|none</value>
+        <value>method|getMapGeoReference|none|none</value>
+        <value>method|isMapGeoReferenced|none|none</value>
+        <value>method|mapPoseToGeoPose|none|none</value>
       </property>
     </configure>
     <configure component="IServiceManager_grpcProxy">

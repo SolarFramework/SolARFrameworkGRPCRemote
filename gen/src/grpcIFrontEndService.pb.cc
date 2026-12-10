@@ -315,6 +315,65 @@ struct setMapRequestRequestDefaultTypeInternal {
 PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
     PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 setMapRequestRequestDefaultTypeInternal _setMapRequestRequest_default_instance_;
 
+inline constexpr setMapGeoReferenceResponse::Impl_::Impl_(
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        xpcfgrpcreturnvalue_{0} {}
+
+template <typename>
+PROTOBUF_CONSTEXPR setMapGeoReferenceResponse::setMapGeoReferenceResponse(::_pbi::ConstantInitialized)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(setMapGeoReferenceResponse_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(::_pbi::ConstantInitialized()) {
+}
+struct setMapGeoReferenceResponseDefaultTypeInternal {
+  PROTOBUF_CONSTEXPR setMapGeoReferenceResponseDefaultTypeInternal() : _instance(::_pbi::ConstantInitialized{}) {}
+  ~setMapGeoReferenceResponseDefaultTypeInternal() {}
+  union {
+    setMapGeoReferenceResponse _instance;
+  };
+};
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 setMapGeoReferenceResponseDefaultTypeInternal _setMapGeoReferenceResponse_default_instance_;
+
+inline constexpr setMapGeoReferenceRequest::Impl_::Impl_(
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        accesstoken_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        mapuuid_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        georeference_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        grpcservercompressionformat_{0} {}
+
+template <typename>
+PROTOBUF_CONSTEXPR setMapGeoReferenceRequest::setMapGeoReferenceRequest(::_pbi::ConstantInitialized)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(setMapGeoReferenceRequest_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(::_pbi::ConstantInitialized()) {
+}
+struct setMapGeoReferenceRequestDefaultTypeInternal {
+  PROTOBUF_CONSTEXPR setMapGeoReferenceRequestDefaultTypeInternal() : _instance(::_pbi::ConstantInitialized{}) {}
+  ~setMapGeoReferenceRequestDefaultTypeInternal() {}
+  union {
+    setMapGeoReferenceRequest _instance;
+  };
+};
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 setMapGeoReferenceRequestDefaultTypeInternal _setMapGeoReferenceRequest_default_instance_;
+
 inline constexpr setCameraParameters_grpc1Response::Impl_::Impl_(
     ::_pbi::ConstantInitialized) noexcept
       : _cached_size_{0},
@@ -619,6 +678,64 @@ struct registerClientRequestDefaultTypeInternal {
 
 PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
     PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 registerClientRequestDefaultTypeInternal _registerClientRequest_default_instance_;
+
+inline constexpr isMapGeoReferencedResponse::Impl_::Impl_(
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        isgeoreferenced_{false},
+        xpcfgrpcreturnvalue_{0} {}
+
+template <typename>
+PROTOBUF_CONSTEXPR isMapGeoReferencedResponse::isMapGeoReferencedResponse(::_pbi::ConstantInitialized)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(isMapGeoReferencedResponse_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(::_pbi::ConstantInitialized()) {
+}
+struct isMapGeoReferencedResponseDefaultTypeInternal {
+  PROTOBUF_CONSTEXPR isMapGeoReferencedResponseDefaultTypeInternal() : _instance(::_pbi::ConstantInitialized{}) {}
+  ~isMapGeoReferencedResponseDefaultTypeInternal() {}
+  union {
+    isMapGeoReferencedResponse _instance;
+  };
+};
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 isMapGeoReferencedResponseDefaultTypeInternal _isMapGeoReferencedResponse_default_instance_;
+
+inline constexpr isMapGeoReferencedRequest::Impl_::Impl_(
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        accesstoken_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        mapuuid_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        grpcservercompressionformat_{0},
+        isgeoreferenced_{false} {}
+
+template <typename>
+PROTOBUF_CONSTEXPR isMapGeoReferencedRequest::isMapGeoReferencedRequest(::_pbi::ConstantInitialized)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(isMapGeoReferencedRequest_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(::_pbi::ConstantInitialized()) {
+}
+struct isMapGeoReferencedRequestDefaultTypeInternal {
+  PROTOBUF_CONSTEXPR isMapGeoReferencedRequestDefaultTypeInternal() : _instance(::_pbi::ConstantInitialized{}) {}
+  ~isMapGeoReferencedRequestDefaultTypeInternal() {}
+  union {
+    isMapGeoReferencedRequest _instance;
+  };
+};
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 isMapGeoReferencedRequestDefaultTypeInternal _isMapGeoReferencedRequest_default_instance_;
 
 inline constexpr init_grpc1Response::Impl_::Impl_(
     ::_pbi::ConstantInitialized) noexcept
@@ -1274,6 +1391,9 @@ inline constexpr getMapInfoResponse::Impl_::Impl_(
         mapprocessinghistory_(
             &::google::protobuf::internal::fixed_address_empty_string,
             ::_pbi::ConstantInitialized()),
+        georeference_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
         globaldescriptortype_{0},
         descriptortype_{0},
         datasize_{0u},
@@ -1315,6 +1435,9 @@ inline constexpr getMapInfoRequest::Impl_::Impl_(
         mapprocessinghistory_(
             &::google::protobuf::internal::fixed_address_empty_string,
             ::_pbi::ConstantInitialized()),
+        georeference_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
         grpcservercompressionformat_{0},
         globaldescriptortype_{0},
         descriptortype_{0},
@@ -1340,6 +1463,68 @@ struct getMapInfoRequestDefaultTypeInternal {
 
 PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
     PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 getMapInfoRequestDefaultTypeInternal _getMapInfoRequest_default_instance_;
+
+inline constexpr getMapGeoReferenceResponse::Impl_::Impl_(
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        georeference_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        xpcfgrpcreturnvalue_{0} {}
+
+template <typename>
+PROTOBUF_CONSTEXPR getMapGeoReferenceResponse::getMapGeoReferenceResponse(::_pbi::ConstantInitialized)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(getMapGeoReferenceResponse_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(::_pbi::ConstantInitialized()) {
+}
+struct getMapGeoReferenceResponseDefaultTypeInternal {
+  PROTOBUF_CONSTEXPR getMapGeoReferenceResponseDefaultTypeInternal() : _instance(::_pbi::ConstantInitialized{}) {}
+  ~getMapGeoReferenceResponseDefaultTypeInternal() {}
+  union {
+    getMapGeoReferenceResponse _instance;
+  };
+};
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 getMapGeoReferenceResponseDefaultTypeInternal _getMapGeoReferenceResponse_default_instance_;
+
+inline constexpr getMapGeoReferenceRequest::Impl_::Impl_(
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        accesstoken_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        mapuuid_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        georeference_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        grpcservercompressionformat_{0} {}
+
+template <typename>
+PROTOBUF_CONSTEXPR getMapGeoReferenceRequest::getMapGeoReferenceRequest(::_pbi::ConstantInitialized)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(getMapGeoReferenceRequest_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(::_pbi::ConstantInitialized()) {
+}
+struct getMapGeoReferenceRequestDefaultTypeInternal {
+  PROTOBUF_CONSTEXPR getMapGeoReferenceRequestDefaultTypeInternal() : _instance(::_pbi::ConstantInitialized{}) {}
+  ~getMapGeoReferenceRequestDefaultTypeInternal() {}
+  union {
+    getMapGeoReferenceRequest _instance;
+  };
+};
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 getMapGeoReferenceRequestDefaultTypeInternal _getMapGeoReferenceRequest_default_instance_;
 
 inline constexpr getExtractImagesFromVideoStatusResponse::Impl_::Impl_(
     ::_pbi::ConstantInitialized) noexcept
@@ -1663,6 +1848,68 @@ struct getClientInfoForMapRequestDefaultTypeInternal {
 
 PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
     PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 getClientInfoForMapRequestDefaultTypeInternal _getClientInfoForMapRequest_default_instance_;
+
+inline constexpr getClientGeoPoseResponse::Impl_::Impl_(
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        geopose_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        xpcfgrpcreturnvalue_{0} {}
+
+template <typename>
+PROTOBUF_CONSTEXPR getClientGeoPoseResponse::getClientGeoPoseResponse(::_pbi::ConstantInitialized)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(getClientGeoPoseResponse_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(::_pbi::ConstantInitialized()) {
+}
+struct getClientGeoPoseResponseDefaultTypeInternal {
+  PROTOBUF_CONSTEXPR getClientGeoPoseResponseDefaultTypeInternal() : _instance(::_pbi::ConstantInitialized{}) {}
+  ~getClientGeoPoseResponseDefaultTypeInternal() {}
+  union {
+    getClientGeoPoseResponse _instance;
+  };
+};
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 getClientGeoPoseResponseDefaultTypeInternal _getClientGeoPoseResponse_default_instance_;
+
+inline constexpr getClientGeoPoseRequest::Impl_::Impl_(
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        accesstoken_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        clientuuid_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        geopose_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        grpcservercompressionformat_{0} {}
+
+template <typename>
+PROTOBUF_CONSTEXPR getClientGeoPoseRequest::getClientGeoPoseRequest(::_pbi::ConstantInitialized)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(getClientGeoPoseRequest_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(::_pbi::ConstantInitialized()) {
+}
+struct getClientGeoPoseRequestDefaultTypeInternal {
+  PROTOBUF_CONSTEXPR getClientGeoPoseRequestDefaultTypeInternal() : _instance(::_pbi::ConstantInitialized{}) {}
+  ~getClientGeoPoseRequestDefaultTypeInternal() {}
+  union {
+    getClientGeoPoseRequest _instance;
+  };
+};
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 getClientGeoPoseRequestDefaultTypeInternal _getClientGeoPoseRequest_default_instance_;
 
 inline constexpr getCameraParametersResponse::Impl_::Impl_(
     ::_pbi::ConstantInitialized) noexcept
@@ -2719,7 +2966,7 @@ const ::uint32_t
         1,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoRequest, _impl_._has_bits_),
-        12, // hasbit index offset
+        13, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoRequest, _impl_.grpcservercompressionformat_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoRequest, _impl_.accesstoken_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoRequest, _impl_.mapuuid_),
@@ -2729,32 +2976,36 @@ const ::uint32_t
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoRequest, _impl_.datasize_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoRequest, _impl_.areimagesaved_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoRequest, _impl_.mapprocessinghistory_),
-        4,
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoRequest, _impl_.georeference_),
+        5,
         0,
         1,
         2,
-        5,
         6,
         7,
         8,
+        9,
         3,
+        4,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_._has_bits_),
-        10, // hasbit index offset
+        11, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_.version_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_.globaldescriptortype_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_.descriptortype_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_.datasize_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_.areimagesaved_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_.mapprocessinghistory_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_.georeference_),
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapInfoResponse, _impl_.xpcfgrpcreturnvalue_),
         0,
-        2,
         3,
         4,
         5,
-        1,
         6,
+        1,
+        2,
+        7,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::backupMapRequest, _impl_._has_bits_),
         7, // hasbit index offset
@@ -2967,6 +3218,76 @@ const ::uint32_t
         4, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::importMapFromFormatResponse, _impl_.xpcfgrpcreturnvalue_),
         0,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::setMapGeoReferenceRequest, _impl_._has_bits_),
+        7, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::setMapGeoReferenceRequest, _impl_.grpcservercompressionformat_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::setMapGeoReferenceRequest, _impl_.accesstoken_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::setMapGeoReferenceRequest, _impl_.mapuuid_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::setMapGeoReferenceRequest, _impl_.georeference_),
+        3,
+        0,
+        1,
+        2,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::setMapGeoReferenceResponse, _impl_._has_bits_),
+        4, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::setMapGeoReferenceResponse, _impl_.xpcfgrpcreturnvalue_),
+        0,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapGeoReferenceRequest, _impl_._has_bits_),
+        7, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapGeoReferenceRequest, _impl_.grpcservercompressionformat_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapGeoReferenceRequest, _impl_.accesstoken_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapGeoReferenceRequest, _impl_.mapuuid_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapGeoReferenceRequest, _impl_.georeference_),
+        3,
+        0,
+        1,
+        2,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapGeoReferenceResponse, _impl_._has_bits_),
+        5, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapGeoReferenceResponse, _impl_.georeference_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getMapGeoReferenceResponse, _impl_.xpcfgrpcreturnvalue_),
+        0,
+        1,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::isMapGeoReferencedRequest, _impl_._has_bits_),
+        7, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::isMapGeoReferencedRequest, _impl_.grpcservercompressionformat_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::isMapGeoReferencedRequest, _impl_.accesstoken_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::isMapGeoReferencedRequest, _impl_.mapuuid_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::isMapGeoReferencedRequest, _impl_.isgeoreferenced_),
+        2,
+        0,
+        1,
+        3,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::isMapGeoReferencedResponse, _impl_._has_bits_),
+        5, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::isMapGeoReferencedResponse, _impl_.isgeoreferenced_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_),
+        0,
+        1,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getClientGeoPoseRequest, _impl_._has_bits_),
+        7, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getClientGeoPoseRequest, _impl_.grpcservercompressionformat_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getClientGeoPoseRequest, _impl_.accesstoken_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getClientGeoPoseRequest, _impl_.clientuuid_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getClientGeoPoseRequest, _impl_.geopose_),
+        3,
+        0,
+        1,
+        2,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getClientGeoPoseResponse, _impl_._has_bits_),
+        5, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getClientGeoPoseResponse, _impl_.geopose_),
+        PROTOBUF_FIELD_OFFSET(::grpcIFrontEnd::getClientGeoPoseResponse, _impl_.xpcfgrpcreturnvalue_),
+        0,
+        1,
 };
 
 static const ::_pbi::MigrationSchema
@@ -3020,29 +3341,37 @@ static const ::_pbi::MigrationSchema
         {428, sizeof(::grpcIFrontEnd::getPointCloudRequestRequest)},
         {439, sizeof(::grpcIFrontEnd::getPointCloudRequestResponse)},
         {446, sizeof(::grpcIFrontEnd::getMapInfoRequest)},
-        {467, sizeof(::grpcIFrontEnd::getMapInfoResponse)},
-        {484, sizeof(::grpcIFrontEnd::backupMapRequest)},
-        {495, sizeof(::grpcIFrontEnd::backupMapResponse)},
-        {502, sizeof(::grpcIFrontEnd::restoreMapRequest)},
-        {513, sizeof(::grpcIFrontEnd::restoreMapResponse)},
-        {518, sizeof(::grpcIFrontEnd::getAvailableMapProcessingTypesRequest)},
-        {527, sizeof(::grpcIFrontEnd::getAvailableMapProcessingTypesResponse)},
-        {534, sizeof(::grpcIFrontEnd::extractImagesFromVideoRequest)},
-        {547, sizeof(::grpcIFrontEnd::extractImagesFromVideoResponse)},
-        {554, sizeof(::grpcIFrontEnd::getExtractImagesFromVideoStatusRequest)},
-        {567, sizeof(::grpcIFrontEnd::getExtractImagesFromVideoStatusResponse)},
-        {576, sizeof(::grpcIFrontEnd::requestMapProcessingRequest)},
-        {589, sizeof(::grpcIFrontEnd::requestMapProcessingResponse)},
-        {594, sizeof(::grpcIFrontEnd::getMapProcessingStatusRequest)},
-        {609, sizeof(::grpcIFrontEnd::getMapProcessingStatusResponse)},
-        {620, sizeof(::grpcIFrontEnd::getMapProcessingDataRequest)},
-        {633, sizeof(::grpcIFrontEnd::getMapProcessingDataResponse)},
-        {642, sizeof(::grpcIFrontEnd::getAvailableMapExportImportFormatsRequest)},
-        {651, sizeof(::grpcIFrontEnd::getAvailableMapExportImportFormatsResponse)},
-        {658, sizeof(::grpcIFrontEnd::exportMapToFormatRequest)},
-        {671, sizeof(::grpcIFrontEnd::exportMapToFormatResponse)},
-        {678, sizeof(::grpcIFrontEnd::importMapFromFormatRequest)},
-        {691, sizeof(::grpcIFrontEnd::importMapFromFormatResponse)},
+        {469, sizeof(::grpcIFrontEnd::getMapInfoResponse)},
+        {488, sizeof(::grpcIFrontEnd::backupMapRequest)},
+        {499, sizeof(::grpcIFrontEnd::backupMapResponse)},
+        {506, sizeof(::grpcIFrontEnd::restoreMapRequest)},
+        {517, sizeof(::grpcIFrontEnd::restoreMapResponse)},
+        {522, sizeof(::grpcIFrontEnd::getAvailableMapProcessingTypesRequest)},
+        {531, sizeof(::grpcIFrontEnd::getAvailableMapProcessingTypesResponse)},
+        {538, sizeof(::grpcIFrontEnd::extractImagesFromVideoRequest)},
+        {551, sizeof(::grpcIFrontEnd::extractImagesFromVideoResponse)},
+        {558, sizeof(::grpcIFrontEnd::getExtractImagesFromVideoStatusRequest)},
+        {571, sizeof(::grpcIFrontEnd::getExtractImagesFromVideoStatusResponse)},
+        {580, sizeof(::grpcIFrontEnd::requestMapProcessingRequest)},
+        {593, sizeof(::grpcIFrontEnd::requestMapProcessingResponse)},
+        {598, sizeof(::grpcIFrontEnd::getMapProcessingStatusRequest)},
+        {613, sizeof(::grpcIFrontEnd::getMapProcessingStatusResponse)},
+        {624, sizeof(::grpcIFrontEnd::getMapProcessingDataRequest)},
+        {637, sizeof(::grpcIFrontEnd::getMapProcessingDataResponse)},
+        {646, sizeof(::grpcIFrontEnd::getAvailableMapExportImportFormatsRequest)},
+        {655, sizeof(::grpcIFrontEnd::getAvailableMapExportImportFormatsResponse)},
+        {662, sizeof(::grpcIFrontEnd::exportMapToFormatRequest)},
+        {675, sizeof(::grpcIFrontEnd::exportMapToFormatResponse)},
+        {682, sizeof(::grpcIFrontEnd::importMapFromFormatRequest)},
+        {695, sizeof(::grpcIFrontEnd::importMapFromFormatResponse)},
+        {700, sizeof(::grpcIFrontEnd::setMapGeoReferenceRequest)},
+        {711, sizeof(::grpcIFrontEnd::setMapGeoReferenceResponse)},
+        {716, sizeof(::grpcIFrontEnd::getMapGeoReferenceRequest)},
+        {727, sizeof(::grpcIFrontEnd::getMapGeoReferenceResponse)},
+        {734, sizeof(::grpcIFrontEnd::isMapGeoReferencedRequest)},
+        {745, sizeof(::grpcIFrontEnd::isMapGeoReferencedResponse)},
+        {752, sizeof(::grpcIFrontEnd::getClientGeoPoseRequest)},
+        {763, sizeof(::grpcIFrontEnd::getClientGeoPoseResponse)},
 };
 static const ::_pb::Message* PROTOBUF_NONNULL const file_default_instances[] = {
     &::grpcIFrontEnd::_registerClientRequest_default_instance_._instance,
@@ -3117,6 +3446,14 @@ static const ::_pb::Message* PROTOBUF_NONNULL const file_default_instances[] = {
     &::grpcIFrontEnd::_exportMapToFormatResponse_default_instance_._instance,
     &::grpcIFrontEnd::_importMapFromFormatRequest_default_instance_._instance,
     &::grpcIFrontEnd::_importMapFromFormatResponse_default_instance_._instance,
+    &::grpcIFrontEnd::_setMapGeoReferenceRequest_default_instance_._instance,
+    &::grpcIFrontEnd::_setMapGeoReferenceResponse_default_instance_._instance,
+    &::grpcIFrontEnd::_getMapGeoReferenceRequest_default_instance_._instance,
+    &::grpcIFrontEnd::_getMapGeoReferenceResponse_default_instance_._instance,
+    &::grpcIFrontEnd::_isMapGeoReferencedRequest_default_instance_._instance,
+    &::grpcIFrontEnd::_isMapGeoReferencedResponse_default_instance_._instance,
+    &::grpcIFrontEnd::_getClientGeoPoseRequest_default_instance_._instance,
+    &::grpcIFrontEnd::_getClientGeoPoseResponse_default_instance_._instance,
 };
 const char descriptor_table_protodef_grpcIFrontEndService_2eproto[] ABSL_ATTRIBUTE_SECTION_VARIABLE(
     protodesc_cold) = {
@@ -3248,177 +3585,209 @@ const char descriptor_table_protodef_grpcIFrontEndService_2eproto[] ABSL_ATTRIBU
     "en\030\002 \001(\t\022\017\n\007mapUUID\030\003 \001(\t\022\022\n\npointCloud\030"
     "\004 \001(\014\"O\n\034getPointCloudRequestResponse\022\022\n"
     "\npointCloud\030\001 \001(\014\022\033\n\023xpcfGrpcReturnValue"
-    "\030\002 \001(\021\"\354\001\n\021getMapInfoRequest\022#\n\033grpcServ"
+    "\030\002 \001(\021\"\202\002\n\021getMapInfoRequest\022#\n\033grpcServ"
     "erCompressionFormat\030\001 \001(\005\022\023\n\013accessToken"
     "\030\002 \001(\t\022\017\n\007mapUUID\030\003 \001(\t\022\017\n\007version\030\004 \001(\t"
     "\022\034\n\024globalDescriptorType\030\005 \001(\021\022\026\n\016descri"
     "ptorType\030\006 \001(\021\022\020\n\010dataSize\030\007 \001(\r\022\025\n\rareI"
     "mageSaved\030\010 \001(\010\022\034\n\024mapProcessingHistory\030"
-    "\t \001(\014\"\277\001\n\022getMapInfoResponse\022\017\n\007version\030"
-    "\001 \001(\t\022\034\n\024globalDescriptorType\030\002 \001(\021\022\026\n\016d"
-    "escriptorType\030\003 \001(\021\022\020\n\010dataSize\030\004 \001(\r\022\025\n"
-    "\rareImageSaved\030\005 \001(\010\022\034\n\024mapProcessingHis"
-    "tory\030\006 \001(\014\022\033\n\023xpcfGrpcReturnValue\030\007 \001(\021\""
-    "x\n\020backupMapRequest\022#\n\033grpcServerCompres"
-    "sionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\017\n"
-    "\007mapUUID\030\003 \001(\t\022\031\n\021compressedZipData\030\004 \001("
-    "\014\"K\n\021backupMapResponse\022\031\n\021compressedZipD"
-    "ata\030\001 \001(\014\022\033\n\023xpcfGrpcReturnValue\030\002 \001(\021\"y"
-    "\n\021restoreMapRequest\022#\n\033grpcServerCompres"
-    "sionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\017\n"
-    "\007mapUUID\030\003 \001(\t\022\031\n\021compressedZipData\030\004 \001("
-    "\014\"1\n\022restoreMapResponse\022\033\n\023xpcfGrpcRetur"
-    "nValue\030\001 \001(\021\"y\n%getAvailableMapProcessin"
-    "gTypesRequest\022#\n\033grpcServerCompressionFo"
-    "rmat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\026\n\016avail"
-    "ableTypes\030\003 \001(\014\"]\n&getAvailableMapProces"
-    "singTypesResponse\022\026\n\016availableTypes\030\001 \001("
-    "\014\022\033\n\023xpcfGrpcReturnValue\030\002 \001(\021\"\217\001\n\035extra"
-    "ctImagesFromVideoRequest\022#\n\033grpcServerCo"
-    "mpressionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001"
-    "(\t\022\020\n\010videoURL\030\003 \001(\t\022\017\n\007headers\030\004 \001(\t\022\021\n"
-    "\timageUUID\030\005 \001(\t\"P\n\036extractImagesFromVid"
-    "eoResponse\022\021\n\timageUUID\030\001 \001(\t\022\033\n\023xpcfGrp"
-    "cReturnValue\030\002 \001(\021\"\227\001\n&getExtractImagesF"
-    "romVideoStatusRequest\022#\n\033grpcServerCompr"
-    "essionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022"
-    "\021\n\timageUUID\030\003 \001(\t\022\016\n\006status\030\004 \001(\021\022\020\n\010pr"
-    "ogress\030\005 \001(\002\"h\n\'getExtractImagesFromVide"
-    "oStatusResponse\022\016\n\006status\030\001 \001(\021\022\020\n\010progr"
-    "ess\030\002 \001(\002\022\033\n\023xpcfGrpcReturnValue\030\003 \001(\021\"\236"
-    "\001\n\033requestMapProcessingRequest\022#\n\033grpcSe"
+    "\t \001(\014\022\024\n\014geoReference\030\n \001(\014\"\325\001\n\022getMapIn"
+    "foResponse\022\017\n\007version\030\001 \001(\t\022\034\n\024globalDes"
+    "criptorType\030\002 \001(\021\022\026\n\016descriptorType\030\003 \001("
+    "\021\022\020\n\010dataSize\030\004 \001(\r\022\025\n\rareImageSaved\030\005 \001"
+    "(\010\022\034\n\024mapProcessingHistory\030\006 \001(\014\022\024\n\014geoR"
+    "eference\030\007 \001(\014\022\033\n\023xpcfGrpcReturnValue\030\010 "
+    "\001(\021\"x\n\020backupMapRequest\022#\n\033grpcServerCom"
+    "pressionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001("
+    "\t\022\017\n\007mapUUID\030\003 \001(\t\022\031\n\021compressedZipData\030"
+    "\004 \001(\014\"K\n\021backupMapResponse\022\031\n\021compressed"
+    "ZipData\030\001 \001(\014\022\033\n\023xpcfGrpcReturnValue\030\002 \001"
+    "(\021\"y\n\021restoreMapRequest\022#\n\033grpcServerCom"
+    "pressionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001("
+    "\t\022\017\n\007mapUUID\030\003 \001(\t\022\031\n\021compressedZipData\030"
+    "\004 \001(\014\"1\n\022restoreMapResponse\022\033\n\023xpcfGrpcR"
+    "eturnValue\030\001 \001(\021\"y\n%getAvailableMapProce"
+    "ssingTypesRequest\022#\n\033grpcServerCompressi"
+    "onFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\026\n\016a"
+    "vailableTypes\030\003 \001(\014\"]\n&getAvailableMapPr"
+    "ocessingTypesResponse\022\026\n\016availableTypes\030"
+    "\001 \001(\014\022\033\n\023xpcfGrpcReturnValue\030\002 \001(\021\"\217\001\n\035e"
+    "xtractImagesFromVideoRequest\022#\n\033grpcServ"
+    "erCompressionFormat\030\001 \001(\005\022\023\n\013accessToken"
+    "\030\002 \001(\t\022\020\n\010videoURL\030\003 \001(\t\022\017\n\007headers\030\004 \001("
+    "\t\022\021\n\timageUUID\030\005 \001(\t\"P\n\036extractImagesFro"
+    "mVideoResponse\022\021\n\timageUUID\030\001 \001(\t\022\033\n\023xpc"
+    "fGrpcReturnValue\030\002 \001(\021\"\227\001\n&getExtractIma"
+    "gesFromVideoStatusRequest\022#\n\033grpcServerC"
+    "ompressionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 "
+    "\001(\t\022\021\n\timageUUID\030\003 \001(\t\022\016\n\006status\030\004 \001(\021\022\020"
+    "\n\010progress\030\005 \001(\002\"h\n\'getExtractImagesFrom"
+    "VideoStatusResponse\022\016\n\006status\030\001 \001(\021\022\020\n\010p"
+    "rogress\030\002 \001(\002\022\033\n\023xpcfGrpcReturnValue\030\003 \001"
+    "(\021\"\236\001\n\033requestMapProcessingRequest\022#\n\033gr"
+    "pcServerCompressionFormat\030\001 \001(\005\022\023\n\013acces"
+    "sToken\030\002 \001(\t\022\026\n\016mapOrImageUUID\030\003 \001(\t\022\025\n\r"
+    "resultMapUUID\030\004 \001(\t\022\026\n\016processingType\030\005 "
+    "\001(\021\";\n\034requestMapProcessingResponse\022\033\n\023x"
+    "pcfGrpcReturnValue\030\001 \001(\021\"\252\001\n\035getMapProce"
+    "ssingStatusRequest\022#\n\033grpcServerCompress"
+    "ionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\025\n\r"
+    "resultMapUUID\030\003 \001(\t\022\016\n\006status\030\004 \001(\021\022\026\n\016p"
+    "rocessingType\030\005 \001(\021\022\020\n\010progress\030\006 \001(\002\"w\n"
+    "\036getMapProcessingStatusResponse\022\016\n\006statu"
+    "s\030\001 \001(\021\022\026\n\016processingType\030\002 \001(\021\022\020\n\010progr"
+    "ess\030\003 \001(\002\022\033\n\023xpcfGrpcReturnValue\030\004 \001(\021\"\231"
+    "\001\n\033getMapProcessingDataRequest\022#\n\033grpcSe"
     "rverCompressionFormat\030\001 \001(\005\022\023\n\013accessTok"
-    "en\030\002 \001(\t\022\026\n\016mapOrImageUUID\030\003 \001(\t\022\025\n\rresu"
-    "ltMapUUID\030\004 \001(\t\022\026\n\016processingType\030\005 \001(\021\""
-    ";\n\034requestMapProcessingResponse\022\033\n\023xpcfG"
-    "rpcReturnValue\030\001 \001(\021\"\252\001\n\035getMapProcessin"
-    "gStatusRequest\022#\n\033grpcServerCompressionF"
-    "ormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\025\n\rresu"
-    "ltMapUUID\030\003 \001(\t\022\016\n\006status\030\004 \001(\021\022\026\n\016proce"
-    "ssingType\030\005 \001(\021\022\020\n\010progress\030\006 \001(\002\"w\n\036get"
-    "MapProcessingStatusResponse\022\016\n\006status\030\001 "
-    "\001(\021\022\026\n\016processingType\030\002 \001(\021\022\020\n\010progress\030"
-    "\003 \001(\002\022\033\n\023xpcfGrpcReturnValue\030\004 \001(\021\"\231\001\n\033g"
-    "etMapProcessingDataRequest\022#\n\033grpcServer"
-    "CompressionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002"
-    " \001(\t\022\025\n\rresultMapUUID\030\003 \001(\t\022\022\n\npointClou"
-    "d\030\004 \001(\014\022\025\n\rkeyframePoses\030\005 \001(\014\"f\n\034getMap"
-    "ProcessingDataResponse\022\022\n\npointCloud\030\001 \001"
-    "(\014\022\025\n\rkeyframePoses\030\002 \001(\014\022\033\n\023xpcfGrpcRet"
-    "urnValue\030\003 \001(\021\"\177\n)getAvailableMapExportI"
-    "mportFormatsRequest\022#\n\033grpcServerCompres"
-    "sionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\030\n"
-    "\020availableFormats\030\003 \001(\014\"c\n*getAvailableM"
-    "apExportImportFormatsResponse\022\030\n\020availab"
-    "leFormats\030\001 \001(\014\022\033\n\023xpcfGrpcReturnValue\030\002"
-    " \001(\021\"\230\001\n\030exportMapToFormatRequest\022#\n\033grp"
-    "cServerCompressionFormat\030\001 \001(\005\022\023\n\013access"
-    "Token\030\002 \001(\t\022\017\n\007mapUUID\030\003 \001(\t\022\024\n\014exportFo"
-    "rmat\030\004 \001(\021\022\033\n\023compressedZipExport\030\005 \001(\014\""
-    "U\n\031exportMapToFormatResponse\022\033\n\023compress"
-    "edZipExport\030\001 \001(\014\022\033\n\023xpcfGrpcReturnValue"
-    "\030\002 \001(\021\"\232\001\n\032importMapFromFormatRequest\022#\n"
+    "en\030\002 \001(\t\022\025\n\rresultMapUUID\030\003 \001(\t\022\022\n\npoint"
+    "Cloud\030\004 \001(\014\022\025\n\rkeyframePoses\030\005 \001(\014\"f\n\034ge"
+    "tMapProcessingDataResponse\022\022\n\npointCloud"
+    "\030\001 \001(\014\022\025\n\rkeyframePoses\030\002 \001(\014\022\033\n\023xpcfGrp"
+    "cReturnValue\030\003 \001(\021\"\177\n)getAvailableMapExp"
+    "ortImportFormatsRequest\022#\n\033grpcServerCom"
+    "pressionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001("
+    "\t\022\030\n\020availableFormats\030\003 \001(\014\"c\n*getAvaila"
+    "bleMapExportImportFormatsResponse\022\030\n\020ava"
+    "ilableFormats\030\001 \001(\014\022\033\n\023xpcfGrpcReturnVal"
+    "ue\030\002 \001(\021\"\230\001\n\030exportMapToFormatRequest\022#\n"
     "\033grpcServerCompressionFormat\030\001 \001(\005\022\023\n\013ac"
-    "cessToken\030\002 \001(\t\022\017\n\007mapUUID\030\003 \001(\t\022\024\n\014impo"
-    "rtFormat\030\004 \001(\021\022\033\n\023compressedZipImport\030\005 "
-    "\001(\014\":\n\033importMapFromFormatResponse\022\033\n\023xp"
-    "cfGrpcReturnValue\030\001 \001(\0212\201\036\n\024grpcIFrontEn"
-    "dService\022_\n\016registerClient\022$.grpcIFrontE"
-    "nd.registerClientRequest\032%.grpcIFrontEnd"
-    ".registerClientResponse\"\000\022e\n\020unregisterC"
-    "lient\022&.grpcIFrontEnd.unregisterClientRe"
-    "quest\032\'.grpcIFrontEnd.unregisterClientRe"
-    "sponse\"\000\022h\n\021getAllClientsUUID\022\'.grpcIFro"
-    "ntEnd.getAllClientsUUIDRequest\032(.grpcIFr"
-    "ontEnd.getAllClientsUUIDResponse\"\000\022\\\n\rge"
-    "tDeviceInfo\022#.grpcIFrontEnd.getDeviceInf"
-    "oRequest\032$.grpcIFrontEnd.getDeviceInfoRe"
-    "sponse\"\000\022S\n\ninit_grpc0\022 .grpcIFrontEnd.i"
-    "nit_grpc0Request\032!.grpcIFrontEnd.init_gr"
-    "pc0Response\"\000\022S\n\ninit_grpc1\022 .grpcIFront"
-    "End.init_grpc1Request\032!.grpcIFrontEnd.in"
-    "it_grpc1Response\"\000\022D\n\005start\022\033.grpcIFront"
-    "End.startRequest\032\034.grpcIFrontEnd.startRe"
-    "sponse\"\000\022A\n\004stop\022\032.grpcIFrontEnd.stopReq"
-    "uest\032\033.grpcIFrontEnd.stopResponse\"\000\022h\n\021g"
-    "etProcessingMode\022\'.grpcIFrontEnd.getProc"
-    "essingModeRequest\032(.grpcIFrontEnd.getPro"
-    "cessingModeResponse\"\000\022\200\001\n\031setCameraParam"
-    "eters_grpc0\022/.grpcIFrontEnd.setCameraPar"
-    "ameters_grpc0Request\0320.grpcIFrontEnd.set"
-    "CameraParameters_grpc0Response\"\000\022\200\001\n\031set"
-    "CameraParameters_grpc1\022/.grpcIFrontEnd.s"
-    "etCameraParameters_grpc1Request\0320.grpcIF"
-    "rontEnd.setCameraParameters_grpc1Respons"
-    "e\"\000\022\203\001\n\032setRectificationParameters\0220.grp"
-    "cIFrontEnd.setRectificationParametersReq"
-    "uest\0321.grpcIFrontEnd.setRectificationPar"
-    "ametersResponse\"\000\022n\n\023getCameraParameters"
-    "\022).grpcIFrontEnd.getCameraParametersRequ"
-    "est\032*.grpcIFrontEnd.getCameraParametersR"
-    "esponse\"\000\022n\n\023imageProcessRequest\022).grpcI"
-    "FrontEnd.imageProcessRequestRequest\032*.gr"
-    "pcIFrontEnd.imageProcessRequestResponse\""
-    "\000\022t\n\025getMappingDataRequest\022+.grpcIFrontE"
-    "nd.getMappingDataRequestRequest\032,.grpcIF"
-    "rontEnd.getMappingDataRequestResponse\"\000\022"
-    "\\\n\rgetClientPose\022#.grpcIFrontEnd.getClie"
-    "ntPoseRequest\032$.grpcIFrontEnd.getClientP"
-    "oseResponse\"\000\022P\n\tcreateMap\022\037.grpcIFrontE"
-    "nd.createMapRequest\032 .grpcIFrontEnd.crea"
-    "teMapResponse\"\000\022P\n\tdeleteMap\022\037.grpcIFron"
-    "tEnd.deleteMapRequest\032 .grpcIFrontEnd.de"
-    "leteMapResponse\"\000\022_\n\016getAllMapsUUID\022$.gr"
-    "pcIFrontEnd.getAllMapsUUIDRequest\032%.grpc"
-    "IFrontEnd.getAllMapsUUIDResponse\"\000\022e\n\020ge"
-    "tClientMapUUID\022&.grpcIFrontEnd.getClient"
-    "MapUUIDRequest\032\'.grpcIFrontEnd.getClient"
-    "MapUUIDResponse\"\000\022n\n\023getClientInfoForMap"
-    "\022).grpcIFrontEnd.getClientInfoForMapRequ"
-    "est\032*.grpcIFrontEnd.getClientInfoForMapR"
-    "esponse\"\000\022\\\n\rgetMapRequest\022#.grpcIFrontE"
-    "nd.getMapRequestRequest\032$.grpcIFrontEnd."
-    "getMapRequestResponse\"\000\022\\\n\rsetMapRequest"
-    "\022#.grpcIFrontEnd.setMapRequestRequest\032$."
-    "grpcIFrontEnd.setMapRequestResponse\"\000\022q\n"
-    "\024getPointCloudRequest\022*.grpcIFrontEnd.ge"
-    "tPointCloudRequestRequest\032+.grpcIFrontEn"
-    "d.getPointCloudRequestResponse\"\000\022S\n\ngetM"
-    "apInfo\022 .grpcIFrontEnd.getMapInfoRequest"
-    "\032!.grpcIFrontEnd.getMapInfoResponse\"\000\022P\n"
-    "\tbackupMap\022\037.grpcIFrontEnd.backupMapRequ"
-    "est\032 .grpcIFrontEnd.backupMapResponse\"\000\022"
-    "S\n\nrestoreMap\022 .grpcIFrontEnd.restoreMap"
-    "Request\032!.grpcIFrontEnd.restoreMapRespon"
-    "se\"\000\022\217\001\n\036getAvailableMapProcessingTypes\022"
-    "4.grpcIFrontEnd.getAvailableMapProcessin"
-    "gTypesRequest\0325.grpcIFrontEnd.getAvailab"
-    "leMapProcessingTypesResponse\"\000\022w\n\026extrac"
-    "tImagesFromVideo\022,.grpcIFrontEnd.extract"
-    "ImagesFromVideoRequest\032-.grpcIFrontEnd.e"
-    "xtractImagesFromVideoResponse\"\000\022\222\001\n\037getE"
-    "xtractImagesFromVideoStatus\0225.grpcIFront"
-    "End.getExtractImagesFromVideoStatusReque"
-    "st\0326.grpcIFrontEnd.getExtractImagesFromV"
-    "ideoStatusResponse\"\000\022q\n\024requestMapProces"
-    "sing\022*.grpcIFrontEnd.requestMapProcessin"
-    "gRequest\032+.grpcIFrontEnd.requestMapProce"
-    "ssingResponse\"\000\022w\n\026getMapProcessingStatu"
-    "s\022,.grpcIFrontEnd.getMapProcessingStatus"
-    "Request\032-.grpcIFrontEnd.getMapProcessing"
-    "StatusResponse\"\000\022q\n\024getMapProcessingData"
-    "\022*.grpcIFrontEnd.getMapProcessingDataReq"
-    "uest\032+.grpcIFrontEnd.getMapProcessingDat"
-    "aResponse\"\000\022\233\001\n\"getAvailableMapExportImp"
-    "ortFormats\0228.grpcIFrontEnd.getAvailableM"
-    "apExportImportFormatsRequest\0329.grpcIFron"
-    "tEnd.getAvailableMapExportImportFormatsR"
-    "esponse\"\000\022h\n\021exportMapToFormat\022\'.grpcIFr"
-    "ontEnd.exportMapToFormatRequest\032(.grpcIF"
-    "rontEnd.exportMapToFormatResponse\"\000\022n\n\023i"
-    "mportMapFromFormat\022).grpcIFrontEnd.impor"
-    "tMapFromFormatRequest\032*.grpcIFrontEnd.im"
-    "portMapFromFormatResponse\"\000b\006proto3"
+    "cessToken\030\002 \001(\t\022\017\n\007mapUUID\030\003 \001(\t\022\024\n\014expo"
+    "rtFormat\030\004 \001(\021\022\033\n\023compressedZipExport\030\005 "
+    "\001(\014\"U\n\031exportMapToFormatResponse\022\033\n\023comp"
+    "ressedZipExport\030\001 \001(\014\022\033\n\023xpcfGrpcReturnV"
+    "alue\030\002 \001(\021\"\232\001\n\032importMapFromFormatReques"
+    "t\022#\n\033grpcServerCompressionFormat\030\001 \001(\005\022\023"
+    "\n\013accessToken\030\002 \001(\t\022\017\n\007mapUUID\030\003 \001(\t\022\024\n\014"
+    "importFormat\030\004 \001(\021\022\033\n\023compressedZipImpor"
+    "t\030\005 \001(\014\":\n\033importMapFromFormatResponse\022\033"
+    "\n\023xpcfGrpcReturnValue\030\001 \001(\021\"|\n\031setMapGeo"
+    "ReferenceRequest\022#\n\033grpcServerCompressio"
+    "nFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\017\n\007ma"
+    "pUUID\030\003 \001(\t\022\024\n\014geoReference\030\004 \001(\014\"9\n\032set"
+    "MapGeoReferenceResponse\022\033\n\023xpcfGrpcRetur"
+    "nValue\030\001 \001(\021\"|\n\031getMapGeoReferenceReques"
+    "t\022#\n\033grpcServerCompressionFormat\030\001 \001(\005\022\023"
+    "\n\013accessToken\030\002 \001(\t\022\017\n\007mapUUID\030\003 \001(\t\022\024\n\014"
+    "geoReference\030\004 \001(\014\"O\n\032getMapGeoReference"
+    "Response\022\024\n\014geoReference\030\001 \001(\014\022\033\n\023xpcfGr"
+    "pcReturnValue\030\002 \001(\021\"\177\n\031isMapGeoReference"
+    "dRequest\022#\n\033grpcServerCompressionFormat\030"
+    "\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\017\n\007mapUUID\030\003 "
+    "\001(\t\022\027\n\017isGeoReferenced\030\004 \001(\010\"R\n\032isMapGeo"
+    "ReferencedResponse\022\027\n\017isGeoReferenced\030\001 "
+    "\001(\010\022\033\n\023xpcfGrpcReturnValue\030\002 \001(\021\"x\n\027getC"
+    "lientGeoPoseRequest\022#\n\033grpcServerCompres"
+    "sionFormat\030\001 \001(\005\022\023\n\013accessToken\030\002 \001(\t\022\022\n"
+    "\nclientUUID\030\003 \001(\t\022\017\n\007geoPose\030\004 \001(\014\"H\n\030ge"
+    "tClientGeoPoseResponse\022\017\n\007geoPose\030\001 \001(\014\022"
+    "\033\n\023xpcfGrpcReturnValue\030\002 \001(\0212\257!\n\024grpcIFr"
+    "ontEndService\022_\n\016registerClient\022$.grpcIF"
+    "rontEnd.registerClientRequest\032%.grpcIFro"
+    "ntEnd.registerClientResponse\"\000\022e\n\020unregi"
+    "sterClient\022&.grpcIFrontEnd.unregisterCli"
+    "entRequest\032\'.grpcIFrontEnd.unregisterCli"
+    "entResponse\"\000\022h\n\021getAllClientsUUID\022\'.grp"
+    "cIFrontEnd.getAllClientsUUIDRequest\032(.gr"
+    "pcIFrontEnd.getAllClientsUUIDResponse\"\000\022"
+    "\\\n\rgetDeviceInfo\022#.grpcIFrontEnd.getDevi"
+    "ceInfoRequest\032$.grpcIFrontEnd.getDeviceI"
+    "nfoResponse\"\000\022S\n\ninit_grpc0\022 .grpcIFront"
+    "End.init_grpc0Request\032!.grpcIFrontEnd.in"
+    "it_grpc0Response\"\000\022S\n\ninit_grpc1\022 .grpcI"
+    "FrontEnd.init_grpc1Request\032!.grpcIFrontE"
+    "nd.init_grpc1Response\"\000\022D\n\005start\022\033.grpcI"
+    "FrontEnd.startRequest\032\034.grpcIFrontEnd.st"
+    "artResponse\"\000\022A\n\004stop\022\032.grpcIFrontEnd.st"
+    "opRequest\032\033.grpcIFrontEnd.stopResponse\"\000"
+    "\022h\n\021getProcessingMode\022\'.grpcIFrontEnd.ge"
+    "tProcessingModeRequest\032(.grpcIFrontEnd.g"
+    "etProcessingModeResponse\"\000\022\200\001\n\031setCamera"
+    "Parameters_grpc0\022/.grpcIFrontEnd.setCame"
+    "raParameters_grpc0Request\0320.grpcIFrontEn"
+    "d.setCameraParameters_grpc0Response\"\000\022\200\001"
+    "\n\031setCameraParameters_grpc1\022/.grpcIFront"
+    "End.setCameraParameters_grpc1Request\0320.g"
+    "rpcIFrontEnd.setCameraParameters_grpc1Re"
+    "sponse\"\000\022\203\001\n\032setRectificationParameters\022"
+    "0.grpcIFrontEnd.setRectificationParamete"
+    "rsRequest\0321.grpcIFrontEnd.setRectificati"
+    "onParametersResponse\"\000\022n\n\023getCameraParam"
+    "eters\022).grpcIFrontEnd.getCameraParameter"
+    "sRequest\032*.grpcIFrontEnd.getCameraParame"
+    "tersResponse\"\000\022n\n\023imageProcessRequest\022)."
+    "grpcIFrontEnd.imageProcessRequestRequest"
+    "\032*.grpcIFrontEnd.imageProcessRequestResp"
+    "onse\"\000\022t\n\025getMappingDataRequest\022+.grpcIF"
+    "rontEnd.getMappingDataRequestRequest\032,.g"
+    "rpcIFrontEnd.getMappingDataRequestRespon"
+    "se\"\000\022\\\n\rgetClientPose\022#.grpcIFrontEnd.ge"
+    "tClientPoseRequest\032$.grpcIFrontEnd.getCl"
+    "ientPoseResponse\"\000\022P\n\tcreateMap\022\037.grpcIF"
+    "rontEnd.createMapRequest\032 .grpcIFrontEnd"
+    ".createMapResponse\"\000\022P\n\tdeleteMap\022\037.grpc"
+    "IFrontEnd.deleteMapRequest\032 .grpcIFrontE"
+    "nd.deleteMapResponse\"\000\022_\n\016getAllMapsUUID"
+    "\022$.grpcIFrontEnd.getAllMapsUUIDRequest\032%"
+    ".grpcIFrontEnd.getAllMapsUUIDResponse\"\000\022"
+    "e\n\020getClientMapUUID\022&.grpcIFrontEnd.getC"
+    "lientMapUUIDRequest\032\'.grpcIFrontEnd.getC"
+    "lientMapUUIDResponse\"\000\022n\n\023getClientInfoF"
+    "orMap\022).grpcIFrontEnd.getClientInfoForMa"
+    "pRequest\032*.grpcIFrontEnd.getClientInfoFo"
+    "rMapResponse\"\000\022\\\n\rgetMapRequest\022#.grpcIF"
+    "rontEnd.getMapRequestRequest\032$.grpcIFron"
+    "tEnd.getMapRequestResponse\"\000\022\\\n\rsetMapRe"
+    "quest\022#.grpcIFrontEnd.setMapRequestReque"
+    "st\032$.grpcIFrontEnd.setMapRequestResponse"
+    "\"\000\022q\n\024getPointCloudRequest\022*.grpcIFrontE"
+    "nd.getPointCloudRequestRequest\032+.grpcIFr"
+    "ontEnd.getPointCloudRequestResponse\"\000\022S\n"
+    "\ngetMapInfo\022 .grpcIFrontEnd.getMapInfoRe"
+    "quest\032!.grpcIFrontEnd.getMapInfoResponse"
+    "\"\000\022P\n\tbackupMap\022\037.grpcIFrontEnd.backupMa"
+    "pRequest\032 .grpcIFrontEnd.backupMapRespon"
+    "se\"\000\022S\n\nrestoreMap\022 .grpcIFrontEnd.resto"
+    "reMapRequest\032!.grpcIFrontEnd.restoreMapR"
+    "esponse\"\000\022\217\001\n\036getAvailableMapProcessingT"
+    "ypes\0224.grpcIFrontEnd.getAvailableMapProc"
+    "essingTypesRequest\0325.grpcIFrontEnd.getAv"
+    "ailableMapProcessingTypesResponse\"\000\022w\n\026e"
+    "xtractImagesFromVideo\022,.grpcIFrontEnd.ex"
+    "tractImagesFromVideoRequest\032-.grpcIFront"
+    "End.extractImagesFromVideoResponse\"\000\022\222\001\n"
+    "\037getExtractImagesFromVideoStatus\0225.grpcI"
+    "FrontEnd.getExtractImagesFromVideoStatus"
+    "Request\0326.grpcIFrontEnd.getExtractImages"
+    "FromVideoStatusResponse\"\000\022q\n\024requestMapP"
+    "rocessing\022*.grpcIFrontEnd.requestMapProc"
+    "essingRequest\032+.grpcIFrontEnd.requestMap"
+    "ProcessingResponse\"\000\022w\n\026getMapProcessing"
+    "Status\022,.grpcIFrontEnd.getMapProcessingS"
+    "tatusRequest\032-.grpcIFrontEnd.getMapProce"
+    "ssingStatusResponse\"\000\022q\n\024getMapProcessin"
+    "gData\022*.grpcIFrontEnd.getMapProcessingDa"
+    "taRequest\032+.grpcIFrontEnd.getMapProcessi"
+    "ngDataResponse\"\000\022\233\001\n\"getAvailableMapExpo"
+    "rtImportFormats\0228.grpcIFrontEnd.getAvail"
+    "ableMapExportImportFormatsRequest\0329.grpc"
+    "IFrontEnd.getAvailableMapExportImportFor"
+    "matsResponse\"\000\022h\n\021exportMapToFormat\022\'.gr"
+    "pcIFrontEnd.exportMapToFormatRequest\032(.g"
+    "rpcIFrontEnd.exportMapToFormatResponse\"\000"
+    "\022n\n\023importMapFromFormat\022).grpcIFrontEnd."
+    "importMapFromFormatRequest\032*.grpcIFrontE"
+    "nd.importMapFromFormatResponse\"\000\022k\n\022setM"
+    "apGeoReference\022(.grpcIFrontEnd.setMapGeo"
+    "ReferenceRequest\032).grpcIFrontEnd.setMapG"
+    "eoReferenceResponse\"\000\022k\n\022getMapGeoRefere"
+    "nce\022(.grpcIFrontEnd.getMapGeoReferenceRe"
+    "quest\032).grpcIFrontEnd.getMapGeoReference"
+    "Response\"\000\022k\n\022isMapGeoReferenced\022(.grpcI"
+    "FrontEnd.isMapGeoReferencedRequest\032).grp"
+    "cIFrontEnd.isMapGeoReferencedResponse\"\000\022"
+    "e\n\020getClientGeoPose\022&.grpcIFrontEnd.getC"
+    "lientGeoPoseRequest\032\'.grpcIFrontEnd.getC"
+    "lientGeoPoseResponse\"\000b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_grpcIFrontEndService_2eproto_deps[1] = {
@@ -3428,13 +3797,13 @@ static ::absl::once_flag descriptor_table_grpcIFrontEndService_2eproto_once;
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_grpcIFrontEndService_2eproto = {
     false,
     false,
-    11955,
+    13230,
     descriptor_table_protodef_grpcIFrontEndService_2eproto,
     "grpcIFrontEndService.proto",
     &descriptor_table_grpcIFrontEndService_2eproto_once,
     descriptor_table_grpcIFrontEndService_2eproto_deps,
     1,
-    72,
+    80,
     schemas,
     file_default_instances,
     TableStruct_grpcIFrontEndService_2eproto::offsets,
@@ -19855,7 +20224,8 @@ PROTOBUF_NDEBUG_INLINE getMapInfoRequest::Impl_::Impl_(
         accesstoken_(arena, from.accesstoken_),
         mapuuid_(arena, from.mapuuid_),
         version_(arena, from.version_),
-        mapprocessinghistory_(arena, from.mapprocessinghistory_) {}
+        mapprocessinghistory_(arena, from.mapprocessinghistory_),
+        georeference_(arena, from.georeference_) {}
 
 getMapInfoRequest::getMapInfoRequest(
     ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
@@ -19887,7 +20257,8 @@ PROTOBUF_NDEBUG_INLINE getMapInfoRequest::Impl_::Impl_(
         accesstoken_(arena),
         mapuuid_(arena),
         version_(arena),
-        mapprocessinghistory_(arena) {}
+        mapprocessinghistory_(arena),
+        georeference_(arena) {}
 
 inline void getMapInfoRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
   new (&_impl_) Impl_(internal_visibility(), arena);
@@ -19913,6 +20284,7 @@ inline void getMapInfoRequest::SharedDtor(MessageLite& self) {
   this_._impl_.mapuuid_.Destroy();
   this_._impl_.version_.Destroy();
   this_._impl_.mapprocessinghistory_.Destroy();
+  this_._impl_.georeference_.Destroy();
   this_._impl_.~Impl_();
 }
 
@@ -19959,16 +20331,16 @@ getMapInfoRequest::GetClassData() const {
   return getMapInfoRequest_class_data_.base();
 }
 PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
-const ::_pbi::TcParseTable<4, 9, 0, 73, 2>
+const ::_pbi::TcParseTable<4, 10, 0, 73, 2>
 getMapInfoRequest::_table_ = {
   {
     PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_._has_bits_),
     0, // no _extensions_
-    9, 120,  // max_field_number, fast_idx_mask
+    10, 120,  // max_field_number, fast_idx_mask
     offsetof(decltype(_table_), field_lookup_table),
-    4294966784,  // skipmap
+    4294966272,  // skipmap
     offsetof(decltype(_table_), field_entries),
-    9,  // num_field_entries
+    10,  // num_field_entries
     0,  // num_aux_entries
     offsetof(decltype(_table_), field_names),  // no aux_entries
     getMapInfoRequest_class_data_.base(),
@@ -19980,8 +20352,8 @@ getMapInfoRequest::_table_ = {
   }, {{
     {::_pbi::TcParser::MiniParse, {}},
     // int32 grpcServerCompressionFormat = 1;
-    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(getMapInfoRequest, _impl_.grpcservercompressionformat_), 4>(),
-     {8, 4, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.grpcservercompressionformat_)}},
+    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(getMapInfoRequest, _impl_.grpcservercompressionformat_), 5>(),
+     {8, 5, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.grpcservercompressionformat_)}},
     // string accessToken = 2;
     {::_pbi::TcParser::FastUS1,
      {18, 0, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.accesstoken_)}},
@@ -19993,20 +20365,22 @@ getMapInfoRequest::_table_ = {
      {34, 2, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.version_)}},
     // sint32 globalDescriptorType = 5;
     {::_pbi::TcParser::FastZ32S1,
-     {40, 5, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.globaldescriptortype_)}},
+     {40, 6, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.globaldescriptortype_)}},
     // sint32 descriptorType = 6;
     {::_pbi::TcParser::FastZ32S1,
-     {48, 6, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.descriptortype_)}},
+     {48, 7, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.descriptortype_)}},
     // uint32 dataSize = 7;
-    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(getMapInfoRequest, _impl_.datasize_), 7>(),
-     {56, 7, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.datasize_)}},
+    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(getMapInfoRequest, _impl_.datasize_), 8>(),
+     {56, 8, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.datasize_)}},
     // bool areImageSaved = 8;
-    {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(getMapInfoRequest, _impl_.areimagesaved_), 8>(),
-     {64, 8, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.areimagesaved_)}},
+    {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(getMapInfoRequest, _impl_.areimagesaved_), 9>(),
+     {64, 9, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.areimagesaved_)}},
     // bytes mapProcessingHistory = 9;
     {::_pbi::TcParser::FastBS1,
      {74, 3, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.mapprocessinghistory_)}},
-    {::_pbi::TcParser::MiniParse, {}},
+    // bytes geoReference = 10;
+    {::_pbi::TcParser::FastBS1,
+     {82, 4, 0, PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.georeference_)}},
     {::_pbi::TcParser::MiniParse, {}},
     {::_pbi::TcParser::MiniParse, {}},
     {::_pbi::TcParser::MiniParse, {}},
@@ -20016,7 +20390,7 @@ getMapInfoRequest::_table_ = {
     65535, 65535
   }}, {{
     // int32 grpcServerCompressionFormat = 1;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.grpcservercompressionformat_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.grpcservercompressionformat_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
     // string accessToken = 2;
     {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.accesstoken_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
     // string mapUUID = 3;
@@ -20024,15 +20398,17 @@ getMapInfoRequest::_table_ = {
     // string version = 4;
     {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.version_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
     // sint32 globalDescriptorType = 5;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.globaldescriptortype_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.globaldescriptortype_), _Internal::kHasBitsOffset + 6, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
     // sint32 descriptorType = 6;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.descriptortype_), _Internal::kHasBitsOffset + 6, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.descriptortype_), _Internal::kHasBitsOffset + 7, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
     // uint32 dataSize = 7;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.datasize_), _Internal::kHasBitsOffset + 7, 0, (0 | ::_fl::kFcOptional | ::_fl::kUInt32)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.datasize_), _Internal::kHasBitsOffset + 8, 0, (0 | ::_fl::kFcOptional | ::_fl::kUInt32)},
     // bool areImageSaved = 8;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.areimagesaved_), _Internal::kHasBitsOffset + 8, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.areimagesaved_), _Internal::kHasBitsOffset + 9, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
     // bytes mapProcessingHistory = 9;
     {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.mapprocessinghistory_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
+    // bytes geoReference = 10;
+    {PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.georeference_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
   }},
   // no aux_entries
   {{
@@ -20051,7 +20427,7 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
   (void) cached_has_bits;
 
   cached_has_bits = _impl_._has_bits_[0];
-  if ((cached_has_bits & 0x0000000fU) != 0) {
+  if ((cached_has_bits & 0x0000001fU) != 0) {
     if ((cached_has_bits & 0x00000001U) != 0) {
       _impl_.accesstoken_.ClearNonDefaultToEmpty();
     }
@@ -20064,13 +20440,20 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
     if ((cached_has_bits & 0x00000008U) != 0) {
       _impl_.mapprocessinghistory_.ClearNonDefaultToEmpty();
     }
+    if ((cached_has_bits & 0x00000010U) != 0) {
+      _impl_.georeference_.ClearNonDefaultToEmpty();
+    }
   }
-  if ((cached_has_bits & 0x000000f0U) != 0) {
+  if ((cached_has_bits & 0x000000e0U) != 0) {
     ::memset(&_impl_.grpcservercompressionformat_, 0, static_cast<::size_t>(
-        reinterpret_cast<char*>(&_impl_.datasize_) -
-        reinterpret_cast<char*>(&_impl_.grpcservercompressionformat_)) + sizeof(_impl_.datasize_));
+        reinterpret_cast<char*>(&_impl_.descriptortype_) -
+        reinterpret_cast<char*>(&_impl_.grpcservercompressionformat_)) + sizeof(_impl_.descriptortype_));
   }
-  _impl_.areimagesaved_ = false;
+  if ((cached_has_bits & 0x00000300U) != 0) {
+    ::memset(&_impl_.datasize_, 0, static_cast<::size_t>(
+        reinterpret_cast<char*>(&_impl_.areimagesaved_) -
+        reinterpret_cast<char*>(&_impl_.datasize_)) + sizeof(_impl_.areimagesaved_));
+  }
   _impl_._has_bits_.Clear();
   _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
 }
@@ -20094,7 +20477,7 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
   (void)cached_has_bits;
 
   // int32 grpcServerCompressionFormat = 1;
-  if ((this_._impl_._has_bits_[0] & 0x00000010U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000020U) != 0) {
     if (this_._internal_grpcservercompressionformat() != 0) {
       target =
           ::google::protobuf::internal::WireFormatLite::WriteInt32ToArrayWithField<1>(
@@ -20133,7 +20516,7 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
   }
 
   // sint32 globalDescriptorType = 5;
-  if ((this_._impl_._has_bits_[0] & 0x00000020U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000040U) != 0) {
     if (this_._internal_globaldescriptortype() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
@@ -20142,7 +20525,7 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
   }
 
   // sint32 descriptorType = 6;
-  if ((this_._impl_._has_bits_[0] & 0x00000040U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000080U) != 0) {
     if (this_._internal_descriptortype() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
@@ -20151,7 +20534,7 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
   }
 
   // uint32 dataSize = 7;
-  if ((this_._impl_._has_bits_[0] & 0x00000080U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000100U) != 0) {
     if (this_._internal_datasize() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteUInt32ToArray(
@@ -20160,7 +20543,7 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
   }
 
   // bool areImageSaved = 8;
-  if ((this_._impl_._has_bits_[0] & 0x00000100U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000200U) != 0) {
     if (this_._internal_areimagesaved() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteBoolToArray(
@@ -20173,6 +20556,14 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
     if (!this_._internal_mapprocessinghistory().empty()) {
       const ::std::string& _s = this_._internal_mapprocessinghistory();
       target = stream->WriteBytesMaybeAliased(9, _s, target);
+    }
+  }
+
+  // bytes geoReference = 10;
+  if ((this_._impl_._has_bits_[0] & 0x00000010U) != 0) {
+    if (!this_._internal_georeference().empty()) {
+      const ::std::string& _s = this_._internal_georeference();
+      target = stream->WriteBytesMaybeAliased(10, _s, target);
     }
   }
 
@@ -20230,38 +20621,45 @@ PROTOBUF_NOINLINE void getMapInfoRequest::Clear() {
                                         this_._internal_mapprocessinghistory());
       }
     }
-    // int32 grpcServerCompressionFormat = 1;
+    // bytes geoReference = 10;
     if ((cached_has_bits & 0x00000010U) != 0) {
+      if (!this_._internal_georeference().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::BytesSize(
+                                        this_._internal_georeference());
+      }
+    }
+    // int32 grpcServerCompressionFormat = 1;
+    if ((cached_has_bits & 0x00000020U) != 0) {
       if (this_._internal_grpcservercompressionformat() != 0) {
         total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(
             this_._internal_grpcservercompressionformat());
       }
     }
     // sint32 globalDescriptorType = 5;
-    if ((cached_has_bits & 0x00000020U) != 0) {
+    if ((cached_has_bits & 0x00000040U) != 0) {
       if (this_._internal_globaldescriptortype() != 0) {
         total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
             this_._internal_globaldescriptortype());
       }
     }
     // sint32 descriptorType = 6;
-    if ((cached_has_bits & 0x00000040U) != 0) {
+    if ((cached_has_bits & 0x00000080U) != 0) {
       if (this_._internal_descriptortype() != 0) {
         total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
             this_._internal_descriptortype());
       }
     }
+  }
+  if ((cached_has_bits & 0x00000300U) != 0) {
     // uint32 dataSize = 7;
-    if ((cached_has_bits & 0x00000080U) != 0) {
+    if ((cached_has_bits & 0x00000100U) != 0) {
       if (this_._internal_datasize() != 0) {
         total_size += ::_pbi::WireFormatLite::UInt32SizePlusOne(
             this_._internal_datasize());
       }
     }
-  }
-   {
     // bool areImageSaved = 8;
-    if ((cached_has_bits & 0x00000100U) != 0) {
+    if ((cached_has_bits & 0x00000200U) != 0) {
       if (this_._internal_areimagesaved() != 0) {
         total_size += 2;
       }
@@ -20321,29 +20719,40 @@ void getMapInfoRequest::MergeImpl(::google::protobuf::MessageLite& to_msg, const
       }
     }
     if ((cached_has_bits & 0x00000010U) != 0) {
+      if (!from._internal_georeference().empty()) {
+        _this->_internal_set_georeference(from._internal_georeference());
+      } else {
+        if (_this->_impl_.georeference_.IsDefault()) {
+          _this->_internal_set_georeference("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000020U) != 0) {
       if (from._internal_grpcservercompressionformat() != 0) {
         _this->_impl_.grpcservercompressionformat_ = from._impl_.grpcservercompressionformat_;
       }
     }
-    if ((cached_has_bits & 0x00000020U) != 0) {
+    if ((cached_has_bits & 0x00000040U) != 0) {
       if (from._internal_globaldescriptortype() != 0) {
         _this->_impl_.globaldescriptortype_ = from._impl_.globaldescriptortype_;
       }
     }
-    if ((cached_has_bits & 0x00000040U) != 0) {
+    if ((cached_has_bits & 0x00000080U) != 0) {
       if (from._internal_descriptortype() != 0) {
         _this->_impl_.descriptortype_ = from._impl_.descriptortype_;
       }
     }
-    if ((cached_has_bits & 0x00000080U) != 0) {
+  }
+  if ((cached_has_bits & 0x00000300U) != 0) {
+    if ((cached_has_bits & 0x00000100U) != 0) {
       if (from._internal_datasize() != 0) {
         _this->_impl_.datasize_ = from._impl_.datasize_;
       }
     }
-  }
-  if ((cached_has_bits & 0x00000100U) != 0) {
-    if (from._internal_areimagesaved() != 0) {
-      _this->_impl_.areimagesaved_ = from._impl_.areimagesaved_;
+    if ((cached_has_bits & 0x00000200U) != 0) {
+      if (from._internal_areimagesaved() != 0) {
+        _this->_impl_.areimagesaved_ = from._impl_.areimagesaved_;
+      }
     }
   }
   _this->_impl_._has_bits_[0] |= cached_has_bits;
@@ -20368,6 +20777,7 @@ void getMapInfoRequest::InternalSwap(getMapInfoRequest* PROTOBUF_RESTRICT PROTOB
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.mapuuid_, &other->_impl_.mapuuid_, arena);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.version_, &other->_impl_.version_, arena);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.mapprocessinghistory_, &other->_impl_.mapprocessinghistory_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.georeference_, &other->_impl_.georeference_, arena);
   ::google::protobuf::internal::memswap<
       PROTOBUF_FIELD_OFFSET(getMapInfoRequest, _impl_.areimagesaved_)
       + sizeof(getMapInfoRequest::_impl_.areimagesaved_)
@@ -20405,7 +20815,8 @@ PROTOBUF_NDEBUG_INLINE getMapInfoResponse::Impl_::Impl_(
       : _has_bits_{from._has_bits_},
         _cached_size_{0},
         version_(arena, from.version_),
-        mapprocessinghistory_(arena, from.mapprocessinghistory_) {}
+        mapprocessinghistory_(arena, from.mapprocessinghistory_),
+        georeference_(arena, from.georeference_) {}
 
 getMapInfoResponse::getMapInfoResponse(
     ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
@@ -20435,7 +20846,8 @@ PROTOBUF_NDEBUG_INLINE getMapInfoResponse::Impl_::Impl_(
     [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
       : _cached_size_{0},
         version_(arena),
-        mapprocessinghistory_(arena) {}
+        mapprocessinghistory_(arena),
+        georeference_(arena) {}
 
 inline void getMapInfoResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
   new (&_impl_) Impl_(internal_visibility(), arena);
@@ -20459,6 +20871,7 @@ inline void getMapInfoResponse::SharedDtor(MessageLite& self) {
   ABSL_DCHECK(this_.GetArena() == nullptr);
   this_._impl_.version_.Destroy();
   this_._impl_.mapprocessinghistory_.Destroy();
+  this_._impl_.georeference_.Destroy();
   this_._impl_.~Impl_();
 }
 
@@ -20505,16 +20918,16 @@ getMapInfoResponse::GetClassData() const {
   return getMapInfoResponse_class_data_.base();
 }
 PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
-const ::_pbi::TcParseTable<3, 7, 0, 48, 2>
+const ::_pbi::TcParseTable<3, 8, 0, 56, 2>
 getMapInfoResponse::_table_ = {
   {
     PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_._has_bits_),
     0, // no _extensions_
-    7, 56,  // max_field_number, fast_idx_mask
+    8, 56,  // max_field_number, fast_idx_mask
     offsetof(decltype(_table_), field_lookup_table),
-    4294967168,  // skipmap
+    4294967040,  // skipmap
     offsetof(decltype(_table_), field_entries),
-    7,  // num_field_entries
+    8,  // num_field_entries
     0,  // num_aux_entries
     offsetof(decltype(_table_), field_names),  // no aux_entries
     getMapInfoResponse_class_data_.base(),
@@ -20524,49 +20937,53 @@ getMapInfoResponse::_table_ = {
     ::_pbi::TcParser::GetTable<::grpcIFrontEnd::getMapInfoResponse>(),  // to_prefetch
     #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
   }, {{
-    {::_pbi::TcParser::MiniParse, {}},
+    // sint32 xpcfGrpcReturnValue = 8;
+    {::_pbi::TcParser::FastZ32S1,
+     {64, 7, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.xpcfgrpcreturnvalue_)}},
     // string version = 1;
     {::_pbi::TcParser::FastUS1,
      {10, 0, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.version_)}},
     // sint32 globalDescriptorType = 2;
     {::_pbi::TcParser::FastZ32S1,
-     {16, 2, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.globaldescriptortype_)}},
+     {16, 3, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.globaldescriptortype_)}},
     // sint32 descriptorType = 3;
     {::_pbi::TcParser::FastZ32S1,
-     {24, 3, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.descriptortype_)}},
+     {24, 4, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.descriptortype_)}},
     // uint32 dataSize = 4;
-    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(getMapInfoResponse, _impl_.datasize_), 4>(),
-     {32, 4, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.datasize_)}},
+    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(getMapInfoResponse, _impl_.datasize_), 5>(),
+     {32, 5, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.datasize_)}},
     // bool areImageSaved = 5;
-    {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(getMapInfoResponse, _impl_.areimagesaved_), 5>(),
-     {40, 5, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.areimagesaved_)}},
+    {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(getMapInfoResponse, _impl_.areimagesaved_), 6>(),
+     {40, 6, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.areimagesaved_)}},
     // bytes mapProcessingHistory = 6;
     {::_pbi::TcParser::FastBS1,
      {50, 1, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.mapprocessinghistory_)}},
-    // sint32 xpcfGrpcReturnValue = 7;
-    {::_pbi::TcParser::FastZ32S1,
-     {56, 6, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.xpcfgrpcreturnvalue_)}},
+    // bytes geoReference = 7;
+    {::_pbi::TcParser::FastBS1,
+     {58, 2, 0, PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.georeference_)}},
   }}, {{
     65535, 65535
   }}, {{
     // string version = 1;
     {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.version_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
     // sint32 globalDescriptorType = 2;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.globaldescriptortype_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.globaldescriptortype_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
     // sint32 descriptorType = 3;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.descriptortype_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.descriptortype_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
     // uint32 dataSize = 4;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.datasize_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kUInt32)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.datasize_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kUInt32)},
     // bool areImageSaved = 5;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.areimagesaved_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.areimagesaved_), _Internal::kHasBitsOffset + 6, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
     // bytes mapProcessingHistory = 6;
     {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.mapprocessinghistory_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
-    // sint32 xpcfGrpcReturnValue = 7;
-    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.xpcfgrpcreturnvalue_), _Internal::kHasBitsOffset + 6, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+    // bytes geoReference = 7;
+    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.georeference_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
+    // sint32 xpcfGrpcReturnValue = 8;
+    {PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.xpcfgrpcreturnvalue_), _Internal::kHasBitsOffset + 7, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
   }},
   // no aux_entries
   {{
-    "\40\7\0\0\0\0\0\0"
+    "\40\7\0\0\0\0\0\0\0\0\0\0\0\0\0\0"
     "grpcIFrontEnd.getMapInfoResponse"
     "version"
   }},
@@ -20579,15 +20996,18 @@ PROTOBUF_NOINLINE void getMapInfoResponse::Clear() {
   (void) cached_has_bits;
 
   cached_has_bits = _impl_._has_bits_[0];
-  if ((cached_has_bits & 0x00000003U) != 0) {
+  if ((cached_has_bits & 0x00000007U) != 0) {
     if ((cached_has_bits & 0x00000001U) != 0) {
       _impl_.version_.ClearNonDefaultToEmpty();
     }
     if ((cached_has_bits & 0x00000002U) != 0) {
       _impl_.mapprocessinghistory_.ClearNonDefaultToEmpty();
     }
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      _impl_.georeference_.ClearNonDefaultToEmpty();
+    }
   }
-  if ((cached_has_bits & 0x0000007cU) != 0) {
+  if ((cached_has_bits & 0x000000f8U) != 0) {
     ::memset(&_impl_.globaldescriptortype_, 0, static_cast<::size_t>(
         reinterpret_cast<char*>(&_impl_.xpcfgrpcreturnvalue_) -
         reinterpret_cast<char*>(&_impl_.globaldescriptortype_)) + sizeof(_impl_.xpcfgrpcreturnvalue_));
@@ -20625,7 +21045,7 @@ PROTOBUF_NOINLINE void getMapInfoResponse::Clear() {
   }
 
   // sint32 globalDescriptorType = 2;
-  if ((this_._impl_._has_bits_[0] & 0x00000004U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000008U) != 0) {
     if (this_._internal_globaldescriptortype() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
@@ -20634,7 +21054,7 @@ PROTOBUF_NOINLINE void getMapInfoResponse::Clear() {
   }
 
   // sint32 descriptorType = 3;
-  if ((this_._impl_._has_bits_[0] & 0x00000008U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000010U) != 0) {
     if (this_._internal_descriptortype() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
@@ -20643,7 +21063,7 @@ PROTOBUF_NOINLINE void getMapInfoResponse::Clear() {
   }
 
   // uint32 dataSize = 4;
-  if ((this_._impl_._has_bits_[0] & 0x00000010U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000020U) != 0) {
     if (this_._internal_datasize() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteUInt32ToArray(
@@ -20652,7 +21072,7 @@ PROTOBUF_NOINLINE void getMapInfoResponse::Clear() {
   }
 
   // bool areImageSaved = 5;
-  if ((this_._impl_._has_bits_[0] & 0x00000020U) != 0) {
+  if ((this_._impl_._has_bits_[0] & 0x00000040U) != 0) {
     if (this_._internal_areimagesaved() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteBoolToArray(
@@ -20668,12 +21088,20 @@ PROTOBUF_NOINLINE void getMapInfoResponse::Clear() {
     }
   }
 
-  // sint32 xpcfGrpcReturnValue = 7;
-  if ((this_._impl_._has_bits_[0] & 0x00000040U) != 0) {
+  // bytes geoReference = 7;
+  if ((this_._impl_._has_bits_[0] & 0x00000004U) != 0) {
+    if (!this_._internal_georeference().empty()) {
+      const ::std::string& _s = this_._internal_georeference();
+      target = stream->WriteBytesMaybeAliased(7, _s, target);
+    }
+  }
+
+  // sint32 xpcfGrpcReturnValue = 8;
+  if ((this_._impl_._has_bits_[0] & 0x00000080U) != 0) {
     if (this_._internal_xpcfgrpcreturnvalue() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
-          7, this_._internal_xpcfgrpcreturnvalue(), target);
+          8, this_._internal_xpcfgrpcreturnvalue(), target);
     }
   }
 
@@ -20702,7 +21130,7 @@ PROTOBUF_NOINLINE void getMapInfoResponse::Clear() {
 
   ::_pbi::Prefetch5LinesFrom7Lines(&this_);
   cached_has_bits = this_._impl_._has_bits_[0];
-  if ((cached_has_bits & 0x0000007fU) != 0) {
+  if ((cached_has_bits & 0x000000ffU) != 0) {
     // string version = 1;
     if ((cached_has_bits & 0x00000001U) != 0) {
       if (!this_._internal_version().empty()) {
@@ -20717,35 +21145,42 @@ PROTOBUF_NOINLINE void getMapInfoResponse::Clear() {
                                         this_._internal_mapprocessinghistory());
       }
     }
-    // sint32 globalDescriptorType = 2;
+    // bytes geoReference = 7;
     if ((cached_has_bits & 0x00000004U) != 0) {
+      if (!this_._internal_georeference().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::BytesSize(
+                                        this_._internal_georeference());
+      }
+    }
+    // sint32 globalDescriptorType = 2;
+    if ((cached_has_bits & 0x00000008U) != 0) {
       if (this_._internal_globaldescriptortype() != 0) {
         total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
             this_._internal_globaldescriptortype());
       }
     }
     // sint32 descriptorType = 3;
-    if ((cached_has_bits & 0x00000008U) != 0) {
+    if ((cached_has_bits & 0x00000010U) != 0) {
       if (this_._internal_descriptortype() != 0) {
         total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
             this_._internal_descriptortype());
       }
     }
     // uint32 dataSize = 4;
-    if ((cached_has_bits & 0x00000010U) != 0) {
+    if ((cached_has_bits & 0x00000020U) != 0) {
       if (this_._internal_datasize() != 0) {
         total_size += ::_pbi::WireFormatLite::UInt32SizePlusOne(
             this_._internal_datasize());
       }
     }
     // bool areImageSaved = 5;
-    if ((cached_has_bits & 0x00000020U) != 0) {
+    if ((cached_has_bits & 0x00000040U) != 0) {
       if (this_._internal_areimagesaved() != 0) {
         total_size += 2;
       }
     }
-    // sint32 xpcfGrpcReturnValue = 7;
-    if ((cached_has_bits & 0x00000040U) != 0) {
+    // sint32 xpcfGrpcReturnValue = 8;
+    if ((cached_has_bits & 0x00000080U) != 0) {
       if (this_._internal_xpcfgrpcreturnvalue() != 0) {
         total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
             this_._internal_xpcfgrpcreturnvalue());
@@ -20768,7 +21203,7 @@ void getMapInfoResponse::MergeImpl(::google::protobuf::MessageLite& to_msg, cons
   (void) cached_has_bits;
 
   cached_has_bits = from._impl_._has_bits_[0];
-  if ((cached_has_bits & 0x0000007fU) != 0) {
+  if ((cached_has_bits & 0x000000ffU) != 0) {
     if ((cached_has_bits & 0x00000001U) != 0) {
       if (!from._internal_version().empty()) {
         _this->_internal_set_version(from._internal_version());
@@ -20788,26 +21223,35 @@ void getMapInfoResponse::MergeImpl(::google::protobuf::MessageLite& to_msg, cons
       }
     }
     if ((cached_has_bits & 0x00000004U) != 0) {
+      if (!from._internal_georeference().empty()) {
+        _this->_internal_set_georeference(from._internal_georeference());
+      } else {
+        if (_this->_impl_.georeference_.IsDefault()) {
+          _this->_internal_set_georeference("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000008U) != 0) {
       if (from._internal_globaldescriptortype() != 0) {
         _this->_impl_.globaldescriptortype_ = from._impl_.globaldescriptortype_;
       }
     }
-    if ((cached_has_bits & 0x00000008U) != 0) {
+    if ((cached_has_bits & 0x00000010U) != 0) {
       if (from._internal_descriptortype() != 0) {
         _this->_impl_.descriptortype_ = from._impl_.descriptortype_;
       }
     }
-    if ((cached_has_bits & 0x00000010U) != 0) {
+    if ((cached_has_bits & 0x00000020U) != 0) {
       if (from._internal_datasize() != 0) {
         _this->_impl_.datasize_ = from._impl_.datasize_;
       }
     }
-    if ((cached_has_bits & 0x00000020U) != 0) {
+    if ((cached_has_bits & 0x00000040U) != 0) {
       if (from._internal_areimagesaved() != 0) {
         _this->_impl_.areimagesaved_ = from._impl_.areimagesaved_;
       }
     }
-    if ((cached_has_bits & 0x00000040U) != 0) {
+    if ((cached_has_bits & 0x00000080U) != 0) {
       if (from._internal_xpcfgrpcreturnvalue() != 0) {
         _this->_impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
       }
@@ -20833,6 +21277,7 @@ void getMapInfoResponse::InternalSwap(getMapInfoResponse* PROTOBUF_RESTRICT PROT
   swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.version_, &other->_impl_.version_, arena);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.mapprocessinghistory_, &other->_impl_.mapprocessinghistory_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.georeference_, &other->_impl_.georeference_, arena);
   ::google::protobuf::internal::memswap<
       PROTOBUF_FIELD_OFFSET(getMapInfoResponse, _impl_.xpcfgrpcreturnvalue_)
       + sizeof(getMapInfoResponse::_impl_.xpcfgrpcreturnvalue_)
@@ -28493,6 +28938,2660 @@ void importMapFromFormatResponse::InternalSwap(importMapFromFormatResponse* PROT
 }
 
 ::google::protobuf::Metadata importMapFromFormatResponse::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+class setMapGeoReferenceRequest::_Internal {
+ public:
+  using HasBits =
+      decltype(::std::declval<setMapGeoReferenceRequest>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_._has_bits_);
+};
+
+setMapGeoReferenceRequest::setMapGeoReferenceRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, setMapGeoReferenceRequest_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:grpcIFrontEnd.setMapGeoReferenceRequest)
+}
+PROTOBUF_NDEBUG_INLINE setMapGeoReferenceRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::grpcIFrontEnd::setMapGeoReferenceRequest& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        accesstoken_(arena, from.accesstoken_),
+        mapuuid_(arena, from.mapuuid_),
+        georeference_(arena, from.georeference_) {}
+
+setMapGeoReferenceRequest::setMapGeoReferenceRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const setMapGeoReferenceRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, setMapGeoReferenceRequest_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  setMapGeoReferenceRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+  _impl_.grpcservercompressionformat_ = from._impl_.grpcservercompressionformat_;
+
+  // @@protoc_insertion_point(copy_constructor:grpcIFrontEnd.setMapGeoReferenceRequest)
+}
+PROTOBUF_NDEBUG_INLINE setMapGeoReferenceRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        accesstoken_(arena),
+        mapuuid_(arena),
+        georeference_(arena) {}
+
+inline void setMapGeoReferenceRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  _impl_.grpcservercompressionformat_ = {};
+}
+setMapGeoReferenceRequest::~setMapGeoReferenceRequest() {
+  // @@protoc_insertion_point(destructor:grpcIFrontEnd.setMapGeoReferenceRequest)
+  SharedDtor(*this);
+}
+inline void setMapGeoReferenceRequest::SharedDtor(MessageLite& self) {
+  setMapGeoReferenceRequest& this_ = static_cast<setMapGeoReferenceRequest&>(self);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.accesstoken_.Destroy();
+  this_._impl_.mapuuid_.Destroy();
+  this_._impl_.georeference_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+inline void* PROTOBUF_NONNULL setMapGeoReferenceRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) setMapGeoReferenceRequest(arena);
+}
+constexpr auto setMapGeoReferenceRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(setMapGeoReferenceRequest),
+                                            alignof(setMapGeoReferenceRequest));
+}
+constexpr auto setMapGeoReferenceRequest::InternalGenerateClassData_() {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &_setMapGeoReferenceRequest_default_instance_._instance,
+          &_table_.header,
+          nullptr,  // OnDemandRegisterArenaDtor
+          nullptr,  // IsInitialized
+          &setMapGeoReferenceRequest::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<setMapGeoReferenceRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &setMapGeoReferenceRequest::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<setMapGeoReferenceRequest>(), &setMapGeoReferenceRequest::ByteSizeLong,
+              &setMapGeoReferenceRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_._cached_size_),
+          false,
+      },
+      &setMapGeoReferenceRequest::kDescriptorMethods,
+      &descriptor_table_grpcIFrontEndService_2eproto,
+      nullptr,  // tracker
+  };
+}
+
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull setMapGeoReferenceRequest_class_data_ =
+        setMapGeoReferenceRequest::InternalGenerateClassData_();
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+setMapGeoReferenceRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&setMapGeoReferenceRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(setMapGeoReferenceRequest_class_data_.tc_table);
+  return setMapGeoReferenceRequest_class_data_.base();
+}
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
+const ::_pbi::TcParseTable<2, 4, 0, 66, 2>
+setMapGeoReferenceRequest::_table_ = {
+  {
+    PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_._has_bits_),
+    0, // no _extensions_
+    4, 24,  // max_field_number, fast_idx_mask
+    offsetof(decltype(_table_), field_lookup_table),
+    4294967280,  // skipmap
+    offsetof(decltype(_table_), field_entries),
+    4,  // num_field_entries
+    0,  // num_aux_entries
+    offsetof(decltype(_table_), field_names),  // no aux_entries
+    setMapGeoReferenceRequest_class_data_.base(),
+    nullptr,  // post_loop_handler
+    ::_pbi::TcParser::GenericFallback,  // fallback
+    #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+    ::_pbi::TcParser::GetTable<::grpcIFrontEnd::setMapGeoReferenceRequest>(),  // to_prefetch
+    #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+  }, {{
+    // bytes geoReference = 4;
+    {::_pbi::TcParser::FastBS1,
+     {34, 2, 0, PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_.georeference_)}},
+    // int32 grpcServerCompressionFormat = 1;
+    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(setMapGeoReferenceRequest, _impl_.grpcservercompressionformat_), 3>(),
+     {8, 3, 0, PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_.grpcservercompressionformat_)}},
+    // string accessToken = 2;
+    {::_pbi::TcParser::FastUS1,
+     {18, 0, 0, PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_.accesstoken_)}},
+    // string mapUUID = 3;
+    {::_pbi::TcParser::FastUS1,
+     {26, 1, 0, PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_.mapuuid_)}},
+  }}, {{
+    65535, 65535
+  }}, {{
+    // int32 grpcServerCompressionFormat = 1;
+    {PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_.grpcservercompressionformat_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
+    // string accessToken = 2;
+    {PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_.accesstoken_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    // string mapUUID = 3;
+    {PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_.mapuuid_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    // bytes geoReference = 4;
+    {PROTOBUF_FIELD_OFFSET(setMapGeoReferenceRequest, _impl_.georeference_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
+  }},
+  // no aux_entries
+  {{
+    "\47\0\13\7\0\0\0\0"
+    "grpcIFrontEnd.setMapGeoReferenceRequest"
+    "accessToken"
+    "mapUUID"
+  }},
+};
+PROTOBUF_NOINLINE void setMapGeoReferenceRequest::Clear() {
+// @@protoc_insertion_point(message_clear_start:grpcIFrontEnd.setMapGeoReferenceRequest)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000007U) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      _impl_.accesstoken_.ClearNonDefaultToEmpty();
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      _impl_.mapuuid_.ClearNonDefaultToEmpty();
+    }
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      _impl_.georeference_.ClearNonDefaultToEmpty();
+    }
+  }
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL setMapGeoReferenceRequest::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const setMapGeoReferenceRequest& this_ = static_cast<const setMapGeoReferenceRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL setMapGeoReferenceRequest::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const setMapGeoReferenceRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:grpcIFrontEnd.setMapGeoReferenceRequest)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  // int32 grpcServerCompressionFormat = 1;
+  if ((this_._impl_._has_bits_[0] & 0x00000008U) != 0) {
+    if (this_._internal_grpcservercompressionformat() != 0) {
+      target =
+          ::google::protobuf::internal::WireFormatLite::WriteInt32ToArrayWithField<1>(
+              stream, this_._internal_grpcservercompressionformat(), target);
+    }
+  }
+
+  // string accessToken = 2;
+  if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (!this_._internal_accesstoken().empty()) {
+      const ::std::string& _s = this_._internal_accesstoken();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "grpcIFrontEnd.setMapGeoReferenceRequest.accessToken");
+      target = stream->WriteStringMaybeAliased(2, _s, target);
+    }
+  }
+
+  // string mapUUID = 3;
+  if ((this_._impl_._has_bits_[0] & 0x00000002U) != 0) {
+    if (!this_._internal_mapuuid().empty()) {
+      const ::std::string& _s = this_._internal_mapuuid();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "grpcIFrontEnd.setMapGeoReferenceRequest.mapUUID");
+      target = stream->WriteStringMaybeAliased(3, _s, target);
+    }
+  }
+
+  // bytes geoReference = 4;
+  if ((this_._impl_._has_bits_[0] & 0x00000004U) != 0) {
+    if (!this_._internal_georeference().empty()) {
+      const ::std::string& _s = this_._internal_georeference();
+      target = stream->WriteBytesMaybeAliased(4, _s, target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:grpcIFrontEnd.setMapGeoReferenceRequest)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t setMapGeoReferenceRequest::ByteSizeLong(const MessageLite& base) {
+  const setMapGeoReferenceRequest& this_ = static_cast<const setMapGeoReferenceRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t setMapGeoReferenceRequest::ByteSizeLong() const {
+  const setMapGeoReferenceRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:grpcIFrontEnd.setMapGeoReferenceRequest)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x0000000fU) != 0) {
+    // string accessToken = 2;
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!this_._internal_accesstoken().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_accesstoken());
+      }
+    }
+    // string mapUUID = 3;
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (!this_._internal_mapuuid().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_mapuuid());
+      }
+    }
+    // bytes geoReference = 4;
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      if (!this_._internal_georeference().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::BytesSize(
+                                        this_._internal_georeference());
+      }
+    }
+    // int32 grpcServerCompressionFormat = 1;
+    if ((cached_has_bits & 0x00000008U) != 0) {
+      if (this_._internal_grpcservercompressionformat() != 0) {
+        total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(
+            this_._internal_grpcservercompressionformat());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void setMapGeoReferenceRequest::MergeImpl(::google::protobuf::MessageLite& to_msg, const ::google::protobuf::MessageLite& from_msg) {
+  auto* const _this = static_cast<setMapGeoReferenceRequest*>(&to_msg);
+  auto& from = static_cast<const setMapGeoReferenceRequest&>(from_msg);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    from.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:grpcIFrontEnd.setMapGeoReferenceRequest)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void) cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x0000000fU) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!from._internal_accesstoken().empty()) {
+        _this->_internal_set_accesstoken(from._internal_accesstoken());
+      } else {
+        if (_this->_impl_.accesstoken_.IsDefault()) {
+          _this->_internal_set_accesstoken("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (!from._internal_mapuuid().empty()) {
+        _this->_internal_set_mapuuid(from._internal_mapuuid());
+      } else {
+        if (_this->_impl_.mapuuid_.IsDefault()) {
+          _this->_internal_set_mapuuid("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      if (!from._internal_georeference().empty()) {
+        _this->_internal_set_georeference(from._internal_georeference());
+      } else {
+        if (_this->_impl_.georeference_.IsDefault()) {
+          _this->_internal_set_georeference("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000008U) != 0) {
+      if (from._internal_grpcservercompressionformat() != 0) {
+        _this->_impl_.grpcservercompressionformat_ = from._impl_.grpcservercompressionformat_;
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(from._internal_metadata_);
+}
+
+void setMapGeoReferenceRequest::CopyFrom(const setMapGeoReferenceRequest& from) {
+// @@protoc_insertion_point(class_specific_copy_from_start:grpcIFrontEnd.setMapGeoReferenceRequest)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void setMapGeoReferenceRequest::InternalSwap(setMapGeoReferenceRequest* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.accesstoken_, &other->_impl_.accesstoken_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.mapuuid_, &other->_impl_.mapuuid_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.georeference_, &other->_impl_.georeference_, arena);
+  swap(_impl_.grpcservercompressionformat_, other->_impl_.grpcservercompressionformat_);
+}
+
+::google::protobuf::Metadata setMapGeoReferenceRequest::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+class setMapGeoReferenceResponse::_Internal {
+ public:
+  using HasBits =
+      decltype(::std::declval<setMapGeoReferenceResponse>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(setMapGeoReferenceResponse, _impl_._has_bits_);
+};
+
+setMapGeoReferenceResponse::setMapGeoReferenceResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, setMapGeoReferenceResponse_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:grpcIFrontEnd.setMapGeoReferenceResponse)
+}
+setMapGeoReferenceResponse::setMapGeoReferenceResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const setMapGeoReferenceResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, setMapGeoReferenceResponse_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(from._impl_) {
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+PROTOBUF_NDEBUG_INLINE setMapGeoReferenceResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0} {}
+
+inline void setMapGeoReferenceResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  _impl_.xpcfgrpcreturnvalue_ = {};
+}
+setMapGeoReferenceResponse::~setMapGeoReferenceResponse() {
+  // @@protoc_insertion_point(destructor:grpcIFrontEnd.setMapGeoReferenceResponse)
+  SharedDtor(*this);
+}
+inline void setMapGeoReferenceResponse::SharedDtor(MessageLite& self) {
+  setMapGeoReferenceResponse& this_ = static_cast<setMapGeoReferenceResponse&>(self);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.~Impl_();
+}
+
+inline void* PROTOBUF_NONNULL setMapGeoReferenceResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) setMapGeoReferenceResponse(arena);
+}
+constexpr auto setMapGeoReferenceResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::ZeroInit(sizeof(setMapGeoReferenceResponse),
+                                            alignof(setMapGeoReferenceResponse));
+}
+constexpr auto setMapGeoReferenceResponse::InternalGenerateClassData_() {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &_setMapGeoReferenceResponse_default_instance_._instance,
+          &_table_.header,
+          nullptr,  // OnDemandRegisterArenaDtor
+          nullptr,  // IsInitialized
+          &setMapGeoReferenceResponse::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<setMapGeoReferenceResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &setMapGeoReferenceResponse::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<setMapGeoReferenceResponse>(), &setMapGeoReferenceResponse::ByteSizeLong,
+              &setMapGeoReferenceResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(setMapGeoReferenceResponse, _impl_._cached_size_),
+          false,
+      },
+      &setMapGeoReferenceResponse::kDescriptorMethods,
+      &descriptor_table_grpcIFrontEndService_2eproto,
+      nullptr,  // tracker
+  };
+}
+
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull setMapGeoReferenceResponse_class_data_ =
+        setMapGeoReferenceResponse::InternalGenerateClassData_();
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+setMapGeoReferenceResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&setMapGeoReferenceResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(setMapGeoReferenceResponse_class_data_.tc_table);
+  return setMapGeoReferenceResponse_class_data_.base();
+}
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
+const ::_pbi::TcParseTable<0, 1, 0, 0, 2>
+setMapGeoReferenceResponse::_table_ = {
+  {
+    PROTOBUF_FIELD_OFFSET(setMapGeoReferenceResponse, _impl_._has_bits_),
+    0, // no _extensions_
+    1, 0,  // max_field_number, fast_idx_mask
+    offsetof(decltype(_table_), field_lookup_table),
+    4294967294,  // skipmap
+    offsetof(decltype(_table_), field_entries),
+    1,  // num_field_entries
+    0,  // num_aux_entries
+    offsetof(decltype(_table_), field_names),  // no aux_entries
+    setMapGeoReferenceResponse_class_data_.base(),
+    nullptr,  // post_loop_handler
+    ::_pbi::TcParser::GenericFallback,  // fallback
+    #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+    ::_pbi::TcParser::GetTable<::grpcIFrontEnd::setMapGeoReferenceResponse>(),  // to_prefetch
+    #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+  }, {{
+    // sint32 xpcfGrpcReturnValue = 1;
+    {::_pbi::TcParser::FastZ32S1,
+     {8, 0, 0, PROTOBUF_FIELD_OFFSET(setMapGeoReferenceResponse, _impl_.xpcfgrpcreturnvalue_)}},
+  }}, {{
+    65535, 65535
+  }}, {{
+    // sint32 xpcfGrpcReturnValue = 1;
+    {PROTOBUF_FIELD_OFFSET(setMapGeoReferenceResponse, _impl_.xpcfgrpcreturnvalue_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+  }},
+  // no aux_entries
+  {{
+  }},
+};
+PROTOBUF_NOINLINE void setMapGeoReferenceResponse::Clear() {
+// @@protoc_insertion_point(message_clear_start:grpcIFrontEnd.setMapGeoReferenceResponse)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL setMapGeoReferenceResponse::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const setMapGeoReferenceResponse& this_ = static_cast<const setMapGeoReferenceResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL setMapGeoReferenceResponse::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const setMapGeoReferenceResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:grpcIFrontEnd.setMapGeoReferenceResponse)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  // sint32 xpcfGrpcReturnValue = 1;
+  if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (this_._internal_xpcfgrpcreturnvalue() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
+          1, this_._internal_xpcfgrpcreturnvalue(), target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:grpcIFrontEnd.setMapGeoReferenceResponse)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t setMapGeoReferenceResponse::ByteSizeLong(const MessageLite& base) {
+  const setMapGeoReferenceResponse& this_ = static_cast<const setMapGeoReferenceResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t setMapGeoReferenceResponse::ByteSizeLong() const {
+  const setMapGeoReferenceResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:grpcIFrontEnd.setMapGeoReferenceResponse)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+   {
+    // sint32 xpcfGrpcReturnValue = 1;
+    cached_has_bits = this_._impl_._has_bits_[0];
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (this_._internal_xpcfgrpcreturnvalue() != 0) {
+        total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
+            this_._internal_xpcfgrpcreturnvalue());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void setMapGeoReferenceResponse::MergeImpl(::google::protobuf::MessageLite& to_msg, const ::google::protobuf::MessageLite& from_msg) {
+  auto* const _this = static_cast<setMapGeoReferenceResponse*>(&to_msg);
+  auto& from = static_cast<const setMapGeoReferenceResponse&>(from_msg);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    from.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:grpcIFrontEnd.setMapGeoReferenceResponse)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void) cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000001U) != 0) {
+    if (from._internal_xpcfgrpcreturnvalue() != 0) {
+      _this->_impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(from._internal_metadata_);
+}
+
+void setMapGeoReferenceResponse::CopyFrom(const setMapGeoReferenceResponse& from) {
+// @@protoc_insertion_point(class_specific_copy_from_start:grpcIFrontEnd.setMapGeoReferenceResponse)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void setMapGeoReferenceResponse::InternalSwap(setMapGeoReferenceResponse* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  swap(_impl_.xpcfgrpcreturnvalue_, other->_impl_.xpcfgrpcreturnvalue_);
+}
+
+::google::protobuf::Metadata setMapGeoReferenceResponse::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+class getMapGeoReferenceRequest::_Internal {
+ public:
+  using HasBits =
+      decltype(::std::declval<getMapGeoReferenceRequest>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_._has_bits_);
+};
+
+getMapGeoReferenceRequest::getMapGeoReferenceRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, getMapGeoReferenceRequest_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:grpcIFrontEnd.getMapGeoReferenceRequest)
+}
+PROTOBUF_NDEBUG_INLINE getMapGeoReferenceRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::grpcIFrontEnd::getMapGeoReferenceRequest& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        accesstoken_(arena, from.accesstoken_),
+        mapuuid_(arena, from.mapuuid_),
+        georeference_(arena, from.georeference_) {}
+
+getMapGeoReferenceRequest::getMapGeoReferenceRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const getMapGeoReferenceRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, getMapGeoReferenceRequest_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  getMapGeoReferenceRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+  _impl_.grpcservercompressionformat_ = from._impl_.grpcservercompressionformat_;
+
+  // @@protoc_insertion_point(copy_constructor:grpcIFrontEnd.getMapGeoReferenceRequest)
+}
+PROTOBUF_NDEBUG_INLINE getMapGeoReferenceRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        accesstoken_(arena),
+        mapuuid_(arena),
+        georeference_(arena) {}
+
+inline void getMapGeoReferenceRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  _impl_.grpcservercompressionformat_ = {};
+}
+getMapGeoReferenceRequest::~getMapGeoReferenceRequest() {
+  // @@protoc_insertion_point(destructor:grpcIFrontEnd.getMapGeoReferenceRequest)
+  SharedDtor(*this);
+}
+inline void getMapGeoReferenceRequest::SharedDtor(MessageLite& self) {
+  getMapGeoReferenceRequest& this_ = static_cast<getMapGeoReferenceRequest&>(self);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.accesstoken_.Destroy();
+  this_._impl_.mapuuid_.Destroy();
+  this_._impl_.georeference_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+inline void* PROTOBUF_NONNULL getMapGeoReferenceRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) getMapGeoReferenceRequest(arena);
+}
+constexpr auto getMapGeoReferenceRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(getMapGeoReferenceRequest),
+                                            alignof(getMapGeoReferenceRequest));
+}
+constexpr auto getMapGeoReferenceRequest::InternalGenerateClassData_() {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &_getMapGeoReferenceRequest_default_instance_._instance,
+          &_table_.header,
+          nullptr,  // OnDemandRegisterArenaDtor
+          nullptr,  // IsInitialized
+          &getMapGeoReferenceRequest::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<getMapGeoReferenceRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &getMapGeoReferenceRequest::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<getMapGeoReferenceRequest>(), &getMapGeoReferenceRequest::ByteSizeLong,
+              &getMapGeoReferenceRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_._cached_size_),
+          false,
+      },
+      &getMapGeoReferenceRequest::kDescriptorMethods,
+      &descriptor_table_grpcIFrontEndService_2eproto,
+      nullptr,  // tracker
+  };
+}
+
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull getMapGeoReferenceRequest_class_data_ =
+        getMapGeoReferenceRequest::InternalGenerateClassData_();
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+getMapGeoReferenceRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&getMapGeoReferenceRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(getMapGeoReferenceRequest_class_data_.tc_table);
+  return getMapGeoReferenceRequest_class_data_.base();
+}
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
+const ::_pbi::TcParseTable<2, 4, 0, 66, 2>
+getMapGeoReferenceRequest::_table_ = {
+  {
+    PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_._has_bits_),
+    0, // no _extensions_
+    4, 24,  // max_field_number, fast_idx_mask
+    offsetof(decltype(_table_), field_lookup_table),
+    4294967280,  // skipmap
+    offsetof(decltype(_table_), field_entries),
+    4,  // num_field_entries
+    0,  // num_aux_entries
+    offsetof(decltype(_table_), field_names),  // no aux_entries
+    getMapGeoReferenceRequest_class_data_.base(),
+    nullptr,  // post_loop_handler
+    ::_pbi::TcParser::GenericFallback,  // fallback
+    #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+    ::_pbi::TcParser::GetTable<::grpcIFrontEnd::getMapGeoReferenceRequest>(),  // to_prefetch
+    #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+  }, {{
+    // bytes geoReference = 4;
+    {::_pbi::TcParser::FastBS1,
+     {34, 2, 0, PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_.georeference_)}},
+    // int32 grpcServerCompressionFormat = 1;
+    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(getMapGeoReferenceRequest, _impl_.grpcservercompressionformat_), 3>(),
+     {8, 3, 0, PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_.grpcservercompressionformat_)}},
+    // string accessToken = 2;
+    {::_pbi::TcParser::FastUS1,
+     {18, 0, 0, PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_.accesstoken_)}},
+    // string mapUUID = 3;
+    {::_pbi::TcParser::FastUS1,
+     {26, 1, 0, PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_.mapuuid_)}},
+  }}, {{
+    65535, 65535
+  }}, {{
+    // int32 grpcServerCompressionFormat = 1;
+    {PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_.grpcservercompressionformat_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
+    // string accessToken = 2;
+    {PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_.accesstoken_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    // string mapUUID = 3;
+    {PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_.mapuuid_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    // bytes geoReference = 4;
+    {PROTOBUF_FIELD_OFFSET(getMapGeoReferenceRequest, _impl_.georeference_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
+  }},
+  // no aux_entries
+  {{
+    "\47\0\13\7\0\0\0\0"
+    "grpcIFrontEnd.getMapGeoReferenceRequest"
+    "accessToken"
+    "mapUUID"
+  }},
+};
+PROTOBUF_NOINLINE void getMapGeoReferenceRequest::Clear() {
+// @@protoc_insertion_point(message_clear_start:grpcIFrontEnd.getMapGeoReferenceRequest)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000007U) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      _impl_.accesstoken_.ClearNonDefaultToEmpty();
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      _impl_.mapuuid_.ClearNonDefaultToEmpty();
+    }
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      _impl_.georeference_.ClearNonDefaultToEmpty();
+    }
+  }
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL getMapGeoReferenceRequest::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const getMapGeoReferenceRequest& this_ = static_cast<const getMapGeoReferenceRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL getMapGeoReferenceRequest::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const getMapGeoReferenceRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:grpcIFrontEnd.getMapGeoReferenceRequest)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  // int32 grpcServerCompressionFormat = 1;
+  if ((this_._impl_._has_bits_[0] & 0x00000008U) != 0) {
+    if (this_._internal_grpcservercompressionformat() != 0) {
+      target =
+          ::google::protobuf::internal::WireFormatLite::WriteInt32ToArrayWithField<1>(
+              stream, this_._internal_grpcservercompressionformat(), target);
+    }
+  }
+
+  // string accessToken = 2;
+  if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (!this_._internal_accesstoken().empty()) {
+      const ::std::string& _s = this_._internal_accesstoken();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "grpcIFrontEnd.getMapGeoReferenceRequest.accessToken");
+      target = stream->WriteStringMaybeAliased(2, _s, target);
+    }
+  }
+
+  // string mapUUID = 3;
+  if ((this_._impl_._has_bits_[0] & 0x00000002U) != 0) {
+    if (!this_._internal_mapuuid().empty()) {
+      const ::std::string& _s = this_._internal_mapuuid();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID");
+      target = stream->WriteStringMaybeAliased(3, _s, target);
+    }
+  }
+
+  // bytes geoReference = 4;
+  if ((this_._impl_._has_bits_[0] & 0x00000004U) != 0) {
+    if (!this_._internal_georeference().empty()) {
+      const ::std::string& _s = this_._internal_georeference();
+      target = stream->WriteBytesMaybeAliased(4, _s, target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:grpcIFrontEnd.getMapGeoReferenceRequest)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t getMapGeoReferenceRequest::ByteSizeLong(const MessageLite& base) {
+  const getMapGeoReferenceRequest& this_ = static_cast<const getMapGeoReferenceRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t getMapGeoReferenceRequest::ByteSizeLong() const {
+  const getMapGeoReferenceRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:grpcIFrontEnd.getMapGeoReferenceRequest)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x0000000fU) != 0) {
+    // string accessToken = 2;
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!this_._internal_accesstoken().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_accesstoken());
+      }
+    }
+    // string mapUUID = 3;
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (!this_._internal_mapuuid().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_mapuuid());
+      }
+    }
+    // bytes geoReference = 4;
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      if (!this_._internal_georeference().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::BytesSize(
+                                        this_._internal_georeference());
+      }
+    }
+    // int32 grpcServerCompressionFormat = 1;
+    if ((cached_has_bits & 0x00000008U) != 0) {
+      if (this_._internal_grpcservercompressionformat() != 0) {
+        total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(
+            this_._internal_grpcservercompressionformat());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void getMapGeoReferenceRequest::MergeImpl(::google::protobuf::MessageLite& to_msg, const ::google::protobuf::MessageLite& from_msg) {
+  auto* const _this = static_cast<getMapGeoReferenceRequest*>(&to_msg);
+  auto& from = static_cast<const getMapGeoReferenceRequest&>(from_msg);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    from.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:grpcIFrontEnd.getMapGeoReferenceRequest)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void) cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x0000000fU) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!from._internal_accesstoken().empty()) {
+        _this->_internal_set_accesstoken(from._internal_accesstoken());
+      } else {
+        if (_this->_impl_.accesstoken_.IsDefault()) {
+          _this->_internal_set_accesstoken("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (!from._internal_mapuuid().empty()) {
+        _this->_internal_set_mapuuid(from._internal_mapuuid());
+      } else {
+        if (_this->_impl_.mapuuid_.IsDefault()) {
+          _this->_internal_set_mapuuid("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      if (!from._internal_georeference().empty()) {
+        _this->_internal_set_georeference(from._internal_georeference());
+      } else {
+        if (_this->_impl_.georeference_.IsDefault()) {
+          _this->_internal_set_georeference("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000008U) != 0) {
+      if (from._internal_grpcservercompressionformat() != 0) {
+        _this->_impl_.grpcservercompressionformat_ = from._impl_.grpcservercompressionformat_;
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(from._internal_metadata_);
+}
+
+void getMapGeoReferenceRequest::CopyFrom(const getMapGeoReferenceRequest& from) {
+// @@protoc_insertion_point(class_specific_copy_from_start:grpcIFrontEnd.getMapGeoReferenceRequest)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void getMapGeoReferenceRequest::InternalSwap(getMapGeoReferenceRequest* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.accesstoken_, &other->_impl_.accesstoken_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.mapuuid_, &other->_impl_.mapuuid_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.georeference_, &other->_impl_.georeference_, arena);
+  swap(_impl_.grpcservercompressionformat_, other->_impl_.grpcservercompressionformat_);
+}
+
+::google::protobuf::Metadata getMapGeoReferenceRequest::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+class getMapGeoReferenceResponse::_Internal {
+ public:
+  using HasBits =
+      decltype(::std::declval<getMapGeoReferenceResponse>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(getMapGeoReferenceResponse, _impl_._has_bits_);
+};
+
+getMapGeoReferenceResponse::getMapGeoReferenceResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, getMapGeoReferenceResponse_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:grpcIFrontEnd.getMapGeoReferenceResponse)
+}
+PROTOBUF_NDEBUG_INLINE getMapGeoReferenceResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::grpcIFrontEnd::getMapGeoReferenceResponse& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        georeference_(arena, from.georeference_) {}
+
+getMapGeoReferenceResponse::getMapGeoReferenceResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const getMapGeoReferenceResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, getMapGeoReferenceResponse_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  getMapGeoReferenceResponse* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+  _impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
+
+  // @@protoc_insertion_point(copy_constructor:grpcIFrontEnd.getMapGeoReferenceResponse)
+}
+PROTOBUF_NDEBUG_INLINE getMapGeoReferenceResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        georeference_(arena) {}
+
+inline void getMapGeoReferenceResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  _impl_.xpcfgrpcreturnvalue_ = {};
+}
+getMapGeoReferenceResponse::~getMapGeoReferenceResponse() {
+  // @@protoc_insertion_point(destructor:grpcIFrontEnd.getMapGeoReferenceResponse)
+  SharedDtor(*this);
+}
+inline void getMapGeoReferenceResponse::SharedDtor(MessageLite& self) {
+  getMapGeoReferenceResponse& this_ = static_cast<getMapGeoReferenceResponse&>(self);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.georeference_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+inline void* PROTOBUF_NONNULL getMapGeoReferenceResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) getMapGeoReferenceResponse(arena);
+}
+constexpr auto getMapGeoReferenceResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(getMapGeoReferenceResponse),
+                                            alignof(getMapGeoReferenceResponse));
+}
+constexpr auto getMapGeoReferenceResponse::InternalGenerateClassData_() {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &_getMapGeoReferenceResponse_default_instance_._instance,
+          &_table_.header,
+          nullptr,  // OnDemandRegisterArenaDtor
+          nullptr,  // IsInitialized
+          &getMapGeoReferenceResponse::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<getMapGeoReferenceResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &getMapGeoReferenceResponse::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<getMapGeoReferenceResponse>(), &getMapGeoReferenceResponse::ByteSizeLong,
+              &getMapGeoReferenceResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(getMapGeoReferenceResponse, _impl_._cached_size_),
+          false,
+      },
+      &getMapGeoReferenceResponse::kDescriptorMethods,
+      &descriptor_table_grpcIFrontEndService_2eproto,
+      nullptr,  // tracker
+  };
+}
+
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull getMapGeoReferenceResponse_class_data_ =
+        getMapGeoReferenceResponse::InternalGenerateClassData_();
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+getMapGeoReferenceResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&getMapGeoReferenceResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(getMapGeoReferenceResponse_class_data_.tc_table);
+  return getMapGeoReferenceResponse_class_data_.base();
+}
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
+const ::_pbi::TcParseTable<1, 2, 0, 0, 2>
+getMapGeoReferenceResponse::_table_ = {
+  {
+    PROTOBUF_FIELD_OFFSET(getMapGeoReferenceResponse, _impl_._has_bits_),
+    0, // no _extensions_
+    2, 8,  // max_field_number, fast_idx_mask
+    offsetof(decltype(_table_), field_lookup_table),
+    4294967292,  // skipmap
+    offsetof(decltype(_table_), field_entries),
+    2,  // num_field_entries
+    0,  // num_aux_entries
+    offsetof(decltype(_table_), field_names),  // no aux_entries
+    getMapGeoReferenceResponse_class_data_.base(),
+    nullptr,  // post_loop_handler
+    ::_pbi::TcParser::GenericFallback,  // fallback
+    #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+    ::_pbi::TcParser::GetTable<::grpcIFrontEnd::getMapGeoReferenceResponse>(),  // to_prefetch
+    #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+  }, {{
+    // sint32 xpcfGrpcReturnValue = 2;
+    {::_pbi::TcParser::FastZ32S1,
+     {16, 1, 0, PROTOBUF_FIELD_OFFSET(getMapGeoReferenceResponse, _impl_.xpcfgrpcreturnvalue_)}},
+    // bytes geoReference = 1;
+    {::_pbi::TcParser::FastBS1,
+     {10, 0, 0, PROTOBUF_FIELD_OFFSET(getMapGeoReferenceResponse, _impl_.georeference_)}},
+  }}, {{
+    65535, 65535
+  }}, {{
+    // bytes geoReference = 1;
+    {PROTOBUF_FIELD_OFFSET(getMapGeoReferenceResponse, _impl_.georeference_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
+    // sint32 xpcfGrpcReturnValue = 2;
+    {PROTOBUF_FIELD_OFFSET(getMapGeoReferenceResponse, _impl_.xpcfgrpcreturnvalue_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+  }},
+  // no aux_entries
+  {{
+  }},
+};
+PROTOBUF_NOINLINE void getMapGeoReferenceResponse::Clear() {
+// @@protoc_insertion_point(message_clear_start:grpcIFrontEnd.getMapGeoReferenceResponse)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000001U) != 0) {
+    _impl_.georeference_.ClearNonDefaultToEmpty();
+  }
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL getMapGeoReferenceResponse::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const getMapGeoReferenceResponse& this_ = static_cast<const getMapGeoReferenceResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL getMapGeoReferenceResponse::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const getMapGeoReferenceResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:grpcIFrontEnd.getMapGeoReferenceResponse)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  // bytes geoReference = 1;
+  if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (!this_._internal_georeference().empty()) {
+      const ::std::string& _s = this_._internal_georeference();
+      target = stream->WriteBytesMaybeAliased(1, _s, target);
+    }
+  }
+
+  // sint32 xpcfGrpcReturnValue = 2;
+  if ((this_._impl_._has_bits_[0] & 0x00000002U) != 0) {
+    if (this_._internal_xpcfgrpcreturnvalue() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
+          2, this_._internal_xpcfgrpcreturnvalue(), target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:grpcIFrontEnd.getMapGeoReferenceResponse)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t getMapGeoReferenceResponse::ByteSizeLong(const MessageLite& base) {
+  const getMapGeoReferenceResponse& this_ = static_cast<const getMapGeoReferenceResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t getMapGeoReferenceResponse::ByteSizeLong() const {
+  const getMapGeoReferenceResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:grpcIFrontEnd.getMapGeoReferenceResponse)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    // bytes geoReference = 1;
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!this_._internal_georeference().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::BytesSize(
+                                        this_._internal_georeference());
+      }
+    }
+    // sint32 xpcfGrpcReturnValue = 2;
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (this_._internal_xpcfgrpcreturnvalue() != 0) {
+        total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
+            this_._internal_xpcfgrpcreturnvalue());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void getMapGeoReferenceResponse::MergeImpl(::google::protobuf::MessageLite& to_msg, const ::google::protobuf::MessageLite& from_msg) {
+  auto* const _this = static_cast<getMapGeoReferenceResponse*>(&to_msg);
+  auto& from = static_cast<const getMapGeoReferenceResponse&>(from_msg);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    from.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:grpcIFrontEnd.getMapGeoReferenceResponse)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void) cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!from._internal_georeference().empty()) {
+        _this->_internal_set_georeference(from._internal_georeference());
+      } else {
+        if (_this->_impl_.georeference_.IsDefault()) {
+          _this->_internal_set_georeference("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (from._internal_xpcfgrpcreturnvalue() != 0) {
+        _this->_impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(from._internal_metadata_);
+}
+
+void getMapGeoReferenceResponse::CopyFrom(const getMapGeoReferenceResponse& from) {
+// @@protoc_insertion_point(class_specific_copy_from_start:grpcIFrontEnd.getMapGeoReferenceResponse)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void getMapGeoReferenceResponse::InternalSwap(getMapGeoReferenceResponse* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.georeference_, &other->_impl_.georeference_, arena);
+  swap(_impl_.xpcfgrpcreturnvalue_, other->_impl_.xpcfgrpcreturnvalue_);
+}
+
+::google::protobuf::Metadata getMapGeoReferenceResponse::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+class isMapGeoReferencedRequest::_Internal {
+ public:
+  using HasBits =
+      decltype(::std::declval<isMapGeoReferencedRequest>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_._has_bits_);
+};
+
+isMapGeoReferencedRequest::isMapGeoReferencedRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, isMapGeoReferencedRequest_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:grpcIFrontEnd.isMapGeoReferencedRequest)
+}
+PROTOBUF_NDEBUG_INLINE isMapGeoReferencedRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::grpcIFrontEnd::isMapGeoReferencedRequest& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        accesstoken_(arena, from.accesstoken_),
+        mapuuid_(arena, from.mapuuid_) {}
+
+isMapGeoReferencedRequest::isMapGeoReferencedRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const isMapGeoReferencedRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, isMapGeoReferencedRequest_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  isMapGeoReferencedRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+  ::memcpy(reinterpret_cast<char *>(&_impl_) +
+               offsetof(Impl_, grpcservercompressionformat_),
+           reinterpret_cast<const char *>(&from._impl_) +
+               offsetof(Impl_, grpcservercompressionformat_),
+           offsetof(Impl_, isgeoreferenced_) -
+               offsetof(Impl_, grpcservercompressionformat_) +
+               sizeof(Impl_::isgeoreferenced_));
+
+  // @@protoc_insertion_point(copy_constructor:grpcIFrontEnd.isMapGeoReferencedRequest)
+}
+PROTOBUF_NDEBUG_INLINE isMapGeoReferencedRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        accesstoken_(arena),
+        mapuuid_(arena) {}
+
+inline void isMapGeoReferencedRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  ::memset(reinterpret_cast<char *>(&_impl_) +
+               offsetof(Impl_, grpcservercompressionformat_),
+           0,
+           offsetof(Impl_, isgeoreferenced_) -
+               offsetof(Impl_, grpcservercompressionformat_) +
+               sizeof(Impl_::isgeoreferenced_));
+}
+isMapGeoReferencedRequest::~isMapGeoReferencedRequest() {
+  // @@protoc_insertion_point(destructor:grpcIFrontEnd.isMapGeoReferencedRequest)
+  SharedDtor(*this);
+}
+inline void isMapGeoReferencedRequest::SharedDtor(MessageLite& self) {
+  isMapGeoReferencedRequest& this_ = static_cast<isMapGeoReferencedRequest&>(self);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.accesstoken_.Destroy();
+  this_._impl_.mapuuid_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+inline void* PROTOBUF_NONNULL isMapGeoReferencedRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) isMapGeoReferencedRequest(arena);
+}
+constexpr auto isMapGeoReferencedRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(isMapGeoReferencedRequest),
+                                            alignof(isMapGeoReferencedRequest));
+}
+constexpr auto isMapGeoReferencedRequest::InternalGenerateClassData_() {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &_isMapGeoReferencedRequest_default_instance_._instance,
+          &_table_.header,
+          nullptr,  // OnDemandRegisterArenaDtor
+          nullptr,  // IsInitialized
+          &isMapGeoReferencedRequest::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<isMapGeoReferencedRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &isMapGeoReferencedRequest::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<isMapGeoReferencedRequest>(), &isMapGeoReferencedRequest::ByteSizeLong,
+              &isMapGeoReferencedRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_._cached_size_),
+          false,
+      },
+      &isMapGeoReferencedRequest::kDescriptorMethods,
+      &descriptor_table_grpcIFrontEndService_2eproto,
+      nullptr,  // tracker
+  };
+}
+
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull isMapGeoReferencedRequest_class_data_ =
+        isMapGeoReferencedRequest::InternalGenerateClassData_();
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+isMapGeoReferencedRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&isMapGeoReferencedRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(isMapGeoReferencedRequest_class_data_.tc_table);
+  return isMapGeoReferencedRequest_class_data_.base();
+}
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
+const ::_pbi::TcParseTable<2, 4, 0, 66, 2>
+isMapGeoReferencedRequest::_table_ = {
+  {
+    PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_._has_bits_),
+    0, // no _extensions_
+    4, 24,  // max_field_number, fast_idx_mask
+    offsetof(decltype(_table_), field_lookup_table),
+    4294967280,  // skipmap
+    offsetof(decltype(_table_), field_entries),
+    4,  // num_field_entries
+    0,  // num_aux_entries
+    offsetof(decltype(_table_), field_names),  // no aux_entries
+    isMapGeoReferencedRequest_class_data_.base(),
+    nullptr,  // post_loop_handler
+    ::_pbi::TcParser::GenericFallback,  // fallback
+    #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+    ::_pbi::TcParser::GetTable<::grpcIFrontEnd::isMapGeoReferencedRequest>(),  // to_prefetch
+    #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+  }, {{
+    // bool isGeoReferenced = 4;
+    {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(isMapGeoReferencedRequest, _impl_.isgeoreferenced_), 3>(),
+     {32, 3, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.isgeoreferenced_)}},
+    // int32 grpcServerCompressionFormat = 1;
+    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(isMapGeoReferencedRequest, _impl_.grpcservercompressionformat_), 2>(),
+     {8, 2, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.grpcservercompressionformat_)}},
+    // string accessToken = 2;
+    {::_pbi::TcParser::FastUS1,
+     {18, 0, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.accesstoken_)}},
+    // string mapUUID = 3;
+    {::_pbi::TcParser::FastUS1,
+     {26, 1, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.mapuuid_)}},
+  }}, {{
+    65535, 65535
+  }}, {{
+    // int32 grpcServerCompressionFormat = 1;
+    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.grpcservercompressionformat_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
+    // string accessToken = 2;
+    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.accesstoken_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    // string mapUUID = 3;
+    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.mapuuid_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    // bool isGeoReferenced = 4;
+    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.isgeoreferenced_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+  }},
+  // no aux_entries
+  {{
+    "\47\0\13\7\0\0\0\0"
+    "grpcIFrontEnd.isMapGeoReferencedRequest"
+    "accessToken"
+    "mapUUID"
+  }},
+};
+PROTOBUF_NOINLINE void isMapGeoReferencedRequest::Clear() {
+// @@protoc_insertion_point(message_clear_start:grpcIFrontEnd.isMapGeoReferencedRequest)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      _impl_.accesstoken_.ClearNonDefaultToEmpty();
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      _impl_.mapuuid_.ClearNonDefaultToEmpty();
+    }
+  }
+  if ((cached_has_bits & 0x0000000cU) != 0) {
+    ::memset(&_impl_.grpcservercompressionformat_, 0, static_cast<::size_t>(
+        reinterpret_cast<char*>(&_impl_.isgeoreferenced_) -
+        reinterpret_cast<char*>(&_impl_.grpcservercompressionformat_)) + sizeof(_impl_.isgeoreferenced_));
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL isMapGeoReferencedRequest::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const isMapGeoReferencedRequest& this_ = static_cast<const isMapGeoReferencedRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL isMapGeoReferencedRequest::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const isMapGeoReferencedRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:grpcIFrontEnd.isMapGeoReferencedRequest)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  // int32 grpcServerCompressionFormat = 1;
+  if ((this_._impl_._has_bits_[0] & 0x00000004U) != 0) {
+    if (this_._internal_grpcservercompressionformat() != 0) {
+      target =
+          ::google::protobuf::internal::WireFormatLite::WriteInt32ToArrayWithField<1>(
+              stream, this_._internal_grpcservercompressionformat(), target);
+    }
+  }
+
+  // string accessToken = 2;
+  if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (!this_._internal_accesstoken().empty()) {
+      const ::std::string& _s = this_._internal_accesstoken();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "grpcIFrontEnd.isMapGeoReferencedRequest.accessToken");
+      target = stream->WriteStringMaybeAliased(2, _s, target);
+    }
+  }
+
+  // string mapUUID = 3;
+  if ((this_._impl_._has_bits_[0] & 0x00000002U) != 0) {
+    if (!this_._internal_mapuuid().empty()) {
+      const ::std::string& _s = this_._internal_mapuuid();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID");
+      target = stream->WriteStringMaybeAliased(3, _s, target);
+    }
+  }
+
+  // bool isGeoReferenced = 4;
+  if ((this_._impl_._has_bits_[0] & 0x00000008U) != 0) {
+    if (this_._internal_isgeoreferenced() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteBoolToArray(
+          4, this_._internal_isgeoreferenced(), target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:grpcIFrontEnd.isMapGeoReferencedRequest)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t isMapGeoReferencedRequest::ByteSizeLong(const MessageLite& base) {
+  const isMapGeoReferencedRequest& this_ = static_cast<const isMapGeoReferencedRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t isMapGeoReferencedRequest::ByteSizeLong() const {
+  const isMapGeoReferencedRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:grpcIFrontEnd.isMapGeoReferencedRequest)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x0000000fU) != 0) {
+    // string accessToken = 2;
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!this_._internal_accesstoken().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_accesstoken());
+      }
+    }
+    // string mapUUID = 3;
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (!this_._internal_mapuuid().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_mapuuid());
+      }
+    }
+    // int32 grpcServerCompressionFormat = 1;
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      if (this_._internal_grpcservercompressionformat() != 0) {
+        total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(
+            this_._internal_grpcservercompressionformat());
+      }
+    }
+    // bool isGeoReferenced = 4;
+    if ((cached_has_bits & 0x00000008U) != 0) {
+      if (this_._internal_isgeoreferenced() != 0) {
+        total_size += 2;
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void isMapGeoReferencedRequest::MergeImpl(::google::protobuf::MessageLite& to_msg, const ::google::protobuf::MessageLite& from_msg) {
+  auto* const _this = static_cast<isMapGeoReferencedRequest*>(&to_msg);
+  auto& from = static_cast<const isMapGeoReferencedRequest&>(from_msg);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    from.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:grpcIFrontEnd.isMapGeoReferencedRequest)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void) cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x0000000fU) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!from._internal_accesstoken().empty()) {
+        _this->_internal_set_accesstoken(from._internal_accesstoken());
+      } else {
+        if (_this->_impl_.accesstoken_.IsDefault()) {
+          _this->_internal_set_accesstoken("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (!from._internal_mapuuid().empty()) {
+        _this->_internal_set_mapuuid(from._internal_mapuuid());
+      } else {
+        if (_this->_impl_.mapuuid_.IsDefault()) {
+          _this->_internal_set_mapuuid("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      if (from._internal_grpcservercompressionformat() != 0) {
+        _this->_impl_.grpcservercompressionformat_ = from._impl_.grpcservercompressionformat_;
+      }
+    }
+    if ((cached_has_bits & 0x00000008U) != 0) {
+      if (from._internal_isgeoreferenced() != 0) {
+        _this->_impl_.isgeoreferenced_ = from._impl_.isgeoreferenced_;
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(from._internal_metadata_);
+}
+
+void isMapGeoReferencedRequest::CopyFrom(const isMapGeoReferencedRequest& from) {
+// @@protoc_insertion_point(class_specific_copy_from_start:grpcIFrontEnd.isMapGeoReferencedRequest)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void isMapGeoReferencedRequest::InternalSwap(isMapGeoReferencedRequest* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.accesstoken_, &other->_impl_.accesstoken_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.mapuuid_, &other->_impl_.mapuuid_, arena);
+  ::google::protobuf::internal::memswap<
+      PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.isgeoreferenced_)
+      + sizeof(isMapGeoReferencedRequest::_impl_.isgeoreferenced_)
+      - PROTOBUF_FIELD_OFFSET(isMapGeoReferencedRequest, _impl_.grpcservercompressionformat_)>(
+          reinterpret_cast<char*>(&_impl_.grpcservercompressionformat_),
+          reinterpret_cast<char*>(&other->_impl_.grpcservercompressionformat_));
+}
+
+::google::protobuf::Metadata isMapGeoReferencedRequest::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+class isMapGeoReferencedResponse::_Internal {
+ public:
+  using HasBits =
+      decltype(::std::declval<isMapGeoReferencedResponse>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_._has_bits_);
+};
+
+isMapGeoReferencedResponse::isMapGeoReferencedResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, isMapGeoReferencedResponse_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:grpcIFrontEnd.isMapGeoReferencedResponse)
+}
+isMapGeoReferencedResponse::isMapGeoReferencedResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const isMapGeoReferencedResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, isMapGeoReferencedResponse_class_data_.base()),
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena),
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      _impl_(from._impl_) {
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+PROTOBUF_NDEBUG_INLINE isMapGeoReferencedResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0} {}
+
+inline void isMapGeoReferencedResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  ::memset(reinterpret_cast<char *>(&_impl_) +
+               offsetof(Impl_, isgeoreferenced_),
+           0,
+           offsetof(Impl_, xpcfgrpcreturnvalue_) -
+               offsetof(Impl_, isgeoreferenced_) +
+               sizeof(Impl_::xpcfgrpcreturnvalue_));
+}
+isMapGeoReferencedResponse::~isMapGeoReferencedResponse() {
+  // @@protoc_insertion_point(destructor:grpcIFrontEnd.isMapGeoReferencedResponse)
+  SharedDtor(*this);
+}
+inline void isMapGeoReferencedResponse::SharedDtor(MessageLite& self) {
+  isMapGeoReferencedResponse& this_ = static_cast<isMapGeoReferencedResponse&>(self);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.~Impl_();
+}
+
+inline void* PROTOBUF_NONNULL isMapGeoReferencedResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) isMapGeoReferencedResponse(arena);
+}
+constexpr auto isMapGeoReferencedResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::ZeroInit(sizeof(isMapGeoReferencedResponse),
+                                            alignof(isMapGeoReferencedResponse));
+}
+constexpr auto isMapGeoReferencedResponse::InternalGenerateClassData_() {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &_isMapGeoReferencedResponse_default_instance_._instance,
+          &_table_.header,
+          nullptr,  // OnDemandRegisterArenaDtor
+          nullptr,  // IsInitialized
+          &isMapGeoReferencedResponse::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<isMapGeoReferencedResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &isMapGeoReferencedResponse::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<isMapGeoReferencedResponse>(), &isMapGeoReferencedResponse::ByteSizeLong,
+              &isMapGeoReferencedResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_._cached_size_),
+          false,
+      },
+      &isMapGeoReferencedResponse::kDescriptorMethods,
+      &descriptor_table_grpcIFrontEndService_2eproto,
+      nullptr,  // tracker
+  };
+}
+
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull isMapGeoReferencedResponse_class_data_ =
+        isMapGeoReferencedResponse::InternalGenerateClassData_();
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+isMapGeoReferencedResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&isMapGeoReferencedResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(isMapGeoReferencedResponse_class_data_.tc_table);
+  return isMapGeoReferencedResponse_class_data_.base();
+}
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
+const ::_pbi::TcParseTable<1, 2, 0, 0, 2>
+isMapGeoReferencedResponse::_table_ = {
+  {
+    PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_._has_bits_),
+    0, // no _extensions_
+    2, 8,  // max_field_number, fast_idx_mask
+    offsetof(decltype(_table_), field_lookup_table),
+    4294967292,  // skipmap
+    offsetof(decltype(_table_), field_entries),
+    2,  // num_field_entries
+    0,  // num_aux_entries
+    offsetof(decltype(_table_), field_names),  // no aux_entries
+    isMapGeoReferencedResponse_class_data_.base(),
+    nullptr,  // post_loop_handler
+    ::_pbi::TcParser::GenericFallback,  // fallback
+    #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+    ::_pbi::TcParser::GetTable<::grpcIFrontEnd::isMapGeoReferencedResponse>(),  // to_prefetch
+    #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+  }, {{
+    // sint32 xpcfGrpcReturnValue = 2;
+    {::_pbi::TcParser::FastZ32S1,
+     {16, 1, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_)}},
+    // bool isGeoReferenced = 1;
+    {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(isMapGeoReferencedResponse, _impl_.isgeoreferenced_), 0>(),
+     {8, 0, 0, PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.isgeoreferenced_)}},
+  }}, {{
+    65535, 65535
+  }}, {{
+    // bool isGeoReferenced = 1;
+    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.isgeoreferenced_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+    // sint32 xpcfGrpcReturnValue = 2;
+    {PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+  }},
+  // no aux_entries
+  {{
+  }},
+};
+PROTOBUF_NOINLINE void isMapGeoReferencedResponse::Clear() {
+// @@protoc_insertion_point(message_clear_start:grpcIFrontEnd.isMapGeoReferencedResponse)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    ::memset(&_impl_.isgeoreferenced_, 0, static_cast<::size_t>(
+        reinterpret_cast<char*>(&_impl_.xpcfgrpcreturnvalue_) -
+        reinterpret_cast<char*>(&_impl_.isgeoreferenced_)) + sizeof(_impl_.xpcfgrpcreturnvalue_));
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL isMapGeoReferencedResponse::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const isMapGeoReferencedResponse& this_ = static_cast<const isMapGeoReferencedResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL isMapGeoReferencedResponse::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const isMapGeoReferencedResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:grpcIFrontEnd.isMapGeoReferencedResponse)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  // bool isGeoReferenced = 1;
+  if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (this_._internal_isgeoreferenced() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteBoolToArray(
+          1, this_._internal_isgeoreferenced(), target);
+    }
+  }
+
+  // sint32 xpcfGrpcReturnValue = 2;
+  if ((this_._impl_._has_bits_[0] & 0x00000002U) != 0) {
+    if (this_._internal_xpcfgrpcreturnvalue() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
+          2, this_._internal_xpcfgrpcreturnvalue(), target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:grpcIFrontEnd.isMapGeoReferencedResponse)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t isMapGeoReferencedResponse::ByteSizeLong(const MessageLite& base) {
+  const isMapGeoReferencedResponse& this_ = static_cast<const isMapGeoReferencedResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t isMapGeoReferencedResponse::ByteSizeLong() const {
+  const isMapGeoReferencedResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:grpcIFrontEnd.isMapGeoReferencedResponse)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    // bool isGeoReferenced = 1;
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (this_._internal_isgeoreferenced() != 0) {
+        total_size += 2;
+      }
+    }
+    // sint32 xpcfGrpcReturnValue = 2;
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (this_._internal_xpcfgrpcreturnvalue() != 0) {
+        total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
+            this_._internal_xpcfgrpcreturnvalue());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void isMapGeoReferencedResponse::MergeImpl(::google::protobuf::MessageLite& to_msg, const ::google::protobuf::MessageLite& from_msg) {
+  auto* const _this = static_cast<isMapGeoReferencedResponse*>(&to_msg);
+  auto& from = static_cast<const isMapGeoReferencedResponse&>(from_msg);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    from.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:grpcIFrontEnd.isMapGeoReferencedResponse)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void) cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (from._internal_isgeoreferenced() != 0) {
+        _this->_impl_.isgeoreferenced_ = from._impl_.isgeoreferenced_;
+      }
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (from._internal_xpcfgrpcreturnvalue() != 0) {
+        _this->_impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(from._internal_metadata_);
+}
+
+void isMapGeoReferencedResponse::CopyFrom(const isMapGeoReferencedResponse& from) {
+// @@protoc_insertion_point(class_specific_copy_from_start:grpcIFrontEnd.isMapGeoReferencedResponse)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void isMapGeoReferencedResponse::InternalSwap(isMapGeoReferencedResponse* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::google::protobuf::internal::memswap<
+      PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.xpcfgrpcreturnvalue_)
+      + sizeof(isMapGeoReferencedResponse::_impl_.xpcfgrpcreturnvalue_)
+      - PROTOBUF_FIELD_OFFSET(isMapGeoReferencedResponse, _impl_.isgeoreferenced_)>(
+          reinterpret_cast<char*>(&_impl_.isgeoreferenced_),
+          reinterpret_cast<char*>(&other->_impl_.isgeoreferenced_));
+}
+
+::google::protobuf::Metadata isMapGeoReferencedResponse::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+class getClientGeoPoseRequest::_Internal {
+ public:
+  using HasBits =
+      decltype(::std::declval<getClientGeoPoseRequest>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_._has_bits_);
+};
+
+getClientGeoPoseRequest::getClientGeoPoseRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, getClientGeoPoseRequest_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:grpcIFrontEnd.getClientGeoPoseRequest)
+}
+PROTOBUF_NDEBUG_INLINE getClientGeoPoseRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::grpcIFrontEnd::getClientGeoPoseRequest& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        accesstoken_(arena, from.accesstoken_),
+        clientuuid_(arena, from.clientuuid_),
+        geopose_(arena, from.geopose_) {}
+
+getClientGeoPoseRequest::getClientGeoPoseRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const getClientGeoPoseRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, getClientGeoPoseRequest_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  getClientGeoPoseRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+  _impl_.grpcservercompressionformat_ = from._impl_.grpcservercompressionformat_;
+
+  // @@protoc_insertion_point(copy_constructor:grpcIFrontEnd.getClientGeoPoseRequest)
+}
+PROTOBUF_NDEBUG_INLINE getClientGeoPoseRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        accesstoken_(arena),
+        clientuuid_(arena),
+        geopose_(arena) {}
+
+inline void getClientGeoPoseRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  _impl_.grpcservercompressionformat_ = {};
+}
+getClientGeoPoseRequest::~getClientGeoPoseRequest() {
+  // @@protoc_insertion_point(destructor:grpcIFrontEnd.getClientGeoPoseRequest)
+  SharedDtor(*this);
+}
+inline void getClientGeoPoseRequest::SharedDtor(MessageLite& self) {
+  getClientGeoPoseRequest& this_ = static_cast<getClientGeoPoseRequest&>(self);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.accesstoken_.Destroy();
+  this_._impl_.clientuuid_.Destroy();
+  this_._impl_.geopose_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+inline void* PROTOBUF_NONNULL getClientGeoPoseRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) getClientGeoPoseRequest(arena);
+}
+constexpr auto getClientGeoPoseRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(getClientGeoPoseRequest),
+                                            alignof(getClientGeoPoseRequest));
+}
+constexpr auto getClientGeoPoseRequest::InternalGenerateClassData_() {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &_getClientGeoPoseRequest_default_instance_._instance,
+          &_table_.header,
+          nullptr,  // OnDemandRegisterArenaDtor
+          nullptr,  // IsInitialized
+          &getClientGeoPoseRequest::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<getClientGeoPoseRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &getClientGeoPoseRequest::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<getClientGeoPoseRequest>(), &getClientGeoPoseRequest::ByteSizeLong,
+              &getClientGeoPoseRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_._cached_size_),
+          false,
+      },
+      &getClientGeoPoseRequest::kDescriptorMethods,
+      &descriptor_table_grpcIFrontEndService_2eproto,
+      nullptr,  // tracker
+  };
+}
+
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull getClientGeoPoseRequest_class_data_ =
+        getClientGeoPoseRequest::InternalGenerateClassData_();
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+getClientGeoPoseRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&getClientGeoPoseRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(getClientGeoPoseRequest_class_data_.tc_table);
+  return getClientGeoPoseRequest_class_data_.base();
+}
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
+const ::_pbi::TcParseTable<2, 4, 0, 67, 2>
+getClientGeoPoseRequest::_table_ = {
+  {
+    PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_._has_bits_),
+    0, // no _extensions_
+    4, 24,  // max_field_number, fast_idx_mask
+    offsetof(decltype(_table_), field_lookup_table),
+    4294967280,  // skipmap
+    offsetof(decltype(_table_), field_entries),
+    4,  // num_field_entries
+    0,  // num_aux_entries
+    offsetof(decltype(_table_), field_names),  // no aux_entries
+    getClientGeoPoseRequest_class_data_.base(),
+    nullptr,  // post_loop_handler
+    ::_pbi::TcParser::GenericFallback,  // fallback
+    #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+    ::_pbi::TcParser::GetTable<::grpcIFrontEnd::getClientGeoPoseRequest>(),  // to_prefetch
+    #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+  }, {{
+    // bytes geoPose = 4;
+    {::_pbi::TcParser::FastBS1,
+     {34, 2, 0, PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_.geopose_)}},
+    // int32 grpcServerCompressionFormat = 1;
+    {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(getClientGeoPoseRequest, _impl_.grpcservercompressionformat_), 3>(),
+     {8, 3, 0, PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_.grpcservercompressionformat_)}},
+    // string accessToken = 2;
+    {::_pbi::TcParser::FastUS1,
+     {18, 0, 0, PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_.accesstoken_)}},
+    // string clientUUID = 3;
+    {::_pbi::TcParser::FastUS1,
+     {26, 1, 0, PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_.clientuuid_)}},
+  }}, {{
+    65535, 65535
+  }}, {{
+    // int32 grpcServerCompressionFormat = 1;
+    {PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_.grpcservercompressionformat_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
+    // string accessToken = 2;
+    {PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_.accesstoken_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    // string clientUUID = 3;
+    {PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_.clientuuid_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    // bytes geoPose = 4;
+    {PROTOBUF_FIELD_OFFSET(getClientGeoPoseRequest, _impl_.geopose_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
+  }},
+  // no aux_entries
+  {{
+    "\45\0\13\12\0\0\0\0"
+    "grpcIFrontEnd.getClientGeoPoseRequest"
+    "accessToken"
+    "clientUUID"
+  }},
+};
+PROTOBUF_NOINLINE void getClientGeoPoseRequest::Clear() {
+// @@protoc_insertion_point(message_clear_start:grpcIFrontEnd.getClientGeoPoseRequest)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000007U) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      _impl_.accesstoken_.ClearNonDefaultToEmpty();
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      _impl_.clientuuid_.ClearNonDefaultToEmpty();
+    }
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      _impl_.geopose_.ClearNonDefaultToEmpty();
+    }
+  }
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL getClientGeoPoseRequest::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const getClientGeoPoseRequest& this_ = static_cast<const getClientGeoPoseRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL getClientGeoPoseRequest::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const getClientGeoPoseRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:grpcIFrontEnd.getClientGeoPoseRequest)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  // int32 grpcServerCompressionFormat = 1;
+  if ((this_._impl_._has_bits_[0] & 0x00000008U) != 0) {
+    if (this_._internal_grpcservercompressionformat() != 0) {
+      target =
+          ::google::protobuf::internal::WireFormatLite::WriteInt32ToArrayWithField<1>(
+              stream, this_._internal_grpcservercompressionformat(), target);
+    }
+  }
+
+  // string accessToken = 2;
+  if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (!this_._internal_accesstoken().empty()) {
+      const ::std::string& _s = this_._internal_accesstoken();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "grpcIFrontEnd.getClientGeoPoseRequest.accessToken");
+      target = stream->WriteStringMaybeAliased(2, _s, target);
+    }
+  }
+
+  // string clientUUID = 3;
+  if ((this_._impl_._has_bits_[0] & 0x00000002U) != 0) {
+    if (!this_._internal_clientuuid().empty()) {
+      const ::std::string& _s = this_._internal_clientuuid();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "grpcIFrontEnd.getClientGeoPoseRequest.clientUUID");
+      target = stream->WriteStringMaybeAliased(3, _s, target);
+    }
+  }
+
+  // bytes geoPose = 4;
+  if ((this_._impl_._has_bits_[0] & 0x00000004U) != 0) {
+    if (!this_._internal_geopose().empty()) {
+      const ::std::string& _s = this_._internal_geopose();
+      target = stream->WriteBytesMaybeAliased(4, _s, target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:grpcIFrontEnd.getClientGeoPoseRequest)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t getClientGeoPoseRequest::ByteSizeLong(const MessageLite& base) {
+  const getClientGeoPoseRequest& this_ = static_cast<const getClientGeoPoseRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t getClientGeoPoseRequest::ByteSizeLong() const {
+  const getClientGeoPoseRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:grpcIFrontEnd.getClientGeoPoseRequest)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x0000000fU) != 0) {
+    // string accessToken = 2;
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!this_._internal_accesstoken().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_accesstoken());
+      }
+    }
+    // string clientUUID = 3;
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (!this_._internal_clientuuid().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_clientuuid());
+      }
+    }
+    // bytes geoPose = 4;
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      if (!this_._internal_geopose().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::BytesSize(
+                                        this_._internal_geopose());
+      }
+    }
+    // int32 grpcServerCompressionFormat = 1;
+    if ((cached_has_bits & 0x00000008U) != 0) {
+      if (this_._internal_grpcservercompressionformat() != 0) {
+        total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(
+            this_._internal_grpcservercompressionformat());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void getClientGeoPoseRequest::MergeImpl(::google::protobuf::MessageLite& to_msg, const ::google::protobuf::MessageLite& from_msg) {
+  auto* const _this = static_cast<getClientGeoPoseRequest*>(&to_msg);
+  auto& from = static_cast<const getClientGeoPoseRequest&>(from_msg);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    from.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:grpcIFrontEnd.getClientGeoPoseRequest)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void) cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x0000000fU) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!from._internal_accesstoken().empty()) {
+        _this->_internal_set_accesstoken(from._internal_accesstoken());
+      } else {
+        if (_this->_impl_.accesstoken_.IsDefault()) {
+          _this->_internal_set_accesstoken("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (!from._internal_clientuuid().empty()) {
+        _this->_internal_set_clientuuid(from._internal_clientuuid());
+      } else {
+        if (_this->_impl_.clientuuid_.IsDefault()) {
+          _this->_internal_set_clientuuid("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000004U) != 0) {
+      if (!from._internal_geopose().empty()) {
+        _this->_internal_set_geopose(from._internal_geopose());
+      } else {
+        if (_this->_impl_.geopose_.IsDefault()) {
+          _this->_internal_set_geopose("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000008U) != 0) {
+      if (from._internal_grpcservercompressionformat() != 0) {
+        _this->_impl_.grpcservercompressionformat_ = from._impl_.grpcservercompressionformat_;
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(from._internal_metadata_);
+}
+
+void getClientGeoPoseRequest::CopyFrom(const getClientGeoPoseRequest& from) {
+// @@protoc_insertion_point(class_specific_copy_from_start:grpcIFrontEnd.getClientGeoPoseRequest)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void getClientGeoPoseRequest::InternalSwap(getClientGeoPoseRequest* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.accesstoken_, &other->_impl_.accesstoken_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.clientuuid_, &other->_impl_.clientuuid_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.geopose_, &other->_impl_.geopose_, arena);
+  swap(_impl_.grpcservercompressionformat_, other->_impl_.grpcservercompressionformat_);
+}
+
+::google::protobuf::Metadata getClientGeoPoseRequest::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+class getClientGeoPoseResponse::_Internal {
+ public:
+  using HasBits =
+      decltype(::std::declval<getClientGeoPoseResponse>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(getClientGeoPoseResponse, _impl_._has_bits_);
+};
+
+getClientGeoPoseResponse::getClientGeoPoseResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, getClientGeoPoseResponse_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:grpcIFrontEnd.getClientGeoPoseResponse)
+}
+PROTOBUF_NDEBUG_INLINE getClientGeoPoseResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::grpcIFrontEnd::getClientGeoPoseResponse& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        geopose_(arena, from.geopose_) {}
+
+getClientGeoPoseResponse::getClientGeoPoseResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const getClientGeoPoseResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, getClientGeoPoseResponse_class_data_.base()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  getClientGeoPoseResponse* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+  _impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
+
+  // @@protoc_insertion_point(copy_constructor:grpcIFrontEnd.getClientGeoPoseResponse)
+}
+PROTOBUF_NDEBUG_INLINE getClientGeoPoseResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        geopose_(arena) {}
+
+inline void getClientGeoPoseResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  _impl_.xpcfgrpcreturnvalue_ = {};
+}
+getClientGeoPoseResponse::~getClientGeoPoseResponse() {
+  // @@protoc_insertion_point(destructor:grpcIFrontEnd.getClientGeoPoseResponse)
+  SharedDtor(*this);
+}
+inline void getClientGeoPoseResponse::SharedDtor(MessageLite& self) {
+  getClientGeoPoseResponse& this_ = static_cast<getClientGeoPoseResponse&>(self);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.geopose_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+inline void* PROTOBUF_NONNULL getClientGeoPoseResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) getClientGeoPoseResponse(arena);
+}
+constexpr auto getClientGeoPoseResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(getClientGeoPoseResponse),
+                                            alignof(getClientGeoPoseResponse));
+}
+constexpr auto getClientGeoPoseResponse::InternalGenerateClassData_() {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &_getClientGeoPoseResponse_default_instance_._instance,
+          &_table_.header,
+          nullptr,  // OnDemandRegisterArenaDtor
+          nullptr,  // IsInitialized
+          &getClientGeoPoseResponse::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<getClientGeoPoseResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &getClientGeoPoseResponse::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<getClientGeoPoseResponse>(), &getClientGeoPoseResponse::ByteSizeLong,
+              &getClientGeoPoseResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(getClientGeoPoseResponse, _impl_._cached_size_),
+          false,
+      },
+      &getClientGeoPoseResponse::kDescriptorMethods,
+      &descriptor_table_grpcIFrontEndService_2eproto,
+      nullptr,  // tracker
+  };
+}
+
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull getClientGeoPoseResponse_class_data_ =
+        getClientGeoPoseResponse::InternalGenerateClassData_();
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+getClientGeoPoseResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&getClientGeoPoseResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(getClientGeoPoseResponse_class_data_.tc_table);
+  return getClientGeoPoseResponse_class_data_.base();
+}
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1
+const ::_pbi::TcParseTable<1, 2, 0, 0, 2>
+getClientGeoPoseResponse::_table_ = {
+  {
+    PROTOBUF_FIELD_OFFSET(getClientGeoPoseResponse, _impl_._has_bits_),
+    0, // no _extensions_
+    2, 8,  // max_field_number, fast_idx_mask
+    offsetof(decltype(_table_), field_lookup_table),
+    4294967292,  // skipmap
+    offsetof(decltype(_table_), field_entries),
+    2,  // num_field_entries
+    0,  // num_aux_entries
+    offsetof(decltype(_table_), field_names),  // no aux_entries
+    getClientGeoPoseResponse_class_data_.base(),
+    nullptr,  // post_loop_handler
+    ::_pbi::TcParser::GenericFallback,  // fallback
+    #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+    ::_pbi::TcParser::GetTable<::grpcIFrontEnd::getClientGeoPoseResponse>(),  // to_prefetch
+    #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+  }, {{
+    // sint32 xpcfGrpcReturnValue = 2;
+    {::_pbi::TcParser::FastZ32S1,
+     {16, 1, 0, PROTOBUF_FIELD_OFFSET(getClientGeoPoseResponse, _impl_.xpcfgrpcreturnvalue_)}},
+    // bytes geoPose = 1;
+    {::_pbi::TcParser::FastBS1,
+     {10, 0, 0, PROTOBUF_FIELD_OFFSET(getClientGeoPoseResponse, _impl_.geopose_)}},
+  }}, {{
+    65535, 65535
+  }}, {{
+    // bytes geoPose = 1;
+    {PROTOBUF_FIELD_OFFSET(getClientGeoPoseResponse, _impl_.geopose_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kBytes | ::_fl::kRepAString)},
+    // sint32 xpcfGrpcReturnValue = 2;
+    {PROTOBUF_FIELD_OFFSET(getClientGeoPoseResponse, _impl_.xpcfgrpcreturnvalue_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kSInt32)},
+  }},
+  // no aux_entries
+  {{
+  }},
+};
+PROTOBUF_NOINLINE void getClientGeoPoseResponse::Clear() {
+// @@protoc_insertion_point(message_clear_start:grpcIFrontEnd.getClientGeoPoseResponse)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000001U) != 0) {
+    _impl_.geopose_.ClearNonDefaultToEmpty();
+  }
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL getClientGeoPoseResponse::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const getClientGeoPoseResponse& this_ = static_cast<const getClientGeoPoseResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL getClientGeoPoseResponse::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const getClientGeoPoseResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    this_.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:grpcIFrontEnd.getClientGeoPoseResponse)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  // bytes geoPose = 1;
+  if ((this_._impl_._has_bits_[0] & 0x00000001U) != 0) {
+    if (!this_._internal_geopose().empty()) {
+      const ::std::string& _s = this_._internal_geopose();
+      target = stream->WriteBytesMaybeAliased(1, _s, target);
+    }
+  }
+
+  // sint32 xpcfGrpcReturnValue = 2;
+  if ((this_._impl_._has_bits_[0] & 0x00000002U) != 0) {
+    if (this_._internal_xpcfgrpcreturnvalue() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteSInt32ToArray(
+          2, this_._internal_xpcfgrpcreturnvalue(), target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:grpcIFrontEnd.getClientGeoPoseResponse)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t getClientGeoPoseResponse::ByteSizeLong(const MessageLite& base) {
+  const getClientGeoPoseResponse& this_ = static_cast<const getClientGeoPoseResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t getClientGeoPoseResponse::ByteSizeLong() const {
+  const getClientGeoPoseResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:grpcIFrontEnd.getClientGeoPoseResponse)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    // bytes geoPose = 1;
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!this_._internal_geopose().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::BytesSize(
+                                        this_._internal_geopose());
+      }
+    }
+    // sint32 xpcfGrpcReturnValue = 2;
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (this_._internal_xpcfgrpcreturnvalue() != 0) {
+        total_size += ::_pbi::WireFormatLite::SInt32SizePlusOne(
+            this_._internal_xpcfgrpcreturnvalue());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void getClientGeoPoseResponse::MergeImpl(::google::protobuf::MessageLite& to_msg, const ::google::protobuf::MessageLite& from_msg) {
+  auto* const _this = static_cast<getClientGeoPoseResponse*>(&to_msg);
+  auto& from = static_cast<const getClientGeoPoseResponse&>(from_msg);
+  if constexpr (::_pbi::DebugHardenVerifyHasBitConsistency()) {
+    from.VerifyHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:grpcIFrontEnd.getClientGeoPoseResponse)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void) cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if ((cached_has_bits & 0x00000003U) != 0) {
+    if ((cached_has_bits & 0x00000001U) != 0) {
+      if (!from._internal_geopose().empty()) {
+        _this->_internal_set_geopose(from._internal_geopose());
+      } else {
+        if (_this->_impl_.geopose_.IsDefault()) {
+          _this->_internal_set_geopose("");
+        }
+      }
+    }
+    if ((cached_has_bits & 0x00000002U) != 0) {
+      if (from._internal_xpcfgrpcreturnvalue() != 0) {
+        _this->_impl_.xpcfgrpcreturnvalue_ = from._impl_.xpcfgrpcreturnvalue_;
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(from._internal_metadata_);
+}
+
+void getClientGeoPoseResponse::CopyFrom(const getClientGeoPoseResponse& from) {
+// @@protoc_insertion_point(class_specific_copy_from_start:grpcIFrontEnd.getClientGeoPoseResponse)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void getClientGeoPoseResponse::InternalSwap(getClientGeoPoseResponse* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.geopose_, &other->_impl_.geopose_, arena);
+  swap(_impl_.xpcfgrpcreturnvalue_, other->_impl_.xpcfgrpcreturnvalue_);
+}
+
+::google::protobuf::Metadata getClientGeoPoseResponse::GetMetadata() const {
   return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
 }
 // @@protoc_insertion_point(namespace_scope)

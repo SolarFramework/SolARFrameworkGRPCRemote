@@ -160,6 +160,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.init() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","init",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -203,6 +212,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::start response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.start() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","start",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -246,6 +264,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::stop response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.stop() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","stop",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -290,6 +317,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::setMapUUID response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.setMapUUID() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","setMapUUID",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -335,6 +371,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::getMapUUID response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.getMapUUID() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","getMapUUID",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -378,6 +423,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::resetMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.resetMap() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","resetMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -422,6 +476,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::setCameraParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.setCameraParameters() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","setCameraParameters",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -466,6 +529,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::mapUpdateRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.mapUpdateRequest() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","mapUpdateRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -512,6 +584,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::getMapRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.getMapRequest() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","getMapRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -558,6 +639,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::getSubmapRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.getSubmapRequest() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","getSubmapRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -603,6 +693,15 @@ XPCFErrorCode IMapUpdatePipeline_grpcServer::onConfigured()
   std::cout << "====> IMapUpdatePipeline_grpcServer::getPointCloudRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapUpdatePipelineService.getPointCloudRequest() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapUpdatePipelineService","getPointCloudRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 

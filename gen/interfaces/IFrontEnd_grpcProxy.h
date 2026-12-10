@@ -46,7 +46,7 @@ class IFrontEnd_grpcProxy:  public org::bcom::xpcf::ConfigurableBase, virtual pu
     SolAR::FrameworkReturnCode getMapRequest(std::string const& accessToken, std::string const& mapUUID, SRef<SolAR::datastructure::Map>& mapDatastructure, SolAR::api::service::GetMapRequestOption const& keyframeImagesOption)     const     override;
     SolAR::FrameworkReturnCode setMapRequest(std::string const& accessToken, std::string const& mapUUID, SRef<SolAR::datastructure::Map> const mapDatastructure)     override;
     SolAR::FrameworkReturnCode getPointCloudRequest(std::string const& accessToken, std::string const& mapUUID, SRef<SolAR::datastructure::PointCloud>& pointCloud)     const     override;
-    SolAR::FrameworkReturnCode getMapInfo(std::string const& accessToken, std::string const& mapUUID, std::string& version, SolAR::datastructure::GlobalDescriptorType& globalDescriptorType, SolAR::datastructure::DescriptorType& descriptorType, uint32_t& dataSize, bool& areImageSaved, std::vector<SolAR::datastructure::MapProcessingStep>& mapProcessingHistory)     const     override;
+    SolAR::FrameworkReturnCode getMapInfo(std::string const& accessToken, std::string const& mapUUID, std::string& version, SolAR::datastructure::GlobalDescriptorType& globalDescriptorType, SolAR::datastructure::DescriptorType& descriptorType, uint32_t& dataSize, bool& areImageSaved, std::vector<SolAR::datastructure::MapProcessingStep>& mapProcessingHistory, SRef<SolAR::datastructure::GeoReference>& geoReference)     const     override;
     SolAR::FrameworkReturnCode backupMap(std::string const& accessToken, std::string const& mapUUID, std::vector<unsigned char>& compressedZipData)     const     override;
     SolAR::FrameworkReturnCode restoreMap(std::string const& accessToken, std::string const& mapUUID, std::vector<unsigned char> const& compressedZipData)     override;
     SolAR::FrameworkReturnCode getAvailableMapProcessingTypes(std::string const& accessToken, std::vector<SolAR::api::service::MapProcessingType>& availableTypes)     const     override;
@@ -58,6 +58,10 @@ class IFrontEnd_grpcProxy:  public org::bcom::xpcf::ConfigurableBase, virtual pu
     SolAR::FrameworkReturnCode getAvailableMapExportImportFormats(std::string const& accessToken, std::vector<SolAR::api::service::MapExportImportFormat>& availableFormats)     const     override;
     SolAR::FrameworkReturnCode exportMapToFormat(std::string const& accessToken, std::string const& mapUUID, SolAR::api::service::MapExportImportFormat const& exportFormat, std::vector<unsigned char>& compressedZipExport)     const     override;
     SolAR::FrameworkReturnCode importMapFromFormat(std::string const& accessToken, std::string const& mapUUID, SolAR::api::service::MapExportImportFormat const& importFormat, std::vector<unsigned char> const& compressedZipImport)     const     override;
+    SolAR::FrameworkReturnCode setMapGeoReference(std::string const& accessToken, std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference> const& geoReference)     override;
+    SolAR::FrameworkReturnCode getMapGeoReference(std::string const& accessToken, std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference>& geoReference)     const     override;
+    SolAR::FrameworkReturnCode isMapGeoReferenced(std::string const& accessToken, std::string const& mapUUID, bool& isGeoReferenced)     const     override;
+    SolAR::FrameworkReturnCode getClientGeoPose(std::string const& accessToken, std::string const& clientUUID, SolAR::datastructure::GeoPose& geoPose)     const     override;
 
 
   private:
