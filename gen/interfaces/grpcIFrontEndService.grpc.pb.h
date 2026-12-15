@@ -288,6 +288,34 @@ class grpcIFrontEndService final {
     std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::importMapFromFormatResponse>> PrepareAsyncimportMapFromFormat(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest& request, ::grpc::CompletionQueue* cq) {
       return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::importMapFromFormatResponse>>(PrepareAsyncimportMapFromFormatRaw(context, request, cq));
     }
+    virtual ::grpc::Status setMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response) = 0;
+    std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::setMapGeoReferenceResponse>> AsyncsetMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::setMapGeoReferenceResponse>>(AsyncsetMapGeoReferenceRaw(context, request, cq));
+    }
+    std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::setMapGeoReferenceResponse>> PrepareAsyncsetMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::setMapGeoReferenceResponse>>(PrepareAsyncsetMapGeoReferenceRaw(context, request, cq));
+    }
+    virtual ::grpc::Status getMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response) = 0;
+    std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getMapGeoReferenceResponse>> AsyncgetMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getMapGeoReferenceResponse>>(AsyncgetMapGeoReferenceRaw(context, request, cq));
+    }
+    std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getMapGeoReferenceResponse>> PrepareAsyncgetMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getMapGeoReferenceResponse>>(PrepareAsyncgetMapGeoReferenceRaw(context, request, cq));
+    }
+    virtual ::grpc::Status isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response) = 0;
+    std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::isMapGeoReferencedResponse>> AsyncisMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::isMapGeoReferencedResponse>>(AsyncisMapGeoReferencedRaw(context, request, cq));
+    }
+    std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::isMapGeoReferencedResponse>> PrepareAsyncisMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::isMapGeoReferencedResponse>>(PrepareAsyncisMapGeoReferencedRaw(context, request, cq));
+    }
+    virtual ::grpc::Status getClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpcIFrontEnd::getClientGeoPoseResponse* response) = 0;
+    std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getClientGeoPoseResponse>> AsyncgetClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getClientGeoPoseResponse>>(AsyncgetClientGeoPoseRaw(context, request, cq));
+    }
+    std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getClientGeoPoseResponse>> PrepareAsyncgetClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getClientGeoPoseResponse>>(PrepareAsyncgetClientGeoPoseRaw(context, request, cq));
+    }
     class async_interface {
      public:
       virtual ~async_interface() {}
@@ -363,6 +391,14 @@ class grpcIFrontEndService final {
       virtual void exportMapToFormat(::grpc::ClientContext* context, const ::grpcIFrontEnd::exportMapToFormatRequest* request, ::grpcIFrontEnd::exportMapToFormatResponse* response, ::grpc::ClientUnaryReactor* reactor) = 0;
       virtual void importMapFromFormat(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest* request, ::grpcIFrontEnd::importMapFromFormatResponse* response, std::function<void(::grpc::Status)>) = 0;
       virtual void importMapFromFormat(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest* request, ::grpcIFrontEnd::importMapFromFormatResponse* response, ::grpc::ClientUnaryReactor* reactor) = 0;
+      virtual void setMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response, std::function<void(::grpc::Status)>) = 0;
+      virtual void setMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response, ::grpc::ClientUnaryReactor* reactor) = 0;
+      virtual void getMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response, std::function<void(::grpc::Status)>) = 0;
+      virtual void getMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response, ::grpc::ClientUnaryReactor* reactor) = 0;
+      virtual void isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response, std::function<void(::grpc::Status)>) = 0;
+      virtual void isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response, ::grpc::ClientUnaryReactor* reactor) = 0;
+      virtual void getClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpcIFrontEnd::getClientGeoPoseResponse* response, std::function<void(::grpc::Status)>) = 0;
+      virtual void getClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpcIFrontEnd::getClientGeoPoseResponse* response, ::grpc::ClientUnaryReactor* reactor) = 0;
     };
     typedef class async_interface experimental_async_interface;
     virtual class async_interface* async() { return nullptr; }
@@ -440,6 +476,14 @@ class grpcIFrontEndService final {
     virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::exportMapToFormatResponse>* PrepareAsyncexportMapToFormatRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::exportMapToFormatRequest& request, ::grpc::CompletionQueue* cq) = 0;
     virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::importMapFromFormatResponse>* AsyncimportMapFromFormatRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest& request, ::grpc::CompletionQueue* cq) = 0;
     virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::importMapFromFormatResponse>* PrepareAsyncimportMapFromFormatRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest& request, ::grpc::CompletionQueue* cq) = 0;
+    virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::setMapGeoReferenceResponse>* AsyncsetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) = 0;
+    virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::setMapGeoReferenceResponse>* PrepareAsyncsetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) = 0;
+    virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getMapGeoReferenceResponse>* AsyncgetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) = 0;
+    virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getMapGeoReferenceResponse>* PrepareAsyncgetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) = 0;
+    virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::isMapGeoReferencedResponse>* AsyncisMapGeoReferencedRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) = 0;
+    virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::isMapGeoReferencedResponse>* PrepareAsyncisMapGeoReferencedRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) = 0;
+    virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getClientGeoPoseResponse>* AsyncgetClientGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) = 0;
+    virtual ::grpc::ClientAsyncResponseReaderInterface< ::grpcIFrontEnd::getClientGeoPoseResponse>* PrepareAsyncgetClientGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) = 0;
   };
   class Stub final : public StubInterface {
    public:
@@ -696,6 +740,34 @@ class grpcIFrontEndService final {
     std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::importMapFromFormatResponse>> PrepareAsyncimportMapFromFormat(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest& request, ::grpc::CompletionQueue* cq) {
       return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::importMapFromFormatResponse>>(PrepareAsyncimportMapFromFormatRaw(context, request, cq));
     }
+    ::grpc::Status setMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response) override;
+    std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::setMapGeoReferenceResponse>> AsyncsetMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::setMapGeoReferenceResponse>>(AsyncsetMapGeoReferenceRaw(context, request, cq));
+    }
+    std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::setMapGeoReferenceResponse>> PrepareAsyncsetMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::setMapGeoReferenceResponse>>(PrepareAsyncsetMapGeoReferenceRaw(context, request, cq));
+    }
+    ::grpc::Status getMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response) override;
+    std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getMapGeoReferenceResponse>> AsyncgetMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getMapGeoReferenceResponse>>(AsyncgetMapGeoReferenceRaw(context, request, cq));
+    }
+    std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getMapGeoReferenceResponse>> PrepareAsyncgetMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getMapGeoReferenceResponse>>(PrepareAsyncgetMapGeoReferenceRaw(context, request, cq));
+    }
+    ::grpc::Status isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response) override;
+    std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::isMapGeoReferencedResponse>> AsyncisMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::isMapGeoReferencedResponse>>(AsyncisMapGeoReferencedRaw(context, request, cq));
+    }
+    std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::isMapGeoReferencedResponse>> PrepareAsyncisMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::isMapGeoReferencedResponse>>(PrepareAsyncisMapGeoReferencedRaw(context, request, cq));
+    }
+    ::grpc::Status getClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpcIFrontEnd::getClientGeoPoseResponse* response) override;
+    std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getClientGeoPoseResponse>> AsyncgetClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getClientGeoPoseResponse>>(AsyncgetClientGeoPoseRaw(context, request, cq));
+    }
+    std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getClientGeoPoseResponse>> PrepareAsyncgetClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
+      return std::unique_ptr< ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getClientGeoPoseResponse>>(PrepareAsyncgetClientGeoPoseRaw(context, request, cq));
+    }
     class async final :
       public StubInterface::async_interface {
      public:
@@ -771,6 +843,14 @@ class grpcIFrontEndService final {
       void exportMapToFormat(::grpc::ClientContext* context, const ::grpcIFrontEnd::exportMapToFormatRequest* request, ::grpcIFrontEnd::exportMapToFormatResponse* response, ::grpc::ClientUnaryReactor* reactor) override;
       void importMapFromFormat(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest* request, ::grpcIFrontEnd::importMapFromFormatResponse* response, std::function<void(::grpc::Status)>) override;
       void importMapFromFormat(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest* request, ::grpcIFrontEnd::importMapFromFormatResponse* response, ::grpc::ClientUnaryReactor* reactor) override;
+      void setMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response, std::function<void(::grpc::Status)>) override;
+      void setMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response, ::grpc::ClientUnaryReactor* reactor) override;
+      void getMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response, std::function<void(::grpc::Status)>) override;
+      void getMapGeoReference(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response, ::grpc::ClientUnaryReactor* reactor) override;
+      void isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response, std::function<void(::grpc::Status)>) override;
+      void isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response, ::grpc::ClientUnaryReactor* reactor) override;
+      void getClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpcIFrontEnd::getClientGeoPoseResponse* response, std::function<void(::grpc::Status)>) override;
+      void getClientGeoPose(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpcIFrontEnd::getClientGeoPoseResponse* response, ::grpc::ClientUnaryReactor* reactor) override;
      private:
       friend class Stub;
       explicit async(Stub* stub): stub_(stub) { }
@@ -854,6 +934,14 @@ class grpcIFrontEndService final {
     ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::exportMapToFormatResponse>* PrepareAsyncexportMapToFormatRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::exportMapToFormatRequest& request, ::grpc::CompletionQueue* cq) override;
     ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::importMapFromFormatResponse>* AsyncimportMapFromFormatRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest& request, ::grpc::CompletionQueue* cq) override;
     ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::importMapFromFormatResponse>* PrepareAsyncimportMapFromFormatRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest& request, ::grpc::CompletionQueue* cq) override;
+    ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::setMapGeoReferenceResponse>* AsyncsetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) override;
+    ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::setMapGeoReferenceResponse>* PrepareAsyncsetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) override;
+    ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getMapGeoReferenceResponse>* AsyncgetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) override;
+    ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getMapGeoReferenceResponse>* PrepareAsyncgetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) override;
+    ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::isMapGeoReferencedResponse>* AsyncisMapGeoReferencedRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) override;
+    ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::isMapGeoReferencedResponse>* PrepareAsyncisMapGeoReferencedRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) override;
+    ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getClientGeoPoseResponse>* AsyncgetClientGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) override;
+    ::grpc::ClientAsyncResponseReader< ::grpcIFrontEnd::getClientGeoPoseResponse>* PrepareAsyncgetClientGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest& request, ::grpc::CompletionQueue* cq) override;
     const ::grpc::internal::RpcMethod rpcmethod_registerClient_;
     const ::grpc::internal::RpcMethod rpcmethod_unregisterClient_;
     const ::grpc::internal::RpcMethod rpcmethod_getAllClientsUUID_;
@@ -890,6 +978,10 @@ class grpcIFrontEndService final {
     const ::grpc::internal::RpcMethod rpcmethod_getAvailableMapExportImportFormats_;
     const ::grpc::internal::RpcMethod rpcmethod_exportMapToFormat_;
     const ::grpc::internal::RpcMethod rpcmethod_importMapFromFormat_;
+    const ::grpc::internal::RpcMethod rpcmethod_setMapGeoReference_;
+    const ::grpc::internal::RpcMethod rpcmethod_getMapGeoReference_;
+    const ::grpc::internal::RpcMethod rpcmethod_isMapGeoReferenced_;
+    const ::grpc::internal::RpcMethod rpcmethod_getClientGeoPose_;
   };
   static std::unique_ptr<Stub> NewStub(const std::shared_ptr< ::grpc::ChannelInterface>& channel, const ::grpc::StubOptions& options = ::grpc::StubOptions());
 
@@ -933,6 +1025,10 @@ class grpcIFrontEndService final {
     virtual ::grpc::Status getAvailableMapExportImportFormats(::grpc::ServerContext* context, const ::grpcIFrontEnd::getAvailableMapExportImportFormatsRequest* request, ::grpcIFrontEnd::getAvailableMapExportImportFormatsResponse* response);
     virtual ::grpc::Status exportMapToFormat(::grpc::ServerContext* context, const ::grpcIFrontEnd::exportMapToFormatRequest* request, ::grpcIFrontEnd::exportMapToFormatResponse* response);
     virtual ::grpc::Status importMapFromFormat(::grpc::ServerContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest* request, ::grpcIFrontEnd::importMapFromFormatResponse* response);
+    virtual ::grpc::Status setMapGeoReference(::grpc::ServerContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response);
+    virtual ::grpc::Status getMapGeoReference(::grpc::ServerContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response);
+    virtual ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response);
+    virtual ::grpc::Status getClientGeoPose(::grpc::ServerContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpcIFrontEnd::getClientGeoPoseResponse* response);
   };
   template <class BaseClass>
   class WithAsyncMethod_registerClient : public BaseClass {
@@ -1654,7 +1750,87 @@ class grpcIFrontEndService final {
       ::grpc::Service::RequestAsyncUnary(35, context, request, response, new_call_cq, notification_cq, tag);
     }
   };
-  typedef WithAsyncMethod_registerClient<WithAsyncMethod_unregisterClient<WithAsyncMethod_getAllClientsUUID<WithAsyncMethod_getDeviceInfo<WithAsyncMethod_init_grpc0<WithAsyncMethod_init_grpc1<WithAsyncMethod_start<WithAsyncMethod_stop<WithAsyncMethod_getProcessingMode<WithAsyncMethod_setCameraParameters_grpc0<WithAsyncMethod_setCameraParameters_grpc1<WithAsyncMethod_setRectificationParameters<WithAsyncMethod_getCameraParameters<WithAsyncMethod_imageProcessRequest<WithAsyncMethod_getMappingDataRequest<WithAsyncMethod_getClientPose<WithAsyncMethod_createMap<WithAsyncMethod_deleteMap<WithAsyncMethod_getAllMapsUUID<WithAsyncMethod_getClientMapUUID<WithAsyncMethod_getClientInfoForMap<WithAsyncMethod_getMapRequest<WithAsyncMethod_setMapRequest<WithAsyncMethod_getPointCloudRequest<WithAsyncMethod_getMapInfo<WithAsyncMethod_backupMap<WithAsyncMethod_restoreMap<WithAsyncMethod_getAvailableMapProcessingTypes<WithAsyncMethod_extractImagesFromVideo<WithAsyncMethod_getExtractImagesFromVideoStatus<WithAsyncMethod_requestMapProcessing<WithAsyncMethod_getMapProcessingStatus<WithAsyncMethod_getMapProcessingData<WithAsyncMethod_getAvailableMapExportImportFormats<WithAsyncMethod_exportMapToFormat<WithAsyncMethod_importMapFromFormat<Service > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > AsyncService;
+  template <class BaseClass>
+  class WithAsyncMethod_setMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithAsyncMethod_setMapGeoReference() {
+      ::grpc::Service::MarkMethodAsync(36);
+    }
+    ~WithAsyncMethod_setMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status setMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::setMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::setMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    void RequestsetMapGeoReference(::grpc::ServerContext* context, ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpc::ServerAsyncResponseWriter< ::grpcIFrontEnd::setMapGeoReferenceResponse>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
+      ::grpc::Service::RequestAsyncUnary(36, context, request, response, new_call_cq, notification_cq, tag);
+    }
+  };
+  template <class BaseClass>
+  class WithAsyncMethod_getMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithAsyncMethod_getMapGeoReference() {
+      ::grpc::Service::MarkMethodAsync(37);
+    }
+    ~WithAsyncMethod_getMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::getMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    void RequestgetMapGeoReference(::grpc::ServerContext* context, ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpc::ServerAsyncResponseWriter< ::grpcIFrontEnd::getMapGeoReferenceResponse>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
+      ::grpc::Service::RequestAsyncUnary(37, context, request, response, new_call_cq, notification_cq, tag);
+    }
+  };
+  template <class BaseClass>
+  class WithAsyncMethod_isMapGeoReferenced : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithAsyncMethod_isMapGeoReferenced() {
+      ::grpc::Service::MarkMethodAsync(38);
+    }
+    ~WithAsyncMethod_isMapGeoReferenced() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::isMapGeoReferencedRequest* /*request*/, ::grpcIFrontEnd::isMapGeoReferencedResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    void RequestisMapGeoReferenced(::grpc::ServerContext* context, ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpc::ServerAsyncResponseWriter< ::grpcIFrontEnd::isMapGeoReferencedResponse>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
+      ::grpc::Service::RequestAsyncUnary(38, context, request, response, new_call_cq, notification_cq, tag);
+    }
+  };
+  template <class BaseClass>
+  class WithAsyncMethod_getClientGeoPose : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithAsyncMethod_getClientGeoPose() {
+      ::grpc::Service::MarkMethodAsync(39);
+    }
+    ~WithAsyncMethod_getClientGeoPose() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getClientGeoPose(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getClientGeoPoseRequest* /*request*/, ::grpcIFrontEnd::getClientGeoPoseResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    void RequestgetClientGeoPose(::grpc::ServerContext* context, ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpc::ServerAsyncResponseWriter< ::grpcIFrontEnd::getClientGeoPoseResponse>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
+      ::grpc::Service::RequestAsyncUnary(39, context, request, response, new_call_cq, notification_cq, tag);
+    }
+  };
+  typedef WithAsyncMethod_registerClient<WithAsyncMethod_unregisterClient<WithAsyncMethod_getAllClientsUUID<WithAsyncMethod_getDeviceInfo<WithAsyncMethod_init_grpc0<WithAsyncMethod_init_grpc1<WithAsyncMethod_start<WithAsyncMethod_stop<WithAsyncMethod_getProcessingMode<WithAsyncMethod_setCameraParameters_grpc0<WithAsyncMethod_setCameraParameters_grpc1<WithAsyncMethod_setRectificationParameters<WithAsyncMethod_getCameraParameters<WithAsyncMethod_imageProcessRequest<WithAsyncMethod_getMappingDataRequest<WithAsyncMethod_getClientPose<WithAsyncMethod_createMap<WithAsyncMethod_deleteMap<WithAsyncMethod_getAllMapsUUID<WithAsyncMethod_getClientMapUUID<WithAsyncMethod_getClientInfoForMap<WithAsyncMethod_getMapRequest<WithAsyncMethod_setMapRequest<WithAsyncMethod_getPointCloudRequest<WithAsyncMethod_getMapInfo<WithAsyncMethod_backupMap<WithAsyncMethod_restoreMap<WithAsyncMethod_getAvailableMapProcessingTypes<WithAsyncMethod_extractImagesFromVideo<WithAsyncMethod_getExtractImagesFromVideoStatus<WithAsyncMethod_requestMapProcessing<WithAsyncMethod_getMapProcessingStatus<WithAsyncMethod_getMapProcessingData<WithAsyncMethod_getAvailableMapExportImportFormats<WithAsyncMethod_exportMapToFormat<WithAsyncMethod_importMapFromFormat<WithAsyncMethod_setMapGeoReference<WithAsyncMethod_getMapGeoReference<WithAsyncMethod_isMapGeoReferenced<WithAsyncMethod_getClientGeoPose<Service > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > AsyncService;
   template <class BaseClass>
   class WithCallbackMethod_registerClient : public BaseClass {
    private:
@@ -2627,7 +2803,115 @@ class grpcIFrontEndService final {
     virtual ::grpc::ServerUnaryReactor* importMapFromFormat(
       ::grpc::CallbackServerContext* /*context*/, const ::grpcIFrontEnd::importMapFromFormatRequest* /*request*/, ::grpcIFrontEnd::importMapFromFormatResponse* /*response*/)  { return nullptr; }
   };
-  typedef WithCallbackMethod_registerClient<WithCallbackMethod_unregisterClient<WithCallbackMethod_getAllClientsUUID<WithCallbackMethod_getDeviceInfo<WithCallbackMethod_init_grpc0<WithCallbackMethod_init_grpc1<WithCallbackMethod_start<WithCallbackMethod_stop<WithCallbackMethod_getProcessingMode<WithCallbackMethod_setCameraParameters_grpc0<WithCallbackMethod_setCameraParameters_grpc1<WithCallbackMethod_setRectificationParameters<WithCallbackMethod_getCameraParameters<WithCallbackMethod_imageProcessRequest<WithCallbackMethod_getMappingDataRequest<WithCallbackMethod_getClientPose<WithCallbackMethod_createMap<WithCallbackMethod_deleteMap<WithCallbackMethod_getAllMapsUUID<WithCallbackMethod_getClientMapUUID<WithCallbackMethod_getClientInfoForMap<WithCallbackMethod_getMapRequest<WithCallbackMethod_setMapRequest<WithCallbackMethod_getPointCloudRequest<WithCallbackMethod_getMapInfo<WithCallbackMethod_backupMap<WithCallbackMethod_restoreMap<WithCallbackMethod_getAvailableMapProcessingTypes<WithCallbackMethod_extractImagesFromVideo<WithCallbackMethod_getExtractImagesFromVideoStatus<WithCallbackMethod_requestMapProcessing<WithCallbackMethod_getMapProcessingStatus<WithCallbackMethod_getMapProcessingData<WithCallbackMethod_getAvailableMapExportImportFormats<WithCallbackMethod_exportMapToFormat<WithCallbackMethod_importMapFromFormat<Service > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > CallbackService;
+  template <class BaseClass>
+  class WithCallbackMethod_setMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithCallbackMethod_setMapGeoReference() {
+      ::grpc::Service::MarkMethodCallback(36,
+          new ::grpc::internal::CallbackUnaryHandler< ::grpcIFrontEnd::setMapGeoReferenceRequest, ::grpcIFrontEnd::setMapGeoReferenceResponse>(
+            [this](
+                   ::grpc::CallbackServerContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response) { return this->setMapGeoReference(context, request, response); }));}
+    void SetMessageAllocatorFor_setMapGeoReference(
+        ::grpc::MessageAllocator< ::grpcIFrontEnd::setMapGeoReferenceRequest, ::grpcIFrontEnd::setMapGeoReferenceResponse>* allocator) {
+      ::grpc::internal::MethodHandler* const handler = ::grpc::Service::GetHandler(36);
+      static_cast<::grpc::internal::CallbackUnaryHandler< ::grpcIFrontEnd::setMapGeoReferenceRequest, ::grpcIFrontEnd::setMapGeoReferenceResponse>*>(handler)
+              ->SetMessageAllocator(allocator);
+    }
+    ~WithCallbackMethod_setMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status setMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::setMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::setMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    virtual ::grpc::ServerUnaryReactor* setMapGeoReference(
+      ::grpc::CallbackServerContext* /*context*/, const ::grpcIFrontEnd::setMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::setMapGeoReferenceResponse* /*response*/)  { return nullptr; }
+  };
+  template <class BaseClass>
+  class WithCallbackMethod_getMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithCallbackMethod_getMapGeoReference() {
+      ::grpc::Service::MarkMethodCallback(37,
+          new ::grpc::internal::CallbackUnaryHandler< ::grpcIFrontEnd::getMapGeoReferenceRequest, ::grpcIFrontEnd::getMapGeoReferenceResponse>(
+            [this](
+                   ::grpc::CallbackServerContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response) { return this->getMapGeoReference(context, request, response); }));}
+    void SetMessageAllocatorFor_getMapGeoReference(
+        ::grpc::MessageAllocator< ::grpcIFrontEnd::getMapGeoReferenceRequest, ::grpcIFrontEnd::getMapGeoReferenceResponse>* allocator) {
+      ::grpc::internal::MethodHandler* const handler = ::grpc::Service::GetHandler(37);
+      static_cast<::grpc::internal::CallbackUnaryHandler< ::grpcIFrontEnd::getMapGeoReferenceRequest, ::grpcIFrontEnd::getMapGeoReferenceResponse>*>(handler)
+              ->SetMessageAllocator(allocator);
+    }
+    ~WithCallbackMethod_getMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::getMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    virtual ::grpc::ServerUnaryReactor* getMapGeoReference(
+      ::grpc::CallbackServerContext* /*context*/, const ::grpcIFrontEnd::getMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::getMapGeoReferenceResponse* /*response*/)  { return nullptr; }
+  };
+  template <class BaseClass>
+  class WithCallbackMethod_isMapGeoReferenced : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithCallbackMethod_isMapGeoReferenced() {
+      ::grpc::Service::MarkMethodCallback(38,
+          new ::grpc::internal::CallbackUnaryHandler< ::grpcIFrontEnd::isMapGeoReferencedRequest, ::grpcIFrontEnd::isMapGeoReferencedResponse>(
+            [this](
+                   ::grpc::CallbackServerContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response) { return this->isMapGeoReferenced(context, request, response); }));}
+    void SetMessageAllocatorFor_isMapGeoReferenced(
+        ::grpc::MessageAllocator< ::grpcIFrontEnd::isMapGeoReferencedRequest, ::grpcIFrontEnd::isMapGeoReferencedResponse>* allocator) {
+      ::grpc::internal::MethodHandler* const handler = ::grpc::Service::GetHandler(38);
+      static_cast<::grpc::internal::CallbackUnaryHandler< ::grpcIFrontEnd::isMapGeoReferencedRequest, ::grpcIFrontEnd::isMapGeoReferencedResponse>*>(handler)
+              ->SetMessageAllocator(allocator);
+    }
+    ~WithCallbackMethod_isMapGeoReferenced() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::isMapGeoReferencedRequest* /*request*/, ::grpcIFrontEnd::isMapGeoReferencedResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    virtual ::grpc::ServerUnaryReactor* isMapGeoReferenced(
+      ::grpc::CallbackServerContext* /*context*/, const ::grpcIFrontEnd::isMapGeoReferencedRequest* /*request*/, ::grpcIFrontEnd::isMapGeoReferencedResponse* /*response*/)  { return nullptr; }
+  };
+  template <class BaseClass>
+  class WithCallbackMethod_getClientGeoPose : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithCallbackMethod_getClientGeoPose() {
+      ::grpc::Service::MarkMethodCallback(39,
+          new ::grpc::internal::CallbackUnaryHandler< ::grpcIFrontEnd::getClientGeoPoseRequest, ::grpcIFrontEnd::getClientGeoPoseResponse>(
+            [this](
+                   ::grpc::CallbackServerContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpcIFrontEnd::getClientGeoPoseResponse* response) { return this->getClientGeoPose(context, request, response); }));}
+    void SetMessageAllocatorFor_getClientGeoPose(
+        ::grpc::MessageAllocator< ::grpcIFrontEnd::getClientGeoPoseRequest, ::grpcIFrontEnd::getClientGeoPoseResponse>* allocator) {
+      ::grpc::internal::MethodHandler* const handler = ::grpc::Service::GetHandler(39);
+      static_cast<::grpc::internal::CallbackUnaryHandler< ::grpcIFrontEnd::getClientGeoPoseRequest, ::grpcIFrontEnd::getClientGeoPoseResponse>*>(handler)
+              ->SetMessageAllocator(allocator);
+    }
+    ~WithCallbackMethod_getClientGeoPose() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getClientGeoPose(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getClientGeoPoseRequest* /*request*/, ::grpcIFrontEnd::getClientGeoPoseResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    virtual ::grpc::ServerUnaryReactor* getClientGeoPose(
+      ::grpc::CallbackServerContext* /*context*/, const ::grpcIFrontEnd::getClientGeoPoseRequest* /*request*/, ::grpcIFrontEnd::getClientGeoPoseResponse* /*response*/)  { return nullptr; }
+  };
+  typedef WithCallbackMethod_registerClient<WithCallbackMethod_unregisterClient<WithCallbackMethod_getAllClientsUUID<WithCallbackMethod_getDeviceInfo<WithCallbackMethod_init_grpc0<WithCallbackMethod_init_grpc1<WithCallbackMethod_start<WithCallbackMethod_stop<WithCallbackMethod_getProcessingMode<WithCallbackMethod_setCameraParameters_grpc0<WithCallbackMethod_setCameraParameters_grpc1<WithCallbackMethod_setRectificationParameters<WithCallbackMethod_getCameraParameters<WithCallbackMethod_imageProcessRequest<WithCallbackMethod_getMappingDataRequest<WithCallbackMethod_getClientPose<WithCallbackMethod_createMap<WithCallbackMethod_deleteMap<WithCallbackMethod_getAllMapsUUID<WithCallbackMethod_getClientMapUUID<WithCallbackMethod_getClientInfoForMap<WithCallbackMethod_getMapRequest<WithCallbackMethod_setMapRequest<WithCallbackMethod_getPointCloudRequest<WithCallbackMethod_getMapInfo<WithCallbackMethod_backupMap<WithCallbackMethod_restoreMap<WithCallbackMethod_getAvailableMapProcessingTypes<WithCallbackMethod_extractImagesFromVideo<WithCallbackMethod_getExtractImagesFromVideoStatus<WithCallbackMethod_requestMapProcessing<WithCallbackMethod_getMapProcessingStatus<WithCallbackMethod_getMapProcessingData<WithCallbackMethod_getAvailableMapExportImportFormats<WithCallbackMethod_exportMapToFormat<WithCallbackMethod_importMapFromFormat<WithCallbackMethod_setMapGeoReference<WithCallbackMethod_getMapGeoReference<WithCallbackMethod_isMapGeoReferenced<WithCallbackMethod_getClientGeoPose<Service > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > CallbackService;
   typedef CallbackService ExperimentalCallbackService;
   template <class BaseClass>
   class WithGenericMethod_registerClient : public BaseClass {
@@ -3237,6 +3521,74 @@ class grpcIFrontEndService final {
     }
     // disable synchronous version of this method
     ::grpc::Status importMapFromFormat(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::importMapFromFormatRequest* /*request*/, ::grpcIFrontEnd::importMapFromFormatResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+  };
+  template <class BaseClass>
+  class WithGenericMethod_setMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithGenericMethod_setMapGeoReference() {
+      ::grpc::Service::MarkMethodGeneric(36);
+    }
+    ~WithGenericMethod_setMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status setMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::setMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::setMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+  };
+  template <class BaseClass>
+  class WithGenericMethod_getMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithGenericMethod_getMapGeoReference() {
+      ::grpc::Service::MarkMethodGeneric(37);
+    }
+    ~WithGenericMethod_getMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::getMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+  };
+  template <class BaseClass>
+  class WithGenericMethod_isMapGeoReferenced : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithGenericMethod_isMapGeoReferenced() {
+      ::grpc::Service::MarkMethodGeneric(38);
+    }
+    ~WithGenericMethod_isMapGeoReferenced() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::isMapGeoReferencedRequest* /*request*/, ::grpcIFrontEnd::isMapGeoReferencedResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+  };
+  template <class BaseClass>
+  class WithGenericMethod_getClientGeoPose : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithGenericMethod_getClientGeoPose() {
+      ::grpc::Service::MarkMethodGeneric(39);
+    }
+    ~WithGenericMethod_getClientGeoPose() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getClientGeoPose(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getClientGeoPoseRequest* /*request*/, ::grpcIFrontEnd::getClientGeoPoseResponse* /*response*/) override {
       abort();
       return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
     }
@@ -3959,6 +4311,86 @@ class grpcIFrontEndService final {
     }
     void RequestimportMapFromFormat(::grpc::ServerContext* context, ::grpc::ByteBuffer* request, ::grpc::ServerAsyncResponseWriter< ::grpc::ByteBuffer>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
       ::grpc::Service::RequestAsyncUnary(35, context, request, response, new_call_cq, notification_cq, tag);
+    }
+  };
+  template <class BaseClass>
+  class WithRawMethod_setMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithRawMethod_setMapGeoReference() {
+      ::grpc::Service::MarkMethodRaw(36);
+    }
+    ~WithRawMethod_setMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status setMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::setMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::setMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    void RequestsetMapGeoReference(::grpc::ServerContext* context, ::grpc::ByteBuffer* request, ::grpc::ServerAsyncResponseWriter< ::grpc::ByteBuffer>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
+      ::grpc::Service::RequestAsyncUnary(36, context, request, response, new_call_cq, notification_cq, tag);
+    }
+  };
+  template <class BaseClass>
+  class WithRawMethod_getMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithRawMethod_getMapGeoReference() {
+      ::grpc::Service::MarkMethodRaw(37);
+    }
+    ~WithRawMethod_getMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::getMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    void RequestgetMapGeoReference(::grpc::ServerContext* context, ::grpc::ByteBuffer* request, ::grpc::ServerAsyncResponseWriter< ::grpc::ByteBuffer>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
+      ::grpc::Service::RequestAsyncUnary(37, context, request, response, new_call_cq, notification_cq, tag);
+    }
+  };
+  template <class BaseClass>
+  class WithRawMethod_isMapGeoReferenced : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithRawMethod_isMapGeoReferenced() {
+      ::grpc::Service::MarkMethodRaw(38);
+    }
+    ~WithRawMethod_isMapGeoReferenced() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::isMapGeoReferencedRequest* /*request*/, ::grpcIFrontEnd::isMapGeoReferencedResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    void RequestisMapGeoReferenced(::grpc::ServerContext* context, ::grpc::ByteBuffer* request, ::grpc::ServerAsyncResponseWriter< ::grpc::ByteBuffer>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
+      ::grpc::Service::RequestAsyncUnary(38, context, request, response, new_call_cq, notification_cq, tag);
+    }
+  };
+  template <class BaseClass>
+  class WithRawMethod_getClientGeoPose : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithRawMethod_getClientGeoPose() {
+      ::grpc::Service::MarkMethodRaw(39);
+    }
+    ~WithRawMethod_getClientGeoPose() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getClientGeoPose(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getClientGeoPoseRequest* /*request*/, ::grpcIFrontEnd::getClientGeoPoseResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    void RequestgetClientGeoPose(::grpc::ServerContext* context, ::grpc::ByteBuffer* request, ::grpc::ServerAsyncResponseWriter< ::grpc::ByteBuffer>* response, ::grpc::CompletionQueue* new_call_cq, ::grpc::ServerCompletionQueue* notification_cq, void *tag) {
+      ::grpc::Service::RequestAsyncUnary(39, context, request, response, new_call_cq, notification_cq, tag);
     }
   };
   template <class BaseClass>
@@ -4751,6 +5183,94 @@ class grpcIFrontEndService final {
       return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
     }
     virtual ::grpc::ServerUnaryReactor* importMapFromFormat(
+      ::grpc::CallbackServerContext* /*context*/, const ::grpc::ByteBuffer* /*request*/, ::grpc::ByteBuffer* /*response*/)  { return nullptr; }
+  };
+  template <class BaseClass>
+  class WithRawCallbackMethod_setMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithRawCallbackMethod_setMapGeoReference() {
+      ::grpc::Service::MarkMethodRawCallback(36,
+          new ::grpc::internal::CallbackUnaryHandler< ::grpc::ByteBuffer, ::grpc::ByteBuffer>(
+            [this](
+                   ::grpc::CallbackServerContext* context, const ::grpc::ByteBuffer* request, ::grpc::ByteBuffer* response) { return this->setMapGeoReference(context, request, response); }));
+    }
+    ~WithRawCallbackMethod_setMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status setMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::setMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::setMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    virtual ::grpc::ServerUnaryReactor* setMapGeoReference(
+      ::grpc::CallbackServerContext* /*context*/, const ::grpc::ByteBuffer* /*request*/, ::grpc::ByteBuffer* /*response*/)  { return nullptr; }
+  };
+  template <class BaseClass>
+  class WithRawCallbackMethod_getMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithRawCallbackMethod_getMapGeoReference() {
+      ::grpc::Service::MarkMethodRawCallback(37,
+          new ::grpc::internal::CallbackUnaryHandler< ::grpc::ByteBuffer, ::grpc::ByteBuffer>(
+            [this](
+                   ::grpc::CallbackServerContext* context, const ::grpc::ByteBuffer* request, ::grpc::ByteBuffer* response) { return this->getMapGeoReference(context, request, response); }));
+    }
+    ~WithRawCallbackMethod_getMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::getMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    virtual ::grpc::ServerUnaryReactor* getMapGeoReference(
+      ::grpc::CallbackServerContext* /*context*/, const ::grpc::ByteBuffer* /*request*/, ::grpc::ByteBuffer* /*response*/)  { return nullptr; }
+  };
+  template <class BaseClass>
+  class WithRawCallbackMethod_isMapGeoReferenced : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithRawCallbackMethod_isMapGeoReferenced() {
+      ::grpc::Service::MarkMethodRawCallback(38,
+          new ::grpc::internal::CallbackUnaryHandler< ::grpc::ByteBuffer, ::grpc::ByteBuffer>(
+            [this](
+                   ::grpc::CallbackServerContext* context, const ::grpc::ByteBuffer* request, ::grpc::ByteBuffer* response) { return this->isMapGeoReferenced(context, request, response); }));
+    }
+    ~WithRawCallbackMethod_isMapGeoReferenced() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::isMapGeoReferencedRequest* /*request*/, ::grpcIFrontEnd::isMapGeoReferencedResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    virtual ::grpc::ServerUnaryReactor* isMapGeoReferenced(
+      ::grpc::CallbackServerContext* /*context*/, const ::grpc::ByteBuffer* /*request*/, ::grpc::ByteBuffer* /*response*/)  { return nullptr; }
+  };
+  template <class BaseClass>
+  class WithRawCallbackMethod_getClientGeoPose : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithRawCallbackMethod_getClientGeoPose() {
+      ::grpc::Service::MarkMethodRawCallback(39,
+          new ::grpc::internal::CallbackUnaryHandler< ::grpc::ByteBuffer, ::grpc::ByteBuffer>(
+            [this](
+                   ::grpc::CallbackServerContext* context, const ::grpc::ByteBuffer* request, ::grpc::ByteBuffer* response) { return this->getClientGeoPose(context, request, response); }));
+    }
+    ~WithRawCallbackMethod_getClientGeoPose() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable synchronous version of this method
+    ::grpc::Status getClientGeoPose(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getClientGeoPoseRequest* /*request*/, ::grpcIFrontEnd::getClientGeoPoseResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    virtual ::grpc::ServerUnaryReactor* getClientGeoPose(
       ::grpc::CallbackServerContext* /*context*/, const ::grpc::ByteBuffer* /*request*/, ::grpc::ByteBuffer* /*response*/)  { return nullptr; }
   };
   template <class BaseClass>
@@ -5725,9 +6245,117 @@ class grpcIFrontEndService final {
     // replace default version of method with streamed unary
     virtual ::grpc::Status StreamedimportMapFromFormat(::grpc::ServerContext* context, ::grpc::ServerUnaryStreamer< ::grpcIFrontEnd::importMapFromFormatRequest,::grpcIFrontEnd::importMapFromFormatResponse>* server_unary_streamer) = 0;
   };
-  typedef WithStreamedUnaryMethod_registerClient<WithStreamedUnaryMethod_unregisterClient<WithStreamedUnaryMethod_getAllClientsUUID<WithStreamedUnaryMethod_getDeviceInfo<WithStreamedUnaryMethod_init_grpc0<WithStreamedUnaryMethod_init_grpc1<WithStreamedUnaryMethod_start<WithStreamedUnaryMethod_stop<WithStreamedUnaryMethod_getProcessingMode<WithStreamedUnaryMethod_setCameraParameters_grpc0<WithStreamedUnaryMethod_setCameraParameters_grpc1<WithStreamedUnaryMethod_setRectificationParameters<WithStreamedUnaryMethod_getCameraParameters<WithStreamedUnaryMethod_imageProcessRequest<WithStreamedUnaryMethod_getMappingDataRequest<WithStreamedUnaryMethod_getClientPose<WithStreamedUnaryMethod_createMap<WithStreamedUnaryMethod_deleteMap<WithStreamedUnaryMethod_getAllMapsUUID<WithStreamedUnaryMethod_getClientMapUUID<WithStreamedUnaryMethod_getClientInfoForMap<WithStreamedUnaryMethod_getMapRequest<WithStreamedUnaryMethod_setMapRequest<WithStreamedUnaryMethod_getPointCloudRequest<WithStreamedUnaryMethod_getMapInfo<WithStreamedUnaryMethod_backupMap<WithStreamedUnaryMethod_restoreMap<WithStreamedUnaryMethod_getAvailableMapProcessingTypes<WithStreamedUnaryMethod_extractImagesFromVideo<WithStreamedUnaryMethod_getExtractImagesFromVideoStatus<WithStreamedUnaryMethod_requestMapProcessing<WithStreamedUnaryMethod_getMapProcessingStatus<WithStreamedUnaryMethod_getMapProcessingData<WithStreamedUnaryMethod_getAvailableMapExportImportFormats<WithStreamedUnaryMethod_exportMapToFormat<WithStreamedUnaryMethod_importMapFromFormat<Service > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > StreamedUnaryService;
+  template <class BaseClass>
+  class WithStreamedUnaryMethod_setMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithStreamedUnaryMethod_setMapGeoReference() {
+      ::grpc::Service::MarkMethodStreamed(36,
+        new ::grpc::internal::StreamedUnaryHandler<
+          ::grpcIFrontEnd::setMapGeoReferenceRequest, ::grpcIFrontEnd::setMapGeoReferenceResponse>(
+            [this](::grpc::ServerContext* context,
+                   ::grpc::ServerUnaryStreamer<
+                     ::grpcIFrontEnd::setMapGeoReferenceRequest, ::grpcIFrontEnd::setMapGeoReferenceResponse>* streamer) {
+                       return this->StreamedsetMapGeoReference(context,
+                         streamer);
+                  }));
+    }
+    ~WithStreamedUnaryMethod_setMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable regular version of this method
+    ::grpc::Status setMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::setMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::setMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    // replace default version of method with streamed unary
+    virtual ::grpc::Status StreamedsetMapGeoReference(::grpc::ServerContext* context, ::grpc::ServerUnaryStreamer< ::grpcIFrontEnd::setMapGeoReferenceRequest,::grpcIFrontEnd::setMapGeoReferenceResponse>* server_unary_streamer) = 0;
+  };
+  template <class BaseClass>
+  class WithStreamedUnaryMethod_getMapGeoReference : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithStreamedUnaryMethod_getMapGeoReference() {
+      ::grpc::Service::MarkMethodStreamed(37,
+        new ::grpc::internal::StreamedUnaryHandler<
+          ::grpcIFrontEnd::getMapGeoReferenceRequest, ::grpcIFrontEnd::getMapGeoReferenceResponse>(
+            [this](::grpc::ServerContext* context,
+                   ::grpc::ServerUnaryStreamer<
+                     ::grpcIFrontEnd::getMapGeoReferenceRequest, ::grpcIFrontEnd::getMapGeoReferenceResponse>* streamer) {
+                       return this->StreamedgetMapGeoReference(context,
+                         streamer);
+                  }));
+    }
+    ~WithStreamedUnaryMethod_getMapGeoReference() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable regular version of this method
+    ::grpc::Status getMapGeoReference(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getMapGeoReferenceRequest* /*request*/, ::grpcIFrontEnd::getMapGeoReferenceResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    // replace default version of method with streamed unary
+    virtual ::grpc::Status StreamedgetMapGeoReference(::grpc::ServerContext* context, ::grpc::ServerUnaryStreamer< ::grpcIFrontEnd::getMapGeoReferenceRequest,::grpcIFrontEnd::getMapGeoReferenceResponse>* server_unary_streamer) = 0;
+  };
+  template <class BaseClass>
+  class WithStreamedUnaryMethod_isMapGeoReferenced : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithStreamedUnaryMethod_isMapGeoReferenced() {
+      ::grpc::Service::MarkMethodStreamed(38,
+        new ::grpc::internal::StreamedUnaryHandler<
+          ::grpcIFrontEnd::isMapGeoReferencedRequest, ::grpcIFrontEnd::isMapGeoReferencedResponse>(
+            [this](::grpc::ServerContext* context,
+                   ::grpc::ServerUnaryStreamer<
+                     ::grpcIFrontEnd::isMapGeoReferencedRequest, ::grpcIFrontEnd::isMapGeoReferencedResponse>* streamer) {
+                       return this->StreamedisMapGeoReferenced(context,
+                         streamer);
+                  }));
+    }
+    ~WithStreamedUnaryMethod_isMapGeoReferenced() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable regular version of this method
+    ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::isMapGeoReferencedRequest* /*request*/, ::grpcIFrontEnd::isMapGeoReferencedResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    // replace default version of method with streamed unary
+    virtual ::grpc::Status StreamedisMapGeoReferenced(::grpc::ServerContext* context, ::grpc::ServerUnaryStreamer< ::grpcIFrontEnd::isMapGeoReferencedRequest,::grpcIFrontEnd::isMapGeoReferencedResponse>* server_unary_streamer) = 0;
+  };
+  template <class BaseClass>
+  class WithStreamedUnaryMethod_getClientGeoPose : public BaseClass {
+   private:
+    void BaseClassMustBeDerivedFromService(const Service* /*service*/) {}
+   public:
+    WithStreamedUnaryMethod_getClientGeoPose() {
+      ::grpc::Service::MarkMethodStreamed(39,
+        new ::grpc::internal::StreamedUnaryHandler<
+          ::grpcIFrontEnd::getClientGeoPoseRequest, ::grpcIFrontEnd::getClientGeoPoseResponse>(
+            [this](::grpc::ServerContext* context,
+                   ::grpc::ServerUnaryStreamer<
+                     ::grpcIFrontEnd::getClientGeoPoseRequest, ::grpcIFrontEnd::getClientGeoPoseResponse>* streamer) {
+                       return this->StreamedgetClientGeoPose(context,
+                         streamer);
+                  }));
+    }
+    ~WithStreamedUnaryMethod_getClientGeoPose() override {
+      BaseClassMustBeDerivedFromService(this);
+    }
+    // disable regular version of this method
+    ::grpc::Status getClientGeoPose(::grpc::ServerContext* /*context*/, const ::grpcIFrontEnd::getClientGeoPoseRequest* /*request*/, ::grpcIFrontEnd::getClientGeoPoseResponse* /*response*/) override {
+      abort();
+      return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+    }
+    // replace default version of method with streamed unary
+    virtual ::grpc::Status StreamedgetClientGeoPose(::grpc::ServerContext* context, ::grpc::ServerUnaryStreamer< ::grpcIFrontEnd::getClientGeoPoseRequest,::grpcIFrontEnd::getClientGeoPoseResponse>* server_unary_streamer) = 0;
+  };
+  typedef WithStreamedUnaryMethod_registerClient<WithStreamedUnaryMethod_unregisterClient<WithStreamedUnaryMethod_getAllClientsUUID<WithStreamedUnaryMethod_getDeviceInfo<WithStreamedUnaryMethod_init_grpc0<WithStreamedUnaryMethod_init_grpc1<WithStreamedUnaryMethod_start<WithStreamedUnaryMethod_stop<WithStreamedUnaryMethod_getProcessingMode<WithStreamedUnaryMethod_setCameraParameters_grpc0<WithStreamedUnaryMethod_setCameraParameters_grpc1<WithStreamedUnaryMethod_setRectificationParameters<WithStreamedUnaryMethod_getCameraParameters<WithStreamedUnaryMethod_imageProcessRequest<WithStreamedUnaryMethod_getMappingDataRequest<WithStreamedUnaryMethod_getClientPose<WithStreamedUnaryMethod_createMap<WithStreamedUnaryMethod_deleteMap<WithStreamedUnaryMethod_getAllMapsUUID<WithStreamedUnaryMethod_getClientMapUUID<WithStreamedUnaryMethod_getClientInfoForMap<WithStreamedUnaryMethod_getMapRequest<WithStreamedUnaryMethod_setMapRequest<WithStreamedUnaryMethod_getPointCloudRequest<WithStreamedUnaryMethod_getMapInfo<WithStreamedUnaryMethod_backupMap<WithStreamedUnaryMethod_restoreMap<WithStreamedUnaryMethod_getAvailableMapProcessingTypes<WithStreamedUnaryMethod_extractImagesFromVideo<WithStreamedUnaryMethod_getExtractImagesFromVideoStatus<WithStreamedUnaryMethod_requestMapProcessing<WithStreamedUnaryMethod_getMapProcessingStatus<WithStreamedUnaryMethod_getMapProcessingData<WithStreamedUnaryMethod_getAvailableMapExportImportFormats<WithStreamedUnaryMethod_exportMapToFormat<WithStreamedUnaryMethod_importMapFromFormat<WithStreamedUnaryMethod_setMapGeoReference<WithStreamedUnaryMethod_getMapGeoReference<WithStreamedUnaryMethod_isMapGeoReferenced<WithStreamedUnaryMethod_getClientGeoPose<Service > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > StreamedUnaryService;
   typedef Service SplitStreamedService;
-  typedef WithStreamedUnaryMethod_registerClient<WithStreamedUnaryMethod_unregisterClient<WithStreamedUnaryMethod_getAllClientsUUID<WithStreamedUnaryMethod_getDeviceInfo<WithStreamedUnaryMethod_init_grpc0<WithStreamedUnaryMethod_init_grpc1<WithStreamedUnaryMethod_start<WithStreamedUnaryMethod_stop<WithStreamedUnaryMethod_getProcessingMode<WithStreamedUnaryMethod_setCameraParameters_grpc0<WithStreamedUnaryMethod_setCameraParameters_grpc1<WithStreamedUnaryMethod_setRectificationParameters<WithStreamedUnaryMethod_getCameraParameters<WithStreamedUnaryMethod_imageProcessRequest<WithStreamedUnaryMethod_getMappingDataRequest<WithStreamedUnaryMethod_getClientPose<WithStreamedUnaryMethod_createMap<WithStreamedUnaryMethod_deleteMap<WithStreamedUnaryMethod_getAllMapsUUID<WithStreamedUnaryMethod_getClientMapUUID<WithStreamedUnaryMethod_getClientInfoForMap<WithStreamedUnaryMethod_getMapRequest<WithStreamedUnaryMethod_setMapRequest<WithStreamedUnaryMethod_getPointCloudRequest<WithStreamedUnaryMethod_getMapInfo<WithStreamedUnaryMethod_backupMap<WithStreamedUnaryMethod_restoreMap<WithStreamedUnaryMethod_getAvailableMapProcessingTypes<WithStreamedUnaryMethod_extractImagesFromVideo<WithStreamedUnaryMethod_getExtractImagesFromVideoStatus<WithStreamedUnaryMethod_requestMapProcessing<WithStreamedUnaryMethod_getMapProcessingStatus<WithStreamedUnaryMethod_getMapProcessingData<WithStreamedUnaryMethod_getAvailableMapExportImportFormats<WithStreamedUnaryMethod_exportMapToFormat<WithStreamedUnaryMethod_importMapFromFormat<Service > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > StreamedService;
+  typedef WithStreamedUnaryMethod_registerClient<WithStreamedUnaryMethod_unregisterClient<WithStreamedUnaryMethod_getAllClientsUUID<WithStreamedUnaryMethod_getDeviceInfo<WithStreamedUnaryMethod_init_grpc0<WithStreamedUnaryMethod_init_grpc1<WithStreamedUnaryMethod_start<WithStreamedUnaryMethod_stop<WithStreamedUnaryMethod_getProcessingMode<WithStreamedUnaryMethod_setCameraParameters_grpc0<WithStreamedUnaryMethod_setCameraParameters_grpc1<WithStreamedUnaryMethod_setRectificationParameters<WithStreamedUnaryMethod_getCameraParameters<WithStreamedUnaryMethod_imageProcessRequest<WithStreamedUnaryMethod_getMappingDataRequest<WithStreamedUnaryMethod_getClientPose<WithStreamedUnaryMethod_createMap<WithStreamedUnaryMethod_deleteMap<WithStreamedUnaryMethod_getAllMapsUUID<WithStreamedUnaryMethod_getClientMapUUID<WithStreamedUnaryMethod_getClientInfoForMap<WithStreamedUnaryMethod_getMapRequest<WithStreamedUnaryMethod_setMapRequest<WithStreamedUnaryMethod_getPointCloudRequest<WithStreamedUnaryMethod_getMapInfo<WithStreamedUnaryMethod_backupMap<WithStreamedUnaryMethod_restoreMap<WithStreamedUnaryMethod_getAvailableMapProcessingTypes<WithStreamedUnaryMethod_extractImagesFromVideo<WithStreamedUnaryMethod_getExtractImagesFromVideoStatus<WithStreamedUnaryMethod_requestMapProcessing<WithStreamedUnaryMethod_getMapProcessingStatus<WithStreamedUnaryMethod_getMapProcessingData<WithStreamedUnaryMethod_getAvailableMapExportImportFormats<WithStreamedUnaryMethod_exportMapToFormat<WithStreamedUnaryMethod_importMapFromFormat<WithStreamedUnaryMethod_setMapGeoReference<WithStreamedUnaryMethod_getMapGeoReference<WithStreamedUnaryMethod_isMapGeoReferenced<WithStreamedUnaryMethod_getClientGeoPose<Service > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > StreamedService;
 };
 
 }  // namespace grpcIFrontEnd

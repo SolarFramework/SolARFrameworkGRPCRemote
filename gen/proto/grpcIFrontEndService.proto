@@ -358,6 +358,7 @@ sint32 descriptorType = 6;
 uint32 dataSize = 7;
 bool areImageSaved = 8;
 bytes mapProcessingHistory = 9;
+bytes geoReference = 10;
 }
 
 message getMapInfoResponse
@@ -368,7 +369,8 @@ sint32 descriptorType = 3;
 uint32 dataSize = 4;
 bool areImageSaved = 5;
 bytes mapProcessingHistory = 6;
-sint32 xpcfGrpcReturnValue = 7;
+bytes geoReference = 7;
+sint32 xpcfGrpcReturnValue = 8;
 }
 
 message backupMapRequest
@@ -532,6 +534,61 @@ message importMapFromFormatResponse
 sint32 xpcfGrpcReturnValue = 1;
 }
 
+message setMapGeoReferenceRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string accessToken = 2;
+string mapUUID = 3;
+bytes geoReference = 4;
+}
+
+message setMapGeoReferenceResponse
+{
+sint32 xpcfGrpcReturnValue = 1;
+}
+
+message getMapGeoReferenceRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string accessToken = 2;
+string mapUUID = 3;
+bytes geoReference = 4;
+}
+
+message getMapGeoReferenceResponse
+{
+bytes geoReference = 1;
+sint32 xpcfGrpcReturnValue = 2;
+}
+
+message isMapGeoReferencedRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string accessToken = 2;
+string mapUUID = 3;
+bool isGeoReferenced = 4;
+}
+
+message isMapGeoReferencedResponse
+{
+bool isGeoReferenced = 1;
+sint32 xpcfGrpcReturnValue = 2;
+}
+
+message getClientGeoPoseRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string accessToken = 2;
+string clientUUID = 3;
+bytes geoPose = 4;
+}
+
+message getClientGeoPoseResponse
+{
+bytes geoPose = 1;
+sint32 xpcfGrpcReturnValue = 2;
+}
+
 service grpcIFrontEndService {
 rpc registerClient(registerClientRequest) returns(registerClientResponse) {}
 rpc unregisterClient(unregisterClientRequest) returns(unregisterClientResponse) {}
@@ -569,5 +626,9 @@ rpc getMapProcessingData(getMapProcessingDataRequest) returns(getMapProcessingDa
 rpc getAvailableMapExportImportFormats(getAvailableMapExportImportFormatsRequest) returns(getAvailableMapExportImportFormatsResponse) {}
 rpc exportMapToFormat(exportMapToFormatRequest) returns(exportMapToFormatResponse) {}
 rpc importMapFromFormat(importMapFromFormatRequest) returns(importMapFromFormatResponse) {}
+rpc setMapGeoReference(setMapGeoReferenceRequest) returns(setMapGeoReferenceResponse) {}
+rpc getMapGeoReference(getMapGeoReferenceRequest) returns(getMapGeoReferenceResponse) {}
+rpc isMapGeoReferenced(isMapGeoReferencedRequest) returns(isMapGeoReferencedResponse) {}
+rpc getClientGeoPose(getClientGeoPoseRequest) returns(getClientGeoPoseResponse) {}
 }
 

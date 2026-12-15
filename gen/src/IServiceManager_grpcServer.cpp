@@ -162,6 +162,15 @@ XPCFErrorCode IServiceManager_grpcServer::onConfigured()
   std::cout << "====> IServiceManager_grpcServer::registerService response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIServiceManagerService.registerService() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIServiceManagerService","registerService",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -207,6 +216,15 @@ XPCFErrorCode IServiceManager_grpcServer::onConfigured()
   std::cout << "====> IServiceManager_grpcServer::unregisterService response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIServiceManagerService.unregisterService() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIServiceManagerService","unregisterService",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -253,6 +271,15 @@ XPCFErrorCode IServiceManager_grpcServer::onConfigured()
   std::cout << "====> IServiceManager_grpcServer::getService response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIServiceManagerService.getService() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIServiceManagerService","getService",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -300,6 +327,15 @@ XPCFErrorCode IServiceManager_grpcServer::onConfigured()
   std::cout << "====> IServiceManager_grpcServer::getAndLockService response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIServiceManagerService.getAndLockService() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIServiceManagerService","getAndLockService",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -346,6 +382,15 @@ XPCFErrorCode IServiceManager_grpcServer::onConfigured()
   std::cout << "====> IServiceManager_grpcServer::unlockService response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIServiceManagerService.unlockService() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIServiceManagerService","unlockService",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
