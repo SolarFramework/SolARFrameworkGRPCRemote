@@ -6,6 +6,7 @@
 #include <xpcf/component/ConfigurableBase.h>
 #include <xpcf/remoting/IGrpcService.h>
 #include <xpcf/remoting/GrpcHelper.h>
+#include <xpcf/core/Exception.h>
 #include "grpcIFrontEndService.grpc.pb.h"
 #include <grpc/grpc.h>
 
@@ -53,12 +54,18 @@ class IFrontEnd_grpcServer:  public org::bcom::xpcf::ConfigurableBase, virtual p
         ::grpc::Status backupMap(::grpc::ServerContext* context, const ::grpcIFrontEnd::backupMapRequest* request, ::grpcIFrontEnd::backupMapResponse* response) override;
         ::grpc::Status restoreMap(::grpc::ServerContext* context, const ::grpcIFrontEnd::restoreMapRequest* request, ::grpcIFrontEnd::restoreMapResponse* response) override;
         ::grpc::Status getAvailableMapProcessingTypes(::grpc::ServerContext* context, const ::grpcIFrontEnd::getAvailableMapProcessingTypesRequest* request, ::grpcIFrontEnd::getAvailableMapProcessingTypesResponse* response) override;
+        ::grpc::Status extractImagesFromVideo(::grpc::ServerContext* context, const ::grpcIFrontEnd::extractImagesFromVideoRequest* request, ::grpcIFrontEnd::extractImagesFromVideoResponse* response) override;
+        ::grpc::Status getExtractImagesFromVideoStatus(::grpc::ServerContext* context, const ::grpcIFrontEnd::getExtractImagesFromVideoStatusRequest* request, ::grpcIFrontEnd::getExtractImagesFromVideoStatusResponse* response) override;
         ::grpc::Status requestMapProcessing(::grpc::ServerContext* context, const ::grpcIFrontEnd::requestMapProcessingRequest* request, ::grpcIFrontEnd::requestMapProcessingResponse* response) override;
         ::grpc::Status getMapProcessingStatus(::grpc::ServerContext* context, const ::grpcIFrontEnd::getMapProcessingStatusRequest* request, ::grpcIFrontEnd::getMapProcessingStatusResponse* response) override;
         ::grpc::Status getMapProcessingData(::grpc::ServerContext* context, const ::grpcIFrontEnd::getMapProcessingDataRequest* request, ::grpcIFrontEnd::getMapProcessingDataResponse* response) override;
         ::grpc::Status getAvailableMapExportImportFormats(::grpc::ServerContext* context, const ::grpcIFrontEnd::getAvailableMapExportImportFormatsRequest* request, ::grpcIFrontEnd::getAvailableMapExportImportFormatsResponse* response) override;
         ::grpc::Status exportMapToFormat(::grpc::ServerContext* context, const ::grpcIFrontEnd::exportMapToFormatRequest* request, ::grpcIFrontEnd::exportMapToFormatResponse* response) override;
         ::grpc::Status importMapFromFormat(::grpc::ServerContext* context, const ::grpcIFrontEnd::importMapFromFormatRequest* request, ::grpcIFrontEnd::importMapFromFormatResponse* response) override;
+        ::grpc::Status setMapGeoReference(::grpc::ServerContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response) override;
+        ::grpc::Status getMapGeoReference(::grpc::ServerContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response) override;
+        ::grpc::Status isMapGeoReferenced(::grpc::ServerContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response) override;
+        ::grpc::Status getClientGeoPose(::grpc::ServerContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpcIFrontEnd::getClientGeoPoseResponse* response) override;
 
         SRef<SolAR::api::service::IFrontEnd> m_xpcfComponent;
         xpcf::grpcServerCompressionInfos m_serviceCompressionInfos;

@@ -96,7 +96,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::init()
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -121,7 +121,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::init()
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->init_grpc0(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.init_grpc0() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","init_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->init_grpc0(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::init response received at " << to_simple_string(end) << std::endl;
@@ -158,7 +166,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::start()
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -183,7 +191,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::start()
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->start(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.start() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","start",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->start(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::start response received at " << to_simple_string(end) << std::endl;
@@ -220,7 +236,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::stop()
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -245,7 +261,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::stop()
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->stop(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.stop() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","stop",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->stop(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::stop response received at " << to_simple_string(end) << std::endl;
@@ -283,7 +307,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::init(std::string const& 
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -308,7 +332,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::init(std::string const& 
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->init_grpc1(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.init_grpc1() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","init_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->init_grpc1(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::init response received at " << to_simple_string(end) << std::endl;
@@ -348,7 +380,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::init(std::string const& 
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -373,7 +405,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::init(std::string const& 
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->init_grpc2(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.init_grpc2() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","init_grpc2",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->init_grpc2(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::init response received at " << to_simple_string(end) << std::endl;
@@ -411,7 +451,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::setCameraParameters(SolA
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -436,7 +476,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::setCameraParameters(SolA
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->setCameraParameters_grpc0(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.setCameraParameters_grpc0() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","setCameraParameters_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->setCameraParameters_grpc0(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::setCameraParameters response received at " << to_simple_string(end) << std::endl;
@@ -475,7 +523,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::setCameraParameters(SolA
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -500,7 +548,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::setCameraParameters(SolA
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->setCameraParameters_grpc1(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.setCameraParameters_grpc1() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","setCameraParameters_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->setCameraParameters_grpc1(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::setCameraParameters response received at " << to_simple_string(end) << std::endl;
@@ -539,7 +595,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::setRectificationParamete
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -564,7 +620,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::setRectificationParamete
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->setRectificationParameters(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.setRectificationParameters() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","setRectificationParameters",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->setRectificationParameters(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::setRectificationParameters response received at " << to_simple_string(end) << std::endl;
@@ -602,7 +666,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::set3DTransformSolARToWor
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -627,7 +691,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::set3DTransformSolARToWor
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->set3DTransformSolARToWorld(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.set3DTransformSolARToWorld() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","set3DTransformSolARToWorld",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->set3DTransformSolARToWorld(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::set3DTransformSolARToWorld response received at " << to_simple_string(end) << std::endl;
@@ -670,7 +742,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::mappingProcessRequest(st
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -695,7 +767,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::mappingProcessRequest(st
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->mappingProcessRequest_grpc0(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.mappingProcessRequest_grpc0() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","mappingProcessRequest_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->mappingProcessRequest_grpc0(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::mappingProcessRequest response received at " << to_simple_string(end) << std::endl;
@@ -738,7 +818,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::mappingProcessRequest(st
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -763,7 +843,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::mappingProcessRequest(st
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->mappingProcessRequest_grpc1(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.mappingProcessRequest_grpc1() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","mappingProcessRequest_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->mappingProcessRequest_grpc1(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::mappingProcessRequest response received at " << to_simple_string(end) << std::endl;
@@ -806,7 +894,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::mappingProcessRequest(st
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -831,7 +919,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::mappingProcessRequest(st
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->mappingProcessRequest_grpc2(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.mappingProcessRequest_grpc2() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","mappingProcessRequest_grpc2",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->mappingProcessRequest_grpc2(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::mappingProcessRequest response received at " << to_simple_string(end) << std::endl;
@@ -872,7 +968,7 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::getDataForVisualization(
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -897,7 +993,15 @@ SolAR::FrameworkReturnCode  IMappingPipeline_grpcProxy::getDataForVisualization(
   auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
   prop->Inject(carrier, currentCtx);
   
-  ::grpc::Status grpcRemoteStatus = m_grpcStub->getDataForVisualization(&context, reqIn, &respOut);
+  // check grpc input message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(&reqIn);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.getDataForVisualization() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMappingPipelineService","getDataForVisualization",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
+  grpcRemoteStatus = m_grpcStub->getDataForVisualization(&context, reqIn, &respOut);
   #ifdef ENABLE_PROXY_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IMappingPipeline_grpcProxy::getDataForVisualization response received at " << to_simple_string(end) << std::endl;

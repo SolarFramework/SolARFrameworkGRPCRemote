@@ -30,16 +30,22 @@ class IMapsManager_grpcProxy:  public org::bcom::xpcf::ConfigurableBase, virtual
     SolAR::FrameworkReturnCode getMapRequest(std::string const& mapUUID, SRef<SolAR::datastructure::Map>& map, SolAR::api::service::GetMapRequestOption const& keyframeImagesOption)     const     override;
     SolAR::FrameworkReturnCode setMapRequest(std::string const& mapUUID, SRef<SolAR::datastructure::Map> const mapDatastructure)     override;
     SolAR::FrameworkReturnCode getPointCloudRequest(std::string const& mapUUID, SRef<SolAR::datastructure::PointCloud>& pointCloud)     const     override;
-    SolAR::FrameworkReturnCode getMapInfo(std::string const& mapUUID, std::string& version, SolAR::datastructure::GlobalDescriptorType& globalDescriptorType, SolAR::datastructure::DescriptorType& descriptorType, uint32_t& dataSize, bool& areImageSaved, std::vector<SolAR::datastructure::MapProcessingStep>& mapProcessingHistory)     const     override;
+    SolAR::FrameworkReturnCode getMapInfo(std::string const& mapUUID, std::string& version, SolAR::datastructure::GlobalDescriptorType& globalDescriptorType, SolAR::datastructure::DescriptorType& descriptorType, uint32_t& dataSize, bool& areImageSaved, std::vector<SolAR::datastructure::MapProcessingStep>& mapProcessingHistory, SRef<SolAR::datastructure::GeoReference>& geoReference)     const     override;
     SolAR::FrameworkReturnCode backupMap(std::string const& mapUUID, std::vector<unsigned char>& compressedZipData)     const     override;
     SolAR::FrameworkReturnCode restoreMap(std::string const& mapUUID, std::vector<unsigned char> const& compressedZipData)     override;
     SolAR::FrameworkReturnCode getAvailableMapProcessingTypes(std::vector<SolAR::api::service::MapProcessingType>& availableTypes)     const     override;
-    SolAR::FrameworkReturnCode requestMapProcessing(std::string const& mapUUID, std::string const& resultMapUUID, SolAR::api::service::MapProcessingType const processingType)     override;
+    SolAR::FrameworkReturnCode extractImagesFromVideo(std::string const& videoURL, std::string const& headers, std::string& imageUUID)     override;
+    SolAR::FrameworkReturnCode getExtractImagesFromVideoStatus(std::string const& imageUUID, SolAR::api::service::MapProcessingStatus& status, float& progress)     override;
+    SolAR::FrameworkReturnCode requestMapProcessing(std::string const& mapOrImageUUID, std::string const& resultMapUUID, SolAR::api::service::MapProcessingType const processingType)     override;
     SolAR::FrameworkReturnCode getMapProcessingStatus(std::string const& resultMapUUID, SolAR::api::service::MapProcessingStatus& status, SolAR::api::service::MapProcessingType& processingType, float& progress)     override;
     SolAR::FrameworkReturnCode getMapProcessingData(std::string const& resultMapUUID, std::vector<SRef<SolAR::datastructure::CloudPoint>>& pointCloud, std::vector<SolAR::datastructure::Transform3Df>& keyframePoses)     override;
     SolAR::FrameworkReturnCode getAvailableMapExportImportFormats(std::vector<SolAR::api::service::MapExportImportFormat>& availableFormats)     const     override;
     SolAR::FrameworkReturnCode exportMapToFormat(std::string const& mapUUID, SolAR::api::service::MapExportImportFormat const& exportFormat, std::vector<unsigned char>& compressedZipExport)     const     override;
     SolAR::FrameworkReturnCode importMapFromFormat(std::string const& mapUUID, SolAR::api::service::MapExportImportFormat const& importFormat, std::vector<unsigned char> const& compressedZipImport)     const     override;
+    SolAR::FrameworkReturnCode setMapGeoReference(std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference> const& geoReference)     override;
+    SolAR::FrameworkReturnCode getMapGeoReference(std::string const& mapUUID, SRef<SolAR::datastructure::GeoReference>& geoReference)     const     override;
+    SolAR::FrameworkReturnCode isMapGeoReferenced(std::string const& mapUUID, bool& isGeoReferenced)     const     override;
+    SolAR::FrameworkReturnCode mapPoseToGeoPose(std::string const& mapUUID, SolAR::datastructure::Transform3Df const& mapPose, SolAR::datastructure::GeoPose& geoPose)     const     override;
 
 
   private:

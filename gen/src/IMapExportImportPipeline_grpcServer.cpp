@@ -134,7 +134,7 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   auto span = tracer->StartSpan("IMapExportImportPipeline_grpcServer.init",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMapExportImportPipeline.grpcIMapExportImportPipelineService"},
@@ -160,6 +160,15 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   std::cout << "====> IMapExportImportPipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapExportImportPipelineService.init() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapExportImportPipelineService","init",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -177,7 +186,7 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   auto span = tracer->StartSpan("IMapExportImportPipeline_grpcServer.start",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMapExportImportPipeline.grpcIMapExportImportPipelineService"},
@@ -203,6 +212,15 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   std::cout << "====> IMapExportImportPipeline_grpcServer::start response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapExportImportPipelineService.start() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapExportImportPipelineService","start",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -220,7 +238,7 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   auto span = tracer->StartSpan("IMapExportImportPipeline_grpcServer.stop",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMapExportImportPipeline.grpcIMapExportImportPipelineService"},
@@ -246,6 +264,15 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   std::cout << "====> IMapExportImportPipeline_grpcServer::stop response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapExportImportPipelineService.stop() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapExportImportPipelineService","stop",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -263,7 +290,7 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   auto span = tracer->StartSpan("IMapExportImportPipeline_grpcServer.exportMap",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMapExportImportPipeline.grpcIMapExportImportPipelineService"},
@@ -292,6 +319,15 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   std::cout << "====> IMapExportImportPipeline_grpcServer::exportMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapExportImportPipelineService.exportMap() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapExportImportPipelineService","exportMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 
@@ -309,7 +345,7 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.6.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
   auto span = tracer->StartSpan("IMapExportImportPipeline_grpcServer.importMap",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMapExportImportPipeline.grpcIMapExportImportPipelineService"},
@@ -337,6 +373,15 @@ XPCFErrorCode IMapExportImportPipeline_grpcServer::onConfigured()
   std::cout << "====> IMapExportImportPipeline_grpcServer::importMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
+  
+  // check grpc output message size
+  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
+  if (!grpcRemoteStatus.ok())  {
+    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMapExportImportPipelineService.importMap() rpc failed.");
+    span->End();
+    throw xpcf::RemotingException("grpcIMapExportImportPipelineService","importMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
+  }
+
   return ::grpc::Status::OK;
 }
 

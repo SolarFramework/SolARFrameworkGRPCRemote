@@ -34,12 +34,18 @@ static const char* grpcIMapsManagerService_method_names[] = {
   "/grpcIMapsManager.grpcIMapsManagerService/backupMap",
   "/grpcIMapsManager.grpcIMapsManagerService/restoreMap",
   "/grpcIMapsManager.grpcIMapsManagerService/getAvailableMapProcessingTypes",
+  "/grpcIMapsManager.grpcIMapsManagerService/extractImagesFromVideo",
+  "/grpcIMapsManager.grpcIMapsManagerService/getExtractImagesFromVideoStatus",
   "/grpcIMapsManager.grpcIMapsManagerService/requestMapProcessing",
   "/grpcIMapsManager.grpcIMapsManagerService/getMapProcessingStatus",
   "/grpcIMapsManager.grpcIMapsManagerService/getMapProcessingData",
   "/grpcIMapsManager.grpcIMapsManagerService/getAvailableMapExportImportFormats",
   "/grpcIMapsManager.grpcIMapsManagerService/exportMapToFormat",
   "/grpcIMapsManager.grpcIMapsManagerService/importMapFromFormat",
+  "/grpcIMapsManager.grpcIMapsManagerService/setMapGeoReference",
+  "/grpcIMapsManager.grpcIMapsManagerService/getMapGeoReference",
+  "/grpcIMapsManager.grpcIMapsManagerService/isMapGeoReferenced",
+  "/grpcIMapsManager.grpcIMapsManagerService/mapPoseToGeoPose",
 };
 
 std::unique_ptr< grpcIMapsManagerService::Stub> grpcIMapsManagerService::NewStub(const std::shared_ptr< ::grpc::ChannelInterface>& channel, const ::grpc::StubOptions& options) {
@@ -61,12 +67,18 @@ grpcIMapsManagerService::Stub::Stub(const std::shared_ptr< ::grpc::ChannelInterf
   , rpcmethod_backupMap_(grpcIMapsManagerService_method_names[9], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
   , rpcmethod_restoreMap_(grpcIMapsManagerService_method_names[10], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
   , rpcmethod_getAvailableMapProcessingTypes_(grpcIMapsManagerService_method_names[11], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
-  , rpcmethod_requestMapProcessing_(grpcIMapsManagerService_method_names[12], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
-  , rpcmethod_getMapProcessingStatus_(grpcIMapsManagerService_method_names[13], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
-  , rpcmethod_getMapProcessingData_(grpcIMapsManagerService_method_names[14], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
-  , rpcmethod_getAvailableMapExportImportFormats_(grpcIMapsManagerService_method_names[15], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
-  , rpcmethod_exportMapToFormat_(grpcIMapsManagerService_method_names[16], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
-  , rpcmethod_importMapFromFormat_(grpcIMapsManagerService_method_names[17], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_extractImagesFromVideo_(grpcIMapsManagerService_method_names[12], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_getExtractImagesFromVideoStatus_(grpcIMapsManagerService_method_names[13], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_requestMapProcessing_(grpcIMapsManagerService_method_names[14], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_getMapProcessingStatus_(grpcIMapsManagerService_method_names[15], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_getMapProcessingData_(grpcIMapsManagerService_method_names[16], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_getAvailableMapExportImportFormats_(grpcIMapsManagerService_method_names[17], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_exportMapToFormat_(grpcIMapsManagerService_method_names[18], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_importMapFromFormat_(grpcIMapsManagerService_method_names[19], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_setMapGeoReference_(grpcIMapsManagerService_method_names[20], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_getMapGeoReference_(grpcIMapsManagerService_method_names[21], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_isMapGeoReferenced_(grpcIMapsManagerService_method_names[22], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
+  , rpcmethod_mapPoseToGeoPose_(grpcIMapsManagerService_method_names[23], options.suffix_for_stats(),::grpc::internal::RpcMethod::NORMAL_RPC, channel)
   {}
 
 ::grpc::Status grpcIMapsManagerService::Stub::createMap(::grpc::ClientContext* context, const ::grpcIMapsManager::createMapRequest& request, ::grpcIMapsManager::createMapResponse* response) {
@@ -345,6 +357,52 @@ void grpcIMapsManagerService::Stub::async::getAvailableMapProcessingTypes(::grpc
   return result;
 }
 
+::grpc::Status grpcIMapsManagerService::Stub::extractImagesFromVideo(::grpc::ClientContext* context, const ::grpcIMapsManager::extractImagesFromVideoRequest& request, ::grpcIMapsManager::extractImagesFromVideoResponse* response) {
+  return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::extractImagesFromVideoRequest, ::grpcIMapsManager::extractImagesFromVideoResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_extractImagesFromVideo_, context, request, response);
+}
+
+void grpcIMapsManagerService::Stub::async::extractImagesFromVideo(::grpc::ClientContext* context, const ::grpcIMapsManager::extractImagesFromVideoRequest* request, ::grpcIMapsManager::extractImagesFromVideoResponse* response, std::function<void(::grpc::Status)> f) {
+  ::grpc::internal::CallbackUnaryCall< ::grpcIMapsManager::extractImagesFromVideoRequest, ::grpcIMapsManager::extractImagesFromVideoResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_extractImagesFromVideo_, context, request, response, std::move(f));
+}
+
+void grpcIMapsManagerService::Stub::async::extractImagesFromVideo(::grpc::ClientContext* context, const ::grpcIMapsManager::extractImagesFromVideoRequest* request, ::grpcIMapsManager::extractImagesFromVideoResponse* response, ::grpc::ClientUnaryReactor* reactor) {
+  ::grpc::internal::ClientCallbackUnaryFactory::Create< ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_extractImagesFromVideo_, context, request, response, reactor);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::extractImagesFromVideoResponse>* grpcIMapsManagerService::Stub::PrepareAsyncextractImagesFromVideoRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::extractImagesFromVideoRequest& request, ::grpc::CompletionQueue* cq) {
+  return ::grpc::internal::ClientAsyncResponseReaderHelper::Create< ::grpcIMapsManager::extractImagesFromVideoResponse, ::grpcIMapsManager::extractImagesFromVideoRequest, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), cq, rpcmethod_extractImagesFromVideo_, context, request);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::extractImagesFromVideoResponse>* grpcIMapsManagerService::Stub::AsyncextractImagesFromVideoRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::extractImagesFromVideoRequest& request, ::grpc::CompletionQueue* cq) {
+  auto* result =
+    this->PrepareAsyncextractImagesFromVideoRaw(context, request, cq);
+  result->StartCall();
+  return result;
+}
+
+::grpc::Status grpcIMapsManagerService::Stub::getExtractImagesFromVideoStatus(::grpc::ClientContext* context, const ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest& request, ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse* response) {
+  return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest, ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_getExtractImagesFromVideoStatus_, context, request, response);
+}
+
+void grpcIMapsManagerService::Stub::async::getExtractImagesFromVideoStatus(::grpc::ClientContext* context, const ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest* request, ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse* response, std::function<void(::grpc::Status)> f) {
+  ::grpc::internal::CallbackUnaryCall< ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest, ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_getExtractImagesFromVideoStatus_, context, request, response, std::move(f));
+}
+
+void grpcIMapsManagerService::Stub::async::getExtractImagesFromVideoStatus(::grpc::ClientContext* context, const ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest* request, ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse* response, ::grpc::ClientUnaryReactor* reactor) {
+  ::grpc::internal::ClientCallbackUnaryFactory::Create< ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_getExtractImagesFromVideoStatus_, context, request, response, reactor);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse>* grpcIMapsManagerService::Stub::PrepareAsyncgetExtractImagesFromVideoStatusRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest& request, ::grpc::CompletionQueue* cq) {
+  return ::grpc::internal::ClientAsyncResponseReaderHelper::Create< ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse, ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), cq, rpcmethod_getExtractImagesFromVideoStatus_, context, request);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse>* grpcIMapsManagerService::Stub::AsyncgetExtractImagesFromVideoStatusRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest& request, ::grpc::CompletionQueue* cq) {
+  auto* result =
+    this->PrepareAsyncgetExtractImagesFromVideoStatusRaw(context, request, cq);
+  result->StartCall();
+  return result;
+}
+
 ::grpc::Status grpcIMapsManagerService::Stub::requestMapProcessing(::grpc::ClientContext* context, const ::grpcIMapsManager::requestMapProcessingRequest& request, ::grpcIMapsManager::requestMapProcessingResponse* response) {
   return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::requestMapProcessingRequest, ::grpcIMapsManager::requestMapProcessingResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_requestMapProcessing_, context, request, response);
 }
@@ -483,6 +541,98 @@ void grpcIMapsManagerService::Stub::async::importMapFromFormat(::grpc::ClientCon
   return result;
 }
 
+::grpc::Status grpcIMapsManagerService::Stub::setMapGeoReference(::grpc::ClientContext* context, const ::grpcIMapsManager::setMapGeoReferenceRequest& request, ::grpcIMapsManager::setMapGeoReferenceResponse* response) {
+  return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::setMapGeoReferenceRequest, ::grpcIMapsManager::setMapGeoReferenceResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_setMapGeoReference_, context, request, response);
+}
+
+void grpcIMapsManagerService::Stub::async::setMapGeoReference(::grpc::ClientContext* context, const ::grpcIMapsManager::setMapGeoReferenceRequest* request, ::grpcIMapsManager::setMapGeoReferenceResponse* response, std::function<void(::grpc::Status)> f) {
+  ::grpc::internal::CallbackUnaryCall< ::grpcIMapsManager::setMapGeoReferenceRequest, ::grpcIMapsManager::setMapGeoReferenceResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_setMapGeoReference_, context, request, response, std::move(f));
+}
+
+void grpcIMapsManagerService::Stub::async::setMapGeoReference(::grpc::ClientContext* context, const ::grpcIMapsManager::setMapGeoReferenceRequest* request, ::grpcIMapsManager::setMapGeoReferenceResponse* response, ::grpc::ClientUnaryReactor* reactor) {
+  ::grpc::internal::ClientCallbackUnaryFactory::Create< ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_setMapGeoReference_, context, request, response, reactor);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::setMapGeoReferenceResponse>* grpcIMapsManagerService::Stub::PrepareAsyncsetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+  return ::grpc::internal::ClientAsyncResponseReaderHelper::Create< ::grpcIMapsManager::setMapGeoReferenceResponse, ::grpcIMapsManager::setMapGeoReferenceRequest, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), cq, rpcmethod_setMapGeoReference_, context, request);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::setMapGeoReferenceResponse>* grpcIMapsManagerService::Stub::AsyncsetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::setMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+  auto* result =
+    this->PrepareAsyncsetMapGeoReferenceRaw(context, request, cq);
+  result->StartCall();
+  return result;
+}
+
+::grpc::Status grpcIMapsManagerService::Stub::getMapGeoReference(::grpc::ClientContext* context, const ::grpcIMapsManager::getMapGeoReferenceRequest& request, ::grpcIMapsManager::getMapGeoReferenceResponse* response) {
+  return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::getMapGeoReferenceRequest, ::grpcIMapsManager::getMapGeoReferenceResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_getMapGeoReference_, context, request, response);
+}
+
+void grpcIMapsManagerService::Stub::async::getMapGeoReference(::grpc::ClientContext* context, const ::grpcIMapsManager::getMapGeoReferenceRequest* request, ::grpcIMapsManager::getMapGeoReferenceResponse* response, std::function<void(::grpc::Status)> f) {
+  ::grpc::internal::CallbackUnaryCall< ::grpcIMapsManager::getMapGeoReferenceRequest, ::grpcIMapsManager::getMapGeoReferenceResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_getMapGeoReference_, context, request, response, std::move(f));
+}
+
+void grpcIMapsManagerService::Stub::async::getMapGeoReference(::grpc::ClientContext* context, const ::grpcIMapsManager::getMapGeoReferenceRequest* request, ::grpcIMapsManager::getMapGeoReferenceResponse* response, ::grpc::ClientUnaryReactor* reactor) {
+  ::grpc::internal::ClientCallbackUnaryFactory::Create< ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_getMapGeoReference_, context, request, response, reactor);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::getMapGeoReferenceResponse>* grpcIMapsManagerService::Stub::PrepareAsyncgetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+  return ::grpc::internal::ClientAsyncResponseReaderHelper::Create< ::grpcIMapsManager::getMapGeoReferenceResponse, ::grpcIMapsManager::getMapGeoReferenceRequest, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), cq, rpcmethod_getMapGeoReference_, context, request);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::getMapGeoReferenceResponse>* grpcIMapsManagerService::Stub::AsyncgetMapGeoReferenceRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::getMapGeoReferenceRequest& request, ::grpc::CompletionQueue* cq) {
+  auto* result =
+    this->PrepareAsyncgetMapGeoReferenceRaw(context, request, cq);
+  result->StartCall();
+  return result;
+}
+
+::grpc::Status grpcIMapsManagerService::Stub::isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIMapsManager::isMapGeoReferencedRequest& request, ::grpcIMapsManager::isMapGeoReferencedResponse* response) {
+  return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::isMapGeoReferencedRequest, ::grpcIMapsManager::isMapGeoReferencedResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_isMapGeoReferenced_, context, request, response);
+}
+
+void grpcIMapsManagerService::Stub::async::isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIMapsManager::isMapGeoReferencedRequest* request, ::grpcIMapsManager::isMapGeoReferencedResponse* response, std::function<void(::grpc::Status)> f) {
+  ::grpc::internal::CallbackUnaryCall< ::grpcIMapsManager::isMapGeoReferencedRequest, ::grpcIMapsManager::isMapGeoReferencedResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_isMapGeoReferenced_, context, request, response, std::move(f));
+}
+
+void grpcIMapsManagerService::Stub::async::isMapGeoReferenced(::grpc::ClientContext* context, const ::grpcIMapsManager::isMapGeoReferencedRequest* request, ::grpcIMapsManager::isMapGeoReferencedResponse* response, ::grpc::ClientUnaryReactor* reactor) {
+  ::grpc::internal::ClientCallbackUnaryFactory::Create< ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_isMapGeoReferenced_, context, request, response, reactor);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::isMapGeoReferencedResponse>* grpcIMapsManagerService::Stub::PrepareAsyncisMapGeoReferencedRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) {
+  return ::grpc::internal::ClientAsyncResponseReaderHelper::Create< ::grpcIMapsManager::isMapGeoReferencedResponse, ::grpcIMapsManager::isMapGeoReferencedRequest, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), cq, rpcmethod_isMapGeoReferenced_, context, request);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::isMapGeoReferencedResponse>* grpcIMapsManagerService::Stub::AsyncisMapGeoReferencedRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::isMapGeoReferencedRequest& request, ::grpc::CompletionQueue* cq) {
+  auto* result =
+    this->PrepareAsyncisMapGeoReferencedRaw(context, request, cq);
+  result->StartCall();
+  return result;
+}
+
+::grpc::Status grpcIMapsManagerService::Stub::mapPoseToGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest& request, ::grpcIMapsManager::mapPoseToGeoPoseResponse* response) {
+  return ::grpc::internal::BlockingUnaryCall< ::grpcIMapsManager::mapPoseToGeoPoseRequest, ::grpcIMapsManager::mapPoseToGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), rpcmethod_mapPoseToGeoPose_, context, request, response);
+}
+
+void grpcIMapsManagerService::Stub::async::mapPoseToGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest* request, ::grpcIMapsManager::mapPoseToGeoPoseResponse* response, std::function<void(::grpc::Status)> f) {
+  ::grpc::internal::CallbackUnaryCall< ::grpcIMapsManager::mapPoseToGeoPoseRequest, ::grpcIMapsManager::mapPoseToGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_mapPoseToGeoPose_, context, request, response, std::move(f));
+}
+
+void grpcIMapsManagerService::Stub::async::mapPoseToGeoPose(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest* request, ::grpcIMapsManager::mapPoseToGeoPoseResponse* response, ::grpc::ClientUnaryReactor* reactor) {
+  ::grpc::internal::ClientCallbackUnaryFactory::Create< ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(stub_->channel_.get(), stub_->rpcmethod_mapPoseToGeoPose_, context, request, response, reactor);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::mapPoseToGeoPoseResponse>* grpcIMapsManagerService::Stub::PrepareAsyncmapPoseToGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
+  return ::grpc::internal::ClientAsyncResponseReaderHelper::Create< ::grpcIMapsManager::mapPoseToGeoPoseResponse, ::grpcIMapsManager::mapPoseToGeoPoseRequest, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(channel_.get(), cq, rpcmethod_mapPoseToGeoPose_, context, request);
+}
+
+::grpc::ClientAsyncResponseReader< ::grpcIMapsManager::mapPoseToGeoPoseResponse>* grpcIMapsManagerService::Stub::AsyncmapPoseToGeoPoseRaw(::grpc::ClientContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest& request, ::grpc::CompletionQueue* cq) {
+  auto* result =
+    this->PrepareAsyncmapPoseToGeoPoseRaw(context, request, cq);
+  result->StartCall();
+  return result;
+}
+
 grpcIMapsManagerService::Service::Service() {
   AddMethod(new ::grpc::internal::RpcServiceMethod(
       grpcIMapsManagerService_method_names[0],
@@ -607,6 +757,26 @@ grpcIMapsManagerService::Service::Service() {
   AddMethod(new ::grpc::internal::RpcServiceMethod(
       grpcIMapsManagerService_method_names[12],
       ::grpc::internal::RpcMethod::NORMAL_RPC,
+      new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::extractImagesFromVideoRequest, ::grpcIMapsManager::extractImagesFromVideoResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
+          [](grpcIMapsManagerService::Service* service,
+             ::grpc::ServerContext* ctx,
+             const ::grpcIMapsManager::extractImagesFromVideoRequest* req,
+             ::grpcIMapsManager::extractImagesFromVideoResponse* resp) {
+               return service->extractImagesFromVideo(ctx, req, resp);
+             }, this)));
+  AddMethod(new ::grpc::internal::RpcServiceMethod(
+      grpcIMapsManagerService_method_names[13],
+      ::grpc::internal::RpcMethod::NORMAL_RPC,
+      new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest, ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
+          [](grpcIMapsManagerService::Service* service,
+             ::grpc::ServerContext* ctx,
+             const ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest* req,
+             ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse* resp) {
+               return service->getExtractImagesFromVideoStatus(ctx, req, resp);
+             }, this)));
+  AddMethod(new ::grpc::internal::RpcServiceMethod(
+      grpcIMapsManagerService_method_names[14],
+      ::grpc::internal::RpcMethod::NORMAL_RPC,
       new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::requestMapProcessingRequest, ::grpcIMapsManager::requestMapProcessingResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
           [](grpcIMapsManagerService::Service* service,
              ::grpc::ServerContext* ctx,
@@ -615,7 +785,7 @@ grpcIMapsManagerService::Service::Service() {
                return service->requestMapProcessing(ctx, req, resp);
              }, this)));
   AddMethod(new ::grpc::internal::RpcServiceMethod(
-      grpcIMapsManagerService_method_names[13],
+      grpcIMapsManagerService_method_names[15],
       ::grpc::internal::RpcMethod::NORMAL_RPC,
       new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::getMapProcessingStatusRequest, ::grpcIMapsManager::getMapProcessingStatusResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
           [](grpcIMapsManagerService::Service* service,
@@ -625,7 +795,7 @@ grpcIMapsManagerService::Service::Service() {
                return service->getMapProcessingStatus(ctx, req, resp);
              }, this)));
   AddMethod(new ::grpc::internal::RpcServiceMethod(
-      grpcIMapsManagerService_method_names[14],
+      grpcIMapsManagerService_method_names[16],
       ::grpc::internal::RpcMethod::NORMAL_RPC,
       new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::getMapProcessingDataRequest, ::grpcIMapsManager::getMapProcessingDataResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
           [](grpcIMapsManagerService::Service* service,
@@ -635,7 +805,7 @@ grpcIMapsManagerService::Service::Service() {
                return service->getMapProcessingData(ctx, req, resp);
              }, this)));
   AddMethod(new ::grpc::internal::RpcServiceMethod(
-      grpcIMapsManagerService_method_names[15],
+      grpcIMapsManagerService_method_names[17],
       ::grpc::internal::RpcMethod::NORMAL_RPC,
       new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::getAvailableMapExportImportFormatsRequest, ::grpcIMapsManager::getAvailableMapExportImportFormatsResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
           [](grpcIMapsManagerService::Service* service,
@@ -645,7 +815,7 @@ grpcIMapsManagerService::Service::Service() {
                return service->getAvailableMapExportImportFormats(ctx, req, resp);
              }, this)));
   AddMethod(new ::grpc::internal::RpcServiceMethod(
-      grpcIMapsManagerService_method_names[16],
+      grpcIMapsManagerService_method_names[18],
       ::grpc::internal::RpcMethod::NORMAL_RPC,
       new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::exportMapToFormatRequest, ::grpcIMapsManager::exportMapToFormatResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
           [](grpcIMapsManagerService::Service* service,
@@ -655,7 +825,7 @@ grpcIMapsManagerService::Service::Service() {
                return service->exportMapToFormat(ctx, req, resp);
              }, this)));
   AddMethod(new ::grpc::internal::RpcServiceMethod(
-      grpcIMapsManagerService_method_names[17],
+      grpcIMapsManagerService_method_names[19],
       ::grpc::internal::RpcMethod::NORMAL_RPC,
       new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::importMapFromFormatRequest, ::grpcIMapsManager::importMapFromFormatResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
           [](grpcIMapsManagerService::Service* service,
@@ -663,6 +833,46 @@ grpcIMapsManagerService::Service::Service() {
              const ::grpcIMapsManager::importMapFromFormatRequest* req,
              ::grpcIMapsManager::importMapFromFormatResponse* resp) {
                return service->importMapFromFormat(ctx, req, resp);
+             }, this)));
+  AddMethod(new ::grpc::internal::RpcServiceMethod(
+      grpcIMapsManagerService_method_names[20],
+      ::grpc::internal::RpcMethod::NORMAL_RPC,
+      new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::setMapGeoReferenceRequest, ::grpcIMapsManager::setMapGeoReferenceResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
+          [](grpcIMapsManagerService::Service* service,
+             ::grpc::ServerContext* ctx,
+             const ::grpcIMapsManager::setMapGeoReferenceRequest* req,
+             ::grpcIMapsManager::setMapGeoReferenceResponse* resp) {
+               return service->setMapGeoReference(ctx, req, resp);
+             }, this)));
+  AddMethod(new ::grpc::internal::RpcServiceMethod(
+      grpcIMapsManagerService_method_names[21],
+      ::grpc::internal::RpcMethod::NORMAL_RPC,
+      new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::getMapGeoReferenceRequest, ::grpcIMapsManager::getMapGeoReferenceResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
+          [](grpcIMapsManagerService::Service* service,
+             ::grpc::ServerContext* ctx,
+             const ::grpcIMapsManager::getMapGeoReferenceRequest* req,
+             ::grpcIMapsManager::getMapGeoReferenceResponse* resp) {
+               return service->getMapGeoReference(ctx, req, resp);
+             }, this)));
+  AddMethod(new ::grpc::internal::RpcServiceMethod(
+      grpcIMapsManagerService_method_names[22],
+      ::grpc::internal::RpcMethod::NORMAL_RPC,
+      new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::isMapGeoReferencedRequest, ::grpcIMapsManager::isMapGeoReferencedResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
+          [](grpcIMapsManagerService::Service* service,
+             ::grpc::ServerContext* ctx,
+             const ::grpcIMapsManager::isMapGeoReferencedRequest* req,
+             ::grpcIMapsManager::isMapGeoReferencedResponse* resp) {
+               return service->isMapGeoReferenced(ctx, req, resp);
+             }, this)));
+  AddMethod(new ::grpc::internal::RpcServiceMethod(
+      grpcIMapsManagerService_method_names[23],
+      ::grpc::internal::RpcMethod::NORMAL_RPC,
+      new ::grpc::internal::RpcMethodHandler< grpcIMapsManagerService::Service, ::grpcIMapsManager::mapPoseToGeoPoseRequest, ::grpcIMapsManager::mapPoseToGeoPoseResponse, ::grpc::protobuf::MessageLite, ::grpc::protobuf::MessageLite>(
+          [](grpcIMapsManagerService::Service* service,
+             ::grpc::ServerContext* ctx,
+             const ::grpcIMapsManager::mapPoseToGeoPoseRequest* req,
+             ::grpcIMapsManager::mapPoseToGeoPoseResponse* resp) {
+               return service->mapPoseToGeoPose(ctx, req, resp);
              }, this)));
 }
 
@@ -753,6 +963,20 @@ grpcIMapsManagerService::Service::~Service() {
   return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
 }
 
+::grpc::Status grpcIMapsManagerService::Service::extractImagesFromVideo(::grpc::ServerContext* context, const ::grpcIMapsManager::extractImagesFromVideoRequest* request, ::grpcIMapsManager::extractImagesFromVideoResponse* response) {
+  (void) context;
+  (void) request;
+  (void) response;
+  return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+}
+
+::grpc::Status grpcIMapsManagerService::Service::getExtractImagesFromVideoStatus(::grpc::ServerContext* context, const ::grpcIMapsManager::getExtractImagesFromVideoStatusRequest* request, ::grpcIMapsManager::getExtractImagesFromVideoStatusResponse* response) {
+  (void) context;
+  (void) request;
+  (void) response;
+  return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+}
+
 ::grpc::Status grpcIMapsManagerService::Service::requestMapProcessing(::grpc::ServerContext* context, const ::grpcIMapsManager::requestMapProcessingRequest* request, ::grpcIMapsManager::requestMapProcessingResponse* response) {
   (void) context;
   (void) request;
@@ -789,6 +1013,34 @@ grpcIMapsManagerService::Service::~Service() {
 }
 
 ::grpc::Status grpcIMapsManagerService::Service::importMapFromFormat(::grpc::ServerContext* context, const ::grpcIMapsManager::importMapFromFormatRequest* request, ::grpcIMapsManager::importMapFromFormatResponse* response) {
+  (void) context;
+  (void) request;
+  (void) response;
+  return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+}
+
+::grpc::Status grpcIMapsManagerService::Service::setMapGeoReference(::grpc::ServerContext* context, const ::grpcIMapsManager::setMapGeoReferenceRequest* request, ::grpcIMapsManager::setMapGeoReferenceResponse* response) {
+  (void) context;
+  (void) request;
+  (void) response;
+  return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+}
+
+::grpc::Status grpcIMapsManagerService::Service::getMapGeoReference(::grpc::ServerContext* context, const ::grpcIMapsManager::getMapGeoReferenceRequest* request, ::grpcIMapsManager::getMapGeoReferenceResponse* response) {
+  (void) context;
+  (void) request;
+  (void) response;
+  return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+}
+
+::grpc::Status grpcIMapsManagerService::Service::isMapGeoReferenced(::grpc::ServerContext* context, const ::grpcIMapsManager::isMapGeoReferencedRequest* request, ::grpcIMapsManager::isMapGeoReferencedResponse* response) {
+  (void) context;
+  (void) request;
+  (void) response;
+  return ::grpc::Status(::grpc::StatusCode::UNIMPLEMENTED, "");
+}
+
+::grpc::Status grpcIMapsManagerService::Service::mapPoseToGeoPose(::grpc::ServerContext* context, const ::grpcIMapsManager::mapPoseToGeoPoseRequest* request, ::grpcIMapsManager::mapPoseToGeoPoseResponse* response) {
   (void) context;
   (void) request;
   (void) response;

@@ -86,6 +86,14 @@ class exportMapToFormatResponse;
 struct exportMapToFormatResponseDefaultTypeInternal;
 extern exportMapToFormatResponseDefaultTypeInternal _exportMapToFormatResponse_default_instance_;
 extern const ::google::protobuf::internal::ClassDataFull exportMapToFormatResponse_class_data_;
+class extractImagesFromVideoRequest;
+struct extractImagesFromVideoRequestDefaultTypeInternal;
+extern extractImagesFromVideoRequestDefaultTypeInternal _extractImagesFromVideoRequest_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull extractImagesFromVideoRequest_class_data_;
+class extractImagesFromVideoResponse;
+struct extractImagesFromVideoResponseDefaultTypeInternal;
+extern extractImagesFromVideoResponseDefaultTypeInternal _extractImagesFromVideoResponse_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull extractImagesFromVideoResponse_class_data_;
 class getAllClientsUUIDRequest;
 struct getAllClientsUUIDRequestDefaultTypeInternal;
 extern getAllClientsUUIDRequestDefaultTypeInternal _getAllClientsUUIDRequest_default_instance_;
@@ -126,6 +134,14 @@ class getCameraParametersResponse;
 struct getCameraParametersResponseDefaultTypeInternal;
 extern getCameraParametersResponseDefaultTypeInternal _getCameraParametersResponse_default_instance_;
 extern const ::google::protobuf::internal::ClassDataFull getCameraParametersResponse_class_data_;
+class getClientGeoPoseRequest;
+struct getClientGeoPoseRequestDefaultTypeInternal;
+extern getClientGeoPoseRequestDefaultTypeInternal _getClientGeoPoseRequest_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull getClientGeoPoseRequest_class_data_;
+class getClientGeoPoseResponse;
+struct getClientGeoPoseResponseDefaultTypeInternal;
+extern getClientGeoPoseResponseDefaultTypeInternal _getClientGeoPoseResponse_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull getClientGeoPoseResponse_class_data_;
 class getClientInfoForMapRequest;
 struct getClientInfoForMapRequestDefaultTypeInternal;
 extern getClientInfoForMapRequestDefaultTypeInternal _getClientInfoForMapRequest_default_instance_;
@@ -158,6 +174,22 @@ class getDeviceInfoResponse;
 struct getDeviceInfoResponseDefaultTypeInternal;
 extern getDeviceInfoResponseDefaultTypeInternal _getDeviceInfoResponse_default_instance_;
 extern const ::google::protobuf::internal::ClassDataFull getDeviceInfoResponse_class_data_;
+class getExtractImagesFromVideoStatusRequest;
+struct getExtractImagesFromVideoStatusRequestDefaultTypeInternal;
+extern getExtractImagesFromVideoStatusRequestDefaultTypeInternal _getExtractImagesFromVideoStatusRequest_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull getExtractImagesFromVideoStatusRequest_class_data_;
+class getExtractImagesFromVideoStatusResponse;
+struct getExtractImagesFromVideoStatusResponseDefaultTypeInternal;
+extern getExtractImagesFromVideoStatusResponseDefaultTypeInternal _getExtractImagesFromVideoStatusResponse_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull getExtractImagesFromVideoStatusResponse_class_data_;
+class getMapGeoReferenceRequest;
+struct getMapGeoReferenceRequestDefaultTypeInternal;
+extern getMapGeoReferenceRequestDefaultTypeInternal _getMapGeoReferenceRequest_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull getMapGeoReferenceRequest_class_data_;
+class getMapGeoReferenceResponse;
+struct getMapGeoReferenceResponseDefaultTypeInternal;
+extern getMapGeoReferenceResponseDefaultTypeInternal _getMapGeoReferenceResponse_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull getMapGeoReferenceResponse_class_data_;
 class getMapInfoRequest;
 struct getMapInfoRequestDefaultTypeInternal;
 extern getMapInfoRequestDefaultTypeInternal _getMapInfoRequest_default_instance_;
@@ -246,6 +278,14 @@ class init_grpc1Response;
 struct init_grpc1ResponseDefaultTypeInternal;
 extern init_grpc1ResponseDefaultTypeInternal _init_grpc1Response_default_instance_;
 extern const ::google::protobuf::internal::ClassDataFull init_grpc1Response_class_data_;
+class isMapGeoReferencedRequest;
+struct isMapGeoReferencedRequestDefaultTypeInternal;
+extern isMapGeoReferencedRequestDefaultTypeInternal _isMapGeoReferencedRequest_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull isMapGeoReferencedRequest_class_data_;
+class isMapGeoReferencedResponse;
+struct isMapGeoReferencedResponseDefaultTypeInternal;
+extern isMapGeoReferencedResponseDefaultTypeInternal _isMapGeoReferencedResponse_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull isMapGeoReferencedResponse_class_data_;
 class registerClientRequest;
 struct registerClientRequestDefaultTypeInternal;
 extern registerClientRequestDefaultTypeInternal _registerClientRequest_default_instance_;
@@ -286,6 +326,14 @@ class setCameraParameters_grpc1Response;
 struct setCameraParameters_grpc1ResponseDefaultTypeInternal;
 extern setCameraParameters_grpc1ResponseDefaultTypeInternal _setCameraParameters_grpc1Response_default_instance_;
 extern const ::google::protobuf::internal::ClassDataFull setCameraParameters_grpc1Response_class_data_;
+class setMapGeoReferenceRequest;
+struct setMapGeoReferenceRequestDefaultTypeInternal;
+extern setMapGeoReferenceRequestDefaultTypeInternal _setMapGeoReferenceRequest_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull setMapGeoReferenceRequest_class_data_;
+class setMapGeoReferenceResponse;
+struct setMapGeoReferenceResponseDefaultTypeInternal;
+extern setMapGeoReferenceResponseDefaultTypeInternal _setMapGeoReferenceResponse_default_instance_;
+extern const ::google::protobuf::internal::ClassDataFull setMapGeoReferenceResponse_class_data_;
 class setMapRequestRequest;
 struct setMapRequestRequestDefaultTypeInternal;
 extern setMapRequestRequestDefaultTypeInternal _setMapRequestRequest_default_instance_;
@@ -2470,6 +2518,439 @@ class setMapRequestRequest final : public ::google::protobuf::Message
 extern const ::google::protobuf::internal::ClassDataFull setMapRequestRequest_class_data_;
 // -------------------------------------------------------------------
 
+class setMapGeoReferenceResponse final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.setMapGeoReferenceResponse) */ {
+ public:
+  inline setMapGeoReferenceResponse() : setMapGeoReferenceResponse(nullptr) {}
+  ~setMapGeoReferenceResponse() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(setMapGeoReferenceResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(setMapGeoReferenceResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR setMapGeoReferenceResponse(::google::protobuf::internal::ConstantInitialized);
+
+  inline setMapGeoReferenceResponse(const setMapGeoReferenceResponse& from) : setMapGeoReferenceResponse(nullptr, from) {}
+  inline setMapGeoReferenceResponse(setMapGeoReferenceResponse&& from) noexcept
+      : setMapGeoReferenceResponse(nullptr, ::std::move(from)) {}
+  inline setMapGeoReferenceResponse& operator=(const setMapGeoReferenceResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline setMapGeoReferenceResponse& operator=(setMapGeoReferenceResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const setMapGeoReferenceResponse& default_instance() {
+    return *reinterpret_cast<const setMapGeoReferenceResponse*>(
+        &_setMapGeoReferenceResponse_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 73;
+  friend void swap(setMapGeoReferenceResponse& a, setMapGeoReferenceResponse& b) { a.Swap(&b); }
+  inline void Swap(setMapGeoReferenceResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(setMapGeoReferenceResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  setMapGeoReferenceResponse* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<setMapGeoReferenceResponse>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const setMapGeoReferenceResponse& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const setMapGeoReferenceResponse& from) { setMapGeoReferenceResponse::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(setMapGeoReferenceResponse* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.setMapGeoReferenceResponse"; }
+
+ protected:
+  explicit setMapGeoReferenceResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  setMapGeoReferenceResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const setMapGeoReferenceResponse& from);
+  setMapGeoReferenceResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, setMapGeoReferenceResponse&& from) noexcept
+      : setMapGeoReferenceResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kXpcfGrpcReturnValueFieldNumber = 1,
+  };
+  // sint32 xpcfGrpcReturnValue = 1;
+  void clear_xpcfgrpcreturnvalue() ;
+  ::int32_t xpcfgrpcreturnvalue() const;
+  void set_xpcfgrpcreturnvalue(::int32_t value);
+
+  private:
+  ::int32_t _internal_xpcfgrpcreturnvalue() const;
+  void _internal_set_xpcfgrpcreturnvalue(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.setMapGeoReferenceResponse)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<0, 1,
+                                   0, 0,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const setMapGeoReferenceResponse& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::int32_t xpcfgrpcreturnvalue_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull setMapGeoReferenceResponse_class_data_;
+// -------------------------------------------------------------------
+
+class setMapGeoReferenceRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.setMapGeoReferenceRequest) */ {
+ public:
+  inline setMapGeoReferenceRequest() : setMapGeoReferenceRequest(nullptr) {}
+  ~setMapGeoReferenceRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(setMapGeoReferenceRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(setMapGeoReferenceRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR setMapGeoReferenceRequest(::google::protobuf::internal::ConstantInitialized);
+
+  inline setMapGeoReferenceRequest(const setMapGeoReferenceRequest& from) : setMapGeoReferenceRequest(nullptr, from) {}
+  inline setMapGeoReferenceRequest(setMapGeoReferenceRequest&& from) noexcept
+      : setMapGeoReferenceRequest(nullptr, ::std::move(from)) {}
+  inline setMapGeoReferenceRequest& operator=(const setMapGeoReferenceRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline setMapGeoReferenceRequest& operator=(setMapGeoReferenceRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const setMapGeoReferenceRequest& default_instance() {
+    return *reinterpret_cast<const setMapGeoReferenceRequest*>(
+        &_setMapGeoReferenceRequest_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 72;
+  friend void swap(setMapGeoReferenceRequest& a, setMapGeoReferenceRequest& b) { a.Swap(&b); }
+  inline void Swap(setMapGeoReferenceRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(setMapGeoReferenceRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  setMapGeoReferenceRequest* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<setMapGeoReferenceRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const setMapGeoReferenceRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const setMapGeoReferenceRequest& from) { setMapGeoReferenceRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(setMapGeoReferenceRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.setMapGeoReferenceRequest"; }
+
+ protected:
+  explicit setMapGeoReferenceRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  setMapGeoReferenceRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const setMapGeoReferenceRequest& from);
+  setMapGeoReferenceRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, setMapGeoReferenceRequest&& from) noexcept
+      : setMapGeoReferenceRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kAccessTokenFieldNumber = 2,
+    kMapUUIDFieldNumber = 3,
+    kGeoReferenceFieldNumber = 4,
+    kGrpcServerCompressionFormatFieldNumber = 1,
+  };
+  // string accessToken = 2;
+  void clear_accesstoken() ;
+  const ::std::string& accesstoken() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_accesstoken(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_accesstoken();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_accesstoken();
+  void set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_accesstoken() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_accesstoken(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
+
+  public:
+  // string mapUUID = 3;
+  void clear_mapuuid() ;
+  const ::std::string& mapuuid() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_mapuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_mapuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_mapuuid();
+  void set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_mapuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_mapuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_mapuuid();
+
+  public:
+  // bytes geoReference = 4;
+  void clear_georeference() ;
+  const ::std::string& georeference() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_georeference(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_georeference();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_georeference();
+  void set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_georeference() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_georeference(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_georeference();
+
+  public:
+  // int32 grpcServerCompressionFormat = 1;
+  void clear_grpcservercompressionformat() ;
+  ::int32_t grpcservercompressionformat() const;
+  void set_grpcservercompressionformat(::int32_t value);
+
+  private:
+  ::int32_t _internal_grpcservercompressionformat() const;
+  void _internal_set_grpcservercompressionformat(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.setMapGeoReferenceRequest)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<2, 4,
+                                   0, 66,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const setMapGeoReferenceRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr accesstoken_;
+    ::google::protobuf::internal::ArenaStringPtr mapuuid_;
+    ::google::protobuf::internal::ArenaStringPtr georeference_;
+    ::int32_t grpcservercompressionformat_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull setMapGeoReferenceRequest_class_data_;
+// -------------------------------------------------------------------
+
 class setCameraParameters_grpc1Response final : public ::google::protobuf::Message
 /* @@protoc_insertion_point(class_definition:grpcIFrontEnd.setCameraParameters_grpc1Response) */ {
  public:
@@ -3841,7 +4322,7 @@ class requestMapProcessingResponse final : public ::google::protobuf::Message
     return *reinterpret_cast<const requestMapProcessingResponse*>(
         &_requestMapProcessingResponse_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 57;
+  static constexpr int kIndexInFileMessages = 61;
   friend void swap(requestMapProcessingResponse& a, requestMapProcessingResponse& b) { a.Swap(&b); }
   inline void Swap(requestMapProcessingResponse* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -4032,7 +4513,7 @@ class requestMapProcessingRequest final : public ::google::protobuf::Message
     return *reinterpret_cast<const requestMapProcessingRequest*>(
         &_requestMapProcessingRequest_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 56;
+  static constexpr int kIndexInFileMessages = 60;
   friend void swap(requestMapProcessingRequest& a, requestMapProcessingRequest& b) { a.Swap(&b); }
   inline void Swap(requestMapProcessingRequest* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -4121,7 +4602,7 @@ class requestMapProcessingRequest final : public ::google::protobuf::Message
   // accessors -------------------------------------------------------
   enum : int {
     kAccessTokenFieldNumber = 2,
-    kMapUUIDFieldNumber = 3,
+    kMapOrImageUUIDFieldNumber = 3,
     kResultMapUUIDFieldNumber = 4,
     kGrpcServerCompressionFormatFieldNumber = 1,
     kProcessingTypeFieldNumber = 5,
@@ -4141,19 +4622,19 @@ class requestMapProcessingRequest final : public ::google::protobuf::Message
   ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
 
   public:
-  // string mapUUID = 3;
-  void clear_mapuuid() ;
-  const ::std::string& mapuuid() const;
+  // string mapOrImageUUID = 3;
+  void clear_maporimageuuid() ;
+  const ::std::string& maporimageuuid() const;
   template <typename Arg_ = const ::std::string&, typename... Args_>
-  void set_mapuuid(Arg_&& arg, Args_... args);
-  ::std::string* PROTOBUF_NONNULL mutable_mapuuid();
-  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_mapuuid();
-  void set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value);
+  void set_maporimageuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_maporimageuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_maporimageuuid();
+  void set_allocated_maporimageuuid(::std::string* PROTOBUF_NULLABLE value);
 
   private:
-  const ::std::string& _internal_mapuuid() const;
-  PROTOBUF_ALWAYS_INLINE void _internal_set_mapuuid(const ::std::string& value);
-  ::std::string* PROTOBUF_NONNULL _internal_mutable_mapuuid();
+  const ::std::string& _internal_maporimageuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_maporimageuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_maporimageuuid();
 
   public:
   // string resultMapUUID = 4;
@@ -4196,7 +4677,7 @@ class requestMapProcessingRequest final : public ::google::protobuf::Message
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
   static const ::google::protobuf::internal::TcParseTable<3, 5,
-                                   0, 81,
+                                   0, 88,
                                    2>
       _table_;
 
@@ -4218,7 +4699,7 @@ class requestMapProcessingRequest final : public ::google::protobuf::Message
     ::google::protobuf::internal::HasBits<1> _has_bits_;
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr accesstoken_;
-    ::google::protobuf::internal::ArenaStringPtr mapuuid_;
+    ::google::protobuf::internal::ArenaStringPtr maporimageuuid_;
     ::google::protobuf::internal::ArenaStringPtr resultmapuuid_;
     ::int32_t grpcservercompressionformat_;
     ::int32_t processingtype_;
@@ -4696,6 +5177,446 @@ class registerClientRequest final : public ::google::protobuf::Message
 };
 
 extern const ::google::protobuf::internal::ClassDataFull registerClientRequest_class_data_;
+// -------------------------------------------------------------------
+
+class isMapGeoReferencedResponse final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.isMapGeoReferencedResponse) */ {
+ public:
+  inline isMapGeoReferencedResponse() : isMapGeoReferencedResponse(nullptr) {}
+  ~isMapGeoReferencedResponse() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(isMapGeoReferencedResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(isMapGeoReferencedResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR isMapGeoReferencedResponse(::google::protobuf::internal::ConstantInitialized);
+
+  inline isMapGeoReferencedResponse(const isMapGeoReferencedResponse& from) : isMapGeoReferencedResponse(nullptr, from) {}
+  inline isMapGeoReferencedResponse(isMapGeoReferencedResponse&& from) noexcept
+      : isMapGeoReferencedResponse(nullptr, ::std::move(from)) {}
+  inline isMapGeoReferencedResponse& operator=(const isMapGeoReferencedResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline isMapGeoReferencedResponse& operator=(isMapGeoReferencedResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const isMapGeoReferencedResponse& default_instance() {
+    return *reinterpret_cast<const isMapGeoReferencedResponse*>(
+        &_isMapGeoReferencedResponse_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 77;
+  friend void swap(isMapGeoReferencedResponse& a, isMapGeoReferencedResponse& b) { a.Swap(&b); }
+  inline void Swap(isMapGeoReferencedResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(isMapGeoReferencedResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  isMapGeoReferencedResponse* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<isMapGeoReferencedResponse>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const isMapGeoReferencedResponse& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const isMapGeoReferencedResponse& from) { isMapGeoReferencedResponse::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(isMapGeoReferencedResponse* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.isMapGeoReferencedResponse"; }
+
+ protected:
+  explicit isMapGeoReferencedResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  isMapGeoReferencedResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const isMapGeoReferencedResponse& from);
+  isMapGeoReferencedResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, isMapGeoReferencedResponse&& from) noexcept
+      : isMapGeoReferencedResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kIsGeoReferencedFieldNumber = 1,
+    kXpcfGrpcReturnValueFieldNumber = 2,
+  };
+  // bool isGeoReferenced = 1;
+  void clear_isgeoreferenced() ;
+  bool isgeoreferenced() const;
+  void set_isgeoreferenced(bool value);
+
+  private:
+  bool _internal_isgeoreferenced() const;
+  void _internal_set_isgeoreferenced(bool value);
+
+  public:
+  // sint32 xpcfGrpcReturnValue = 2;
+  void clear_xpcfgrpcreturnvalue() ;
+  ::int32_t xpcfgrpcreturnvalue() const;
+  void set_xpcfgrpcreturnvalue(::int32_t value);
+
+  private:
+  ::int32_t _internal_xpcfgrpcreturnvalue() const;
+  void _internal_set_xpcfgrpcreturnvalue(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.isMapGeoReferencedResponse)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<1, 2,
+                                   0, 0,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const isMapGeoReferencedResponse& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    bool isgeoreferenced_;
+    ::int32_t xpcfgrpcreturnvalue_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull isMapGeoReferencedResponse_class_data_;
+// -------------------------------------------------------------------
+
+class isMapGeoReferencedRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.isMapGeoReferencedRequest) */ {
+ public:
+  inline isMapGeoReferencedRequest() : isMapGeoReferencedRequest(nullptr) {}
+  ~isMapGeoReferencedRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(isMapGeoReferencedRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(isMapGeoReferencedRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR isMapGeoReferencedRequest(::google::protobuf::internal::ConstantInitialized);
+
+  inline isMapGeoReferencedRequest(const isMapGeoReferencedRequest& from) : isMapGeoReferencedRequest(nullptr, from) {}
+  inline isMapGeoReferencedRequest(isMapGeoReferencedRequest&& from) noexcept
+      : isMapGeoReferencedRequest(nullptr, ::std::move(from)) {}
+  inline isMapGeoReferencedRequest& operator=(const isMapGeoReferencedRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline isMapGeoReferencedRequest& operator=(isMapGeoReferencedRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const isMapGeoReferencedRequest& default_instance() {
+    return *reinterpret_cast<const isMapGeoReferencedRequest*>(
+        &_isMapGeoReferencedRequest_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 76;
+  friend void swap(isMapGeoReferencedRequest& a, isMapGeoReferencedRequest& b) { a.Swap(&b); }
+  inline void Swap(isMapGeoReferencedRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(isMapGeoReferencedRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  isMapGeoReferencedRequest* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<isMapGeoReferencedRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const isMapGeoReferencedRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const isMapGeoReferencedRequest& from) { isMapGeoReferencedRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(isMapGeoReferencedRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.isMapGeoReferencedRequest"; }
+
+ protected:
+  explicit isMapGeoReferencedRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  isMapGeoReferencedRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const isMapGeoReferencedRequest& from);
+  isMapGeoReferencedRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, isMapGeoReferencedRequest&& from) noexcept
+      : isMapGeoReferencedRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kAccessTokenFieldNumber = 2,
+    kMapUUIDFieldNumber = 3,
+    kGrpcServerCompressionFormatFieldNumber = 1,
+    kIsGeoReferencedFieldNumber = 4,
+  };
+  // string accessToken = 2;
+  void clear_accesstoken() ;
+  const ::std::string& accesstoken() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_accesstoken(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_accesstoken();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_accesstoken();
+  void set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_accesstoken() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_accesstoken(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
+
+  public:
+  // string mapUUID = 3;
+  void clear_mapuuid() ;
+  const ::std::string& mapuuid() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_mapuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_mapuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_mapuuid();
+  void set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_mapuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_mapuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_mapuuid();
+
+  public:
+  // int32 grpcServerCompressionFormat = 1;
+  void clear_grpcservercompressionformat() ;
+  ::int32_t grpcservercompressionformat() const;
+  void set_grpcservercompressionformat(::int32_t value);
+
+  private:
+  ::int32_t _internal_grpcservercompressionformat() const;
+  void _internal_set_grpcservercompressionformat(::int32_t value);
+
+  public:
+  // bool isGeoReferenced = 4;
+  void clear_isgeoreferenced() ;
+  bool isgeoreferenced() const;
+  void set_isgeoreferenced(bool value);
+
+  private:
+  bool _internal_isgeoreferenced() const;
+  void _internal_set_isgeoreferenced(bool value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.isMapGeoReferencedRequest)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<2, 4,
+                                   0, 66,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const isMapGeoReferencedRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr accesstoken_;
+    ::google::protobuf::internal::ArenaStringPtr mapuuid_;
+    ::int32_t grpcservercompressionformat_;
+    bool isgeoreferenced_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull isMapGeoReferencedRequest_class_data_;
 // -------------------------------------------------------------------
 
 class init_grpc1Response final : public ::google::protobuf::Message
@@ -5597,7 +6518,7 @@ class importMapFromFormatResponse final : public ::google::protobuf::Message
     return *reinterpret_cast<const importMapFromFormatResponse*>(
         &_importMapFromFormatResponse_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 67;
+  static constexpr int kIndexInFileMessages = 71;
   friend void swap(importMapFromFormatResponse& a, importMapFromFormatResponse& b) { a.Swap(&b); }
   inline void Swap(importMapFromFormatResponse* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -5788,7 +6709,7 @@ class importMapFromFormatRequest final : public ::google::protobuf::Message
     return *reinterpret_cast<const importMapFromFormatRequest*>(
         &_importMapFromFormatRequest_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 66;
+  static constexpr int kIndexInFileMessages = 70;
   friend void swap(importMapFromFormatRequest& a, importMapFromFormatRequest& b) { a.Swap(&b); }
   inline void Swap(importMapFromFormatRequest* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -8524,7 +9445,7 @@ class getMapProcessingStatusResponse final : public ::google::protobuf::Message
     return *reinterpret_cast<const getMapProcessingStatusResponse*>(
         &_getMapProcessingStatusResponse_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 59;
+  static constexpr int kIndexInFileMessages = 63;
   friend void swap(getMapProcessingStatusResponse& a, getMapProcessingStatusResponse& b) { a.Swap(&b); }
   inline void Swap(getMapProcessingStatusResponse* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -8751,7 +9672,7 @@ class getMapProcessingStatusRequest final : public ::google::protobuf::Message
     return *reinterpret_cast<const getMapProcessingStatusRequest*>(
         &_getMapProcessingStatusRequest_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 58;
+  static constexpr int kIndexInFileMessages = 62;
   friend void swap(getMapProcessingStatusRequest& a, getMapProcessingStatusRequest& b) { a.Swap(&b); }
   inline void Swap(getMapProcessingStatusRequest* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -9012,7 +9933,7 @@ class getMapProcessingDataResponse final : public ::google::protobuf::Message
     return *reinterpret_cast<const getMapProcessingDataResponse*>(
         &_getMapProcessingDataResponse_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 61;
+  static constexpr int kIndexInFileMessages = 65;
   friend void swap(getMapProcessingDataResponse& a, getMapProcessingDataResponse& b) { a.Swap(&b); }
   inline void Swap(getMapProcessingDataResponse* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -9237,7 +10158,7 @@ class getMapProcessingDataRequest final : public ::google::protobuf::Message
     return *reinterpret_cast<const getMapProcessingDataRequest*>(
         &_getMapProcessingDataRequest_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 60;
+  static constexpr int kIndexInFileMessages = 64;
   friend void swap(getMapProcessingDataRequest& a, getMapProcessingDataRequest& b) { a.Swap(&b); }
   inline void Swap(getMapProcessingDataRequest* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -9586,11 +10507,12 @@ class getMapInfoResponse final : public ::google::protobuf::Message
   enum : int {
     kVersionFieldNumber = 1,
     kMapProcessingHistoryFieldNumber = 6,
+    kGeoReferenceFieldNumber = 7,
     kGlobalDescriptorTypeFieldNumber = 2,
     kDescriptorTypeFieldNumber = 3,
     kDataSizeFieldNumber = 4,
     kAreImageSavedFieldNumber = 5,
-    kXpcfGrpcReturnValueFieldNumber = 7,
+    kXpcfGrpcReturnValueFieldNumber = 8,
   };
   // string version = 1;
   void clear_version() ;
@@ -9620,6 +10542,21 @@ class getMapInfoResponse final : public ::google::protobuf::Message
   const ::std::string& _internal_mapprocessinghistory() const;
   PROTOBUF_ALWAYS_INLINE void _internal_set_mapprocessinghistory(const ::std::string& value);
   ::std::string* PROTOBUF_NONNULL _internal_mutable_mapprocessinghistory();
+
+  public:
+  // bytes geoReference = 7;
+  void clear_georeference() ;
+  const ::std::string& georeference() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_georeference(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_georeference();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_georeference();
+  void set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_georeference() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_georeference(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_georeference();
 
   public:
   // sint32 globalDescriptorType = 2;
@@ -9662,7 +10599,7 @@ class getMapInfoResponse final : public ::google::protobuf::Message
   void _internal_set_areimagesaved(bool value);
 
   public:
-  // sint32 xpcfGrpcReturnValue = 7;
+  // sint32 xpcfGrpcReturnValue = 8;
   void clear_xpcfgrpcreturnvalue() ;
   ::int32_t xpcfgrpcreturnvalue() const;
   void set_xpcfgrpcreturnvalue(::int32_t value);
@@ -9676,8 +10613,8 @@ class getMapInfoResponse final : public ::google::protobuf::Message
  private:
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
-  static const ::google::protobuf::internal::TcParseTable<3, 7,
-                                   0, 48,
+  static const ::google::protobuf::internal::TcParseTable<3, 8,
+                                   0, 56,
                                    2>
       _table_;
 
@@ -9700,6 +10637,7 @@ class getMapInfoResponse final : public ::google::protobuf::Message
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr version_;
     ::google::protobuf::internal::ArenaStringPtr mapprocessinghistory_;
+    ::google::protobuf::internal::ArenaStringPtr georeference_;
     ::int32_t globaldescriptortype_;
     ::int32_t descriptortype_;
     ::uint32_t datasize_;
@@ -9861,6 +10799,7 @@ class getMapInfoRequest final : public ::google::protobuf::Message
     kMapUUIDFieldNumber = 3,
     kVersionFieldNumber = 4,
     kMapProcessingHistoryFieldNumber = 9,
+    kGeoReferenceFieldNumber = 10,
     kGrpcServerCompressionFormatFieldNumber = 1,
     kGlobalDescriptorTypeFieldNumber = 5,
     kDescriptorTypeFieldNumber = 6,
@@ -9927,6 +10866,21 @@ class getMapInfoRequest final : public ::google::protobuf::Message
   ::std::string* PROTOBUF_NONNULL _internal_mutable_mapprocessinghistory();
 
   public:
+  // bytes geoReference = 10;
+  void clear_georeference() ;
+  const ::std::string& georeference() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_georeference(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_georeference();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_georeference();
+  void set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_georeference() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_georeference(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_georeference();
+
+  public:
   // int32 grpcServerCompressionFormat = 1;
   void clear_grpcservercompressionformat() ;
   ::int32_t grpcservercompressionformat() const;
@@ -9981,7 +10935,7 @@ class getMapInfoRequest final : public ::google::protobuf::Message
  private:
   class _Internal;
   friend class ::google::protobuf::internal::TcParser;
-  static const ::google::protobuf::internal::TcParseTable<4, 9,
+  static const ::google::protobuf::internal::TcParseTable<4, 10,
                                    0, 73,
                                    2>
       _table_;
@@ -10007,6 +10961,7 @@ class getMapInfoRequest final : public ::google::protobuf::Message
     ::google::protobuf::internal::ArenaStringPtr mapuuid_;
     ::google::protobuf::internal::ArenaStringPtr version_;
     ::google::protobuf::internal::ArenaStringPtr mapprocessinghistory_;
+    ::google::protobuf::internal::ArenaStringPtr georeference_;
     ::int32_t grpcservercompressionformat_;
     ::int32_t globaldescriptortype_;
     ::int32_t descriptortype_;
@@ -10019,6 +10974,920 @@ class getMapInfoRequest final : public ::google::protobuf::Message
 };
 
 extern const ::google::protobuf::internal::ClassDataFull getMapInfoRequest_class_data_;
+// -------------------------------------------------------------------
+
+class getMapGeoReferenceResponse final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.getMapGeoReferenceResponse) */ {
+ public:
+  inline getMapGeoReferenceResponse() : getMapGeoReferenceResponse(nullptr) {}
+  ~getMapGeoReferenceResponse() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(getMapGeoReferenceResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(getMapGeoReferenceResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR getMapGeoReferenceResponse(::google::protobuf::internal::ConstantInitialized);
+
+  inline getMapGeoReferenceResponse(const getMapGeoReferenceResponse& from) : getMapGeoReferenceResponse(nullptr, from) {}
+  inline getMapGeoReferenceResponse(getMapGeoReferenceResponse&& from) noexcept
+      : getMapGeoReferenceResponse(nullptr, ::std::move(from)) {}
+  inline getMapGeoReferenceResponse& operator=(const getMapGeoReferenceResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline getMapGeoReferenceResponse& operator=(getMapGeoReferenceResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const getMapGeoReferenceResponse& default_instance() {
+    return *reinterpret_cast<const getMapGeoReferenceResponse*>(
+        &_getMapGeoReferenceResponse_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 75;
+  friend void swap(getMapGeoReferenceResponse& a, getMapGeoReferenceResponse& b) { a.Swap(&b); }
+  inline void Swap(getMapGeoReferenceResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(getMapGeoReferenceResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  getMapGeoReferenceResponse* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<getMapGeoReferenceResponse>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const getMapGeoReferenceResponse& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const getMapGeoReferenceResponse& from) { getMapGeoReferenceResponse::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(getMapGeoReferenceResponse* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.getMapGeoReferenceResponse"; }
+
+ protected:
+  explicit getMapGeoReferenceResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  getMapGeoReferenceResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const getMapGeoReferenceResponse& from);
+  getMapGeoReferenceResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, getMapGeoReferenceResponse&& from) noexcept
+      : getMapGeoReferenceResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kGeoReferenceFieldNumber = 1,
+    kXpcfGrpcReturnValueFieldNumber = 2,
+  };
+  // bytes geoReference = 1;
+  void clear_georeference() ;
+  const ::std::string& georeference() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_georeference(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_georeference();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_georeference();
+  void set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_georeference() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_georeference(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_georeference();
+
+  public:
+  // sint32 xpcfGrpcReturnValue = 2;
+  void clear_xpcfgrpcreturnvalue() ;
+  ::int32_t xpcfgrpcreturnvalue() const;
+  void set_xpcfgrpcreturnvalue(::int32_t value);
+
+  private:
+  ::int32_t _internal_xpcfgrpcreturnvalue() const;
+  void _internal_set_xpcfgrpcreturnvalue(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.getMapGeoReferenceResponse)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<1, 2,
+                                   0, 0,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const getMapGeoReferenceResponse& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr georeference_;
+    ::int32_t xpcfgrpcreturnvalue_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull getMapGeoReferenceResponse_class_data_;
+// -------------------------------------------------------------------
+
+class getMapGeoReferenceRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.getMapGeoReferenceRequest) */ {
+ public:
+  inline getMapGeoReferenceRequest() : getMapGeoReferenceRequest(nullptr) {}
+  ~getMapGeoReferenceRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(getMapGeoReferenceRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(getMapGeoReferenceRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR getMapGeoReferenceRequest(::google::protobuf::internal::ConstantInitialized);
+
+  inline getMapGeoReferenceRequest(const getMapGeoReferenceRequest& from) : getMapGeoReferenceRequest(nullptr, from) {}
+  inline getMapGeoReferenceRequest(getMapGeoReferenceRequest&& from) noexcept
+      : getMapGeoReferenceRequest(nullptr, ::std::move(from)) {}
+  inline getMapGeoReferenceRequest& operator=(const getMapGeoReferenceRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline getMapGeoReferenceRequest& operator=(getMapGeoReferenceRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const getMapGeoReferenceRequest& default_instance() {
+    return *reinterpret_cast<const getMapGeoReferenceRequest*>(
+        &_getMapGeoReferenceRequest_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 74;
+  friend void swap(getMapGeoReferenceRequest& a, getMapGeoReferenceRequest& b) { a.Swap(&b); }
+  inline void Swap(getMapGeoReferenceRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(getMapGeoReferenceRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  getMapGeoReferenceRequest* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<getMapGeoReferenceRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const getMapGeoReferenceRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const getMapGeoReferenceRequest& from) { getMapGeoReferenceRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(getMapGeoReferenceRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.getMapGeoReferenceRequest"; }
+
+ protected:
+  explicit getMapGeoReferenceRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  getMapGeoReferenceRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const getMapGeoReferenceRequest& from);
+  getMapGeoReferenceRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, getMapGeoReferenceRequest&& from) noexcept
+      : getMapGeoReferenceRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kAccessTokenFieldNumber = 2,
+    kMapUUIDFieldNumber = 3,
+    kGeoReferenceFieldNumber = 4,
+    kGrpcServerCompressionFormatFieldNumber = 1,
+  };
+  // string accessToken = 2;
+  void clear_accesstoken() ;
+  const ::std::string& accesstoken() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_accesstoken(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_accesstoken();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_accesstoken();
+  void set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_accesstoken() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_accesstoken(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
+
+  public:
+  // string mapUUID = 3;
+  void clear_mapuuid() ;
+  const ::std::string& mapuuid() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_mapuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_mapuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_mapuuid();
+  void set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_mapuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_mapuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_mapuuid();
+
+  public:
+  // bytes geoReference = 4;
+  void clear_georeference() ;
+  const ::std::string& georeference() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_georeference(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_georeference();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_georeference();
+  void set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_georeference() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_georeference(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_georeference();
+
+  public:
+  // int32 grpcServerCompressionFormat = 1;
+  void clear_grpcservercompressionformat() ;
+  ::int32_t grpcservercompressionformat() const;
+  void set_grpcservercompressionformat(::int32_t value);
+
+  private:
+  ::int32_t _internal_grpcservercompressionformat() const;
+  void _internal_set_grpcservercompressionformat(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.getMapGeoReferenceRequest)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<2, 4,
+                                   0, 66,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const getMapGeoReferenceRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr accesstoken_;
+    ::google::protobuf::internal::ArenaStringPtr mapuuid_;
+    ::google::protobuf::internal::ArenaStringPtr georeference_;
+    ::int32_t grpcservercompressionformat_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull getMapGeoReferenceRequest_class_data_;
+// -------------------------------------------------------------------
+
+class getExtractImagesFromVideoStatusResponse final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.getExtractImagesFromVideoStatusResponse) */ {
+ public:
+  inline getExtractImagesFromVideoStatusResponse() : getExtractImagesFromVideoStatusResponse(nullptr) {}
+  ~getExtractImagesFromVideoStatusResponse() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(getExtractImagesFromVideoStatusResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(getExtractImagesFromVideoStatusResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR getExtractImagesFromVideoStatusResponse(::google::protobuf::internal::ConstantInitialized);
+
+  inline getExtractImagesFromVideoStatusResponse(const getExtractImagesFromVideoStatusResponse& from) : getExtractImagesFromVideoStatusResponse(nullptr, from) {}
+  inline getExtractImagesFromVideoStatusResponse(getExtractImagesFromVideoStatusResponse&& from) noexcept
+      : getExtractImagesFromVideoStatusResponse(nullptr, ::std::move(from)) {}
+  inline getExtractImagesFromVideoStatusResponse& operator=(const getExtractImagesFromVideoStatusResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline getExtractImagesFromVideoStatusResponse& operator=(getExtractImagesFromVideoStatusResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const getExtractImagesFromVideoStatusResponse& default_instance() {
+    return *reinterpret_cast<const getExtractImagesFromVideoStatusResponse*>(
+        &_getExtractImagesFromVideoStatusResponse_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 59;
+  friend void swap(getExtractImagesFromVideoStatusResponse& a, getExtractImagesFromVideoStatusResponse& b) { a.Swap(&b); }
+  inline void Swap(getExtractImagesFromVideoStatusResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(getExtractImagesFromVideoStatusResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  getExtractImagesFromVideoStatusResponse* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<getExtractImagesFromVideoStatusResponse>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const getExtractImagesFromVideoStatusResponse& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const getExtractImagesFromVideoStatusResponse& from) { getExtractImagesFromVideoStatusResponse::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(getExtractImagesFromVideoStatusResponse* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.getExtractImagesFromVideoStatusResponse"; }
+
+ protected:
+  explicit getExtractImagesFromVideoStatusResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  getExtractImagesFromVideoStatusResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const getExtractImagesFromVideoStatusResponse& from);
+  getExtractImagesFromVideoStatusResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, getExtractImagesFromVideoStatusResponse&& from) noexcept
+      : getExtractImagesFromVideoStatusResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kStatusFieldNumber = 1,
+    kProgressFieldNumber = 2,
+    kXpcfGrpcReturnValueFieldNumber = 3,
+  };
+  // sint32 status = 1;
+  void clear_status() ;
+  ::int32_t status() const;
+  void set_status(::int32_t value);
+
+  private:
+  ::int32_t _internal_status() const;
+  void _internal_set_status(::int32_t value);
+
+  public:
+  // float progress = 2;
+  void clear_progress() ;
+  float progress() const;
+  void set_progress(float value);
+
+  private:
+  float _internal_progress() const;
+  void _internal_set_progress(float value);
+
+  public:
+  // sint32 xpcfGrpcReturnValue = 3;
+  void clear_xpcfgrpcreturnvalue() ;
+  ::int32_t xpcfgrpcreturnvalue() const;
+  void set_xpcfgrpcreturnvalue(::int32_t value);
+
+  private:
+  ::int32_t _internal_xpcfgrpcreturnvalue() const;
+  void _internal_set_xpcfgrpcreturnvalue(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.getExtractImagesFromVideoStatusResponse)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<2, 3,
+                                   0, 0,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const getExtractImagesFromVideoStatusResponse& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::int32_t status_;
+    float progress_;
+    ::int32_t xpcfgrpcreturnvalue_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull getExtractImagesFromVideoStatusResponse_class_data_;
+// -------------------------------------------------------------------
+
+class getExtractImagesFromVideoStatusRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest) */ {
+ public:
+  inline getExtractImagesFromVideoStatusRequest() : getExtractImagesFromVideoStatusRequest(nullptr) {}
+  ~getExtractImagesFromVideoStatusRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(getExtractImagesFromVideoStatusRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(getExtractImagesFromVideoStatusRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR getExtractImagesFromVideoStatusRequest(::google::protobuf::internal::ConstantInitialized);
+
+  inline getExtractImagesFromVideoStatusRequest(const getExtractImagesFromVideoStatusRequest& from) : getExtractImagesFromVideoStatusRequest(nullptr, from) {}
+  inline getExtractImagesFromVideoStatusRequest(getExtractImagesFromVideoStatusRequest&& from) noexcept
+      : getExtractImagesFromVideoStatusRequest(nullptr, ::std::move(from)) {}
+  inline getExtractImagesFromVideoStatusRequest& operator=(const getExtractImagesFromVideoStatusRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline getExtractImagesFromVideoStatusRequest& operator=(getExtractImagesFromVideoStatusRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const getExtractImagesFromVideoStatusRequest& default_instance() {
+    return *reinterpret_cast<const getExtractImagesFromVideoStatusRequest*>(
+        &_getExtractImagesFromVideoStatusRequest_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 58;
+  friend void swap(getExtractImagesFromVideoStatusRequest& a, getExtractImagesFromVideoStatusRequest& b) { a.Swap(&b); }
+  inline void Swap(getExtractImagesFromVideoStatusRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(getExtractImagesFromVideoStatusRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  getExtractImagesFromVideoStatusRequest* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<getExtractImagesFromVideoStatusRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const getExtractImagesFromVideoStatusRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const getExtractImagesFromVideoStatusRequest& from) { getExtractImagesFromVideoStatusRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(getExtractImagesFromVideoStatusRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.getExtractImagesFromVideoStatusRequest"; }
+
+ protected:
+  explicit getExtractImagesFromVideoStatusRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  getExtractImagesFromVideoStatusRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const getExtractImagesFromVideoStatusRequest& from);
+  getExtractImagesFromVideoStatusRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, getExtractImagesFromVideoStatusRequest&& from) noexcept
+      : getExtractImagesFromVideoStatusRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kAccessTokenFieldNumber = 2,
+    kImageUUIDFieldNumber = 3,
+    kGrpcServerCompressionFormatFieldNumber = 1,
+    kStatusFieldNumber = 4,
+    kProgressFieldNumber = 5,
+  };
+  // string accessToken = 2;
+  void clear_accesstoken() ;
+  const ::std::string& accesstoken() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_accesstoken(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_accesstoken();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_accesstoken();
+  void set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_accesstoken() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_accesstoken(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
+
+  public:
+  // string imageUUID = 3;
+  void clear_imageuuid() ;
+  const ::std::string& imageuuid() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_imageuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_imageuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_imageuuid();
+  void set_allocated_imageuuid(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_imageuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_imageuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_imageuuid();
+
+  public:
+  // int32 grpcServerCompressionFormat = 1;
+  void clear_grpcservercompressionformat() ;
+  ::int32_t grpcservercompressionformat() const;
+  void set_grpcservercompressionformat(::int32_t value);
+
+  private:
+  ::int32_t _internal_grpcservercompressionformat() const;
+  void _internal_set_grpcservercompressionformat(::int32_t value);
+
+  public:
+  // sint32 status = 4;
+  void clear_status() ;
+  ::int32_t status() const;
+  void set_status(::int32_t value);
+
+  private:
+  ::int32_t _internal_status() const;
+  void _internal_set_status(::int32_t value);
+
+  public:
+  // float progress = 5;
+  void clear_progress() ;
+  float progress() const;
+  void set_progress(float value);
+
+  private:
+  float _internal_progress() const;
+  void _internal_set_progress(float value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<3, 5,
+                                   0, 81,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const getExtractImagesFromVideoStatusRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr accesstoken_;
+    ::google::protobuf::internal::ArenaStringPtr imageuuid_;
+    ::int32_t grpcservercompressionformat_;
+    ::int32_t status_;
+    float progress_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull getExtractImagesFromVideoStatusRequest_class_data_;
 // -------------------------------------------------------------------
 
 class getDeviceInfoResponse final : public ::google::protobuf::Message
@@ -11925,6 +13794,456 @@ class getClientInfoForMapRequest final : public ::google::protobuf::Message
 extern const ::google::protobuf::internal::ClassDataFull getClientInfoForMapRequest_class_data_;
 // -------------------------------------------------------------------
 
+class getClientGeoPoseResponse final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.getClientGeoPoseResponse) */ {
+ public:
+  inline getClientGeoPoseResponse() : getClientGeoPoseResponse(nullptr) {}
+  ~getClientGeoPoseResponse() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(getClientGeoPoseResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(getClientGeoPoseResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR getClientGeoPoseResponse(::google::protobuf::internal::ConstantInitialized);
+
+  inline getClientGeoPoseResponse(const getClientGeoPoseResponse& from) : getClientGeoPoseResponse(nullptr, from) {}
+  inline getClientGeoPoseResponse(getClientGeoPoseResponse&& from) noexcept
+      : getClientGeoPoseResponse(nullptr, ::std::move(from)) {}
+  inline getClientGeoPoseResponse& operator=(const getClientGeoPoseResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline getClientGeoPoseResponse& operator=(getClientGeoPoseResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const getClientGeoPoseResponse& default_instance() {
+    return *reinterpret_cast<const getClientGeoPoseResponse*>(
+        &_getClientGeoPoseResponse_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 79;
+  friend void swap(getClientGeoPoseResponse& a, getClientGeoPoseResponse& b) { a.Swap(&b); }
+  inline void Swap(getClientGeoPoseResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(getClientGeoPoseResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  getClientGeoPoseResponse* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<getClientGeoPoseResponse>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const getClientGeoPoseResponse& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const getClientGeoPoseResponse& from) { getClientGeoPoseResponse::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(getClientGeoPoseResponse* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.getClientGeoPoseResponse"; }
+
+ protected:
+  explicit getClientGeoPoseResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  getClientGeoPoseResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const getClientGeoPoseResponse& from);
+  getClientGeoPoseResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, getClientGeoPoseResponse&& from) noexcept
+      : getClientGeoPoseResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kGeoPoseFieldNumber = 1,
+    kXpcfGrpcReturnValueFieldNumber = 2,
+  };
+  // bytes geoPose = 1;
+  void clear_geopose() ;
+  const ::std::string& geopose() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_geopose(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_geopose();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_geopose();
+  void set_allocated_geopose(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_geopose() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_geopose(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_geopose();
+
+  public:
+  // sint32 xpcfGrpcReturnValue = 2;
+  void clear_xpcfgrpcreturnvalue() ;
+  ::int32_t xpcfgrpcreturnvalue() const;
+  void set_xpcfgrpcreturnvalue(::int32_t value);
+
+  private:
+  ::int32_t _internal_xpcfgrpcreturnvalue() const;
+  void _internal_set_xpcfgrpcreturnvalue(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.getClientGeoPoseResponse)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<1, 2,
+                                   0, 0,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const getClientGeoPoseResponse& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr geopose_;
+    ::int32_t xpcfgrpcreturnvalue_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull getClientGeoPoseResponse_class_data_;
+// -------------------------------------------------------------------
+
+class getClientGeoPoseRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.getClientGeoPoseRequest) */ {
+ public:
+  inline getClientGeoPoseRequest() : getClientGeoPoseRequest(nullptr) {}
+  ~getClientGeoPoseRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(getClientGeoPoseRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(getClientGeoPoseRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR getClientGeoPoseRequest(::google::protobuf::internal::ConstantInitialized);
+
+  inline getClientGeoPoseRequest(const getClientGeoPoseRequest& from) : getClientGeoPoseRequest(nullptr, from) {}
+  inline getClientGeoPoseRequest(getClientGeoPoseRequest&& from) noexcept
+      : getClientGeoPoseRequest(nullptr, ::std::move(from)) {}
+  inline getClientGeoPoseRequest& operator=(const getClientGeoPoseRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline getClientGeoPoseRequest& operator=(getClientGeoPoseRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const getClientGeoPoseRequest& default_instance() {
+    return *reinterpret_cast<const getClientGeoPoseRequest*>(
+        &_getClientGeoPoseRequest_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 78;
+  friend void swap(getClientGeoPoseRequest& a, getClientGeoPoseRequest& b) { a.Swap(&b); }
+  inline void Swap(getClientGeoPoseRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(getClientGeoPoseRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  getClientGeoPoseRequest* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<getClientGeoPoseRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const getClientGeoPoseRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const getClientGeoPoseRequest& from) { getClientGeoPoseRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(getClientGeoPoseRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.getClientGeoPoseRequest"; }
+
+ protected:
+  explicit getClientGeoPoseRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  getClientGeoPoseRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const getClientGeoPoseRequest& from);
+  getClientGeoPoseRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, getClientGeoPoseRequest&& from) noexcept
+      : getClientGeoPoseRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kAccessTokenFieldNumber = 2,
+    kClientUUIDFieldNumber = 3,
+    kGeoPoseFieldNumber = 4,
+    kGrpcServerCompressionFormatFieldNumber = 1,
+  };
+  // string accessToken = 2;
+  void clear_accesstoken() ;
+  const ::std::string& accesstoken() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_accesstoken(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_accesstoken();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_accesstoken();
+  void set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_accesstoken() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_accesstoken(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
+
+  public:
+  // string clientUUID = 3;
+  void clear_clientuuid() ;
+  const ::std::string& clientuuid() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_clientuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_clientuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_clientuuid();
+  void set_allocated_clientuuid(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_clientuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_clientuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_clientuuid();
+
+  public:
+  // bytes geoPose = 4;
+  void clear_geopose() ;
+  const ::std::string& geopose() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_geopose(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_geopose();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_geopose();
+  void set_allocated_geopose(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_geopose() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_geopose(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_geopose();
+
+  public:
+  // int32 grpcServerCompressionFormat = 1;
+  void clear_grpcservercompressionformat() ;
+  ::int32_t grpcservercompressionformat() const;
+  void set_grpcservercompressionformat(::int32_t value);
+
+  private:
+  ::int32_t _internal_grpcservercompressionformat() const;
+  void _internal_set_grpcservercompressionformat(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.getClientGeoPoseRequest)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<2, 4,
+                                   0, 67,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const getClientGeoPoseRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr accesstoken_;
+    ::google::protobuf::internal::ArenaStringPtr clientuuid_;
+    ::google::protobuf::internal::ArenaStringPtr geopose_;
+    ::int32_t grpcservercompressionformat_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull getClientGeoPoseRequest_class_data_;
+// -------------------------------------------------------------------
+
 class getCameraParametersResponse final : public ::google::protobuf::Message
 /* @@protoc_insertion_point(class_definition:grpcIFrontEnd.getCameraParametersResponse) */ {
  public:
@@ -12863,7 +15182,7 @@ class getAvailableMapExportImportFormatsResponse final : public ::google::protob
     return *reinterpret_cast<const getAvailableMapExportImportFormatsResponse*>(
         &_getAvailableMapExportImportFormatsResponse_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 63;
+  static constexpr int kIndexInFileMessages = 67;
   friend void swap(getAvailableMapExportImportFormatsResponse& a, getAvailableMapExportImportFormatsResponse& b) { a.Swap(&b); }
   inline void Swap(getAvailableMapExportImportFormatsResponse* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -13071,7 +15390,7 @@ class getAvailableMapExportImportFormatsRequest final : public ::google::protobu
     return *reinterpret_cast<const getAvailableMapExportImportFormatsRequest*>(
         &_getAvailableMapExportImportFormatsRequest_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 62;
+  static constexpr int kIndexInFileMessages = 66;
   friend void swap(getAvailableMapExportImportFormatsRequest& a, getAvailableMapExportImportFormatsRequest& b) { a.Swap(&b); }
   inline void Swap(getAvailableMapExportImportFormatsRequest* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -14107,6 +16426,473 @@ class getAllClientsUUIDRequest final : public ::google::protobuf::Message
 extern const ::google::protobuf::internal::ClassDataFull getAllClientsUUIDRequest_class_data_;
 // -------------------------------------------------------------------
 
+class extractImagesFromVideoResponse final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.extractImagesFromVideoResponse) */ {
+ public:
+  inline extractImagesFromVideoResponse() : extractImagesFromVideoResponse(nullptr) {}
+  ~extractImagesFromVideoResponse() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(extractImagesFromVideoResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(extractImagesFromVideoResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR extractImagesFromVideoResponse(::google::protobuf::internal::ConstantInitialized);
+
+  inline extractImagesFromVideoResponse(const extractImagesFromVideoResponse& from) : extractImagesFromVideoResponse(nullptr, from) {}
+  inline extractImagesFromVideoResponse(extractImagesFromVideoResponse&& from) noexcept
+      : extractImagesFromVideoResponse(nullptr, ::std::move(from)) {}
+  inline extractImagesFromVideoResponse& operator=(const extractImagesFromVideoResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline extractImagesFromVideoResponse& operator=(extractImagesFromVideoResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const extractImagesFromVideoResponse& default_instance() {
+    return *reinterpret_cast<const extractImagesFromVideoResponse*>(
+        &_extractImagesFromVideoResponse_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 57;
+  friend void swap(extractImagesFromVideoResponse& a, extractImagesFromVideoResponse& b) { a.Swap(&b); }
+  inline void Swap(extractImagesFromVideoResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(extractImagesFromVideoResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  extractImagesFromVideoResponse* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<extractImagesFromVideoResponse>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const extractImagesFromVideoResponse& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const extractImagesFromVideoResponse& from) { extractImagesFromVideoResponse::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(extractImagesFromVideoResponse* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.extractImagesFromVideoResponse"; }
+
+ protected:
+  explicit extractImagesFromVideoResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  extractImagesFromVideoResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const extractImagesFromVideoResponse& from);
+  extractImagesFromVideoResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, extractImagesFromVideoResponse&& from) noexcept
+      : extractImagesFromVideoResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kImageUUIDFieldNumber = 1,
+    kXpcfGrpcReturnValueFieldNumber = 2,
+  };
+  // string imageUUID = 1;
+  void clear_imageuuid() ;
+  const ::std::string& imageuuid() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_imageuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_imageuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_imageuuid();
+  void set_allocated_imageuuid(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_imageuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_imageuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_imageuuid();
+
+  public:
+  // sint32 xpcfGrpcReturnValue = 2;
+  void clear_xpcfgrpcreturnvalue() ;
+  ::int32_t xpcfgrpcreturnvalue() const;
+  void set_xpcfgrpcreturnvalue(::int32_t value);
+
+  private:
+  ::int32_t _internal_xpcfgrpcreturnvalue() const;
+  void _internal_set_xpcfgrpcreturnvalue(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.extractImagesFromVideoResponse)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<1, 2,
+                                   0, 62,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const extractImagesFromVideoResponse& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr imageuuid_;
+    ::int32_t xpcfgrpcreturnvalue_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull extractImagesFromVideoResponse_class_data_;
+// -------------------------------------------------------------------
+
+class extractImagesFromVideoRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:grpcIFrontEnd.extractImagesFromVideoRequest) */ {
+ public:
+  inline extractImagesFromVideoRequest() : extractImagesFromVideoRequest(nullptr) {}
+  ~extractImagesFromVideoRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(extractImagesFromVideoRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(extractImagesFromVideoRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit PROTOBUF_CONSTEXPR extractImagesFromVideoRequest(::google::protobuf::internal::ConstantInitialized);
+
+  inline extractImagesFromVideoRequest(const extractImagesFromVideoRequest& from) : extractImagesFromVideoRequest(nullptr, from) {}
+  inline extractImagesFromVideoRequest(extractImagesFromVideoRequest&& from) noexcept
+      : extractImagesFromVideoRequest(nullptr, ::std::move(from)) {}
+  inline extractImagesFromVideoRequest& operator=(const extractImagesFromVideoRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline extractImagesFromVideoRequest& operator=(extractImagesFromVideoRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL mutable_unknown_fields()
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  static const extractImagesFromVideoRequest& default_instance() {
+    return *reinterpret_cast<const extractImagesFromVideoRequest*>(
+        &_extractImagesFromVideoRequest_default_instance_);
+  }
+  static constexpr int kIndexInFileMessages = 56;
+  friend void swap(extractImagesFromVideoRequest& a, extractImagesFromVideoRequest& b) { a.Swap(&b); }
+  inline void Swap(extractImagesFromVideoRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(extractImagesFromVideoRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  extractImagesFromVideoRequest* PROTOBUF_NONNULL New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<extractImagesFromVideoRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const extractImagesFromVideoRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const extractImagesFromVideoRequest& from) { extractImagesFromVideoRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  ::size_t ByteSizeLong() const final;
+  ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  int GetCachedSize() const { return _impl_._cached_size_.Get(); }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(extractImagesFromVideoRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "grpcIFrontEnd.extractImagesFromVideoRequest"; }
+
+ protected:
+  explicit extractImagesFromVideoRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  extractImagesFromVideoRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const extractImagesFromVideoRequest& from);
+  extractImagesFromVideoRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, extractImagesFromVideoRequest&& from) noexcept
+      : extractImagesFromVideoRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_();
+
+  ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kAccessTokenFieldNumber = 2,
+    kVideoURLFieldNumber = 3,
+    kHeadersFieldNumber = 4,
+    kImageUUIDFieldNumber = 5,
+    kGrpcServerCompressionFormatFieldNumber = 1,
+  };
+  // string accessToken = 2;
+  void clear_accesstoken() ;
+  const ::std::string& accesstoken() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_accesstoken(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_accesstoken();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_accesstoken();
+  void set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_accesstoken() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_accesstoken(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_accesstoken();
+
+  public:
+  // string videoURL = 3;
+  void clear_videourl() ;
+  const ::std::string& videourl() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_videourl(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_videourl();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_videourl();
+  void set_allocated_videourl(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_videourl() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_videourl(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_videourl();
+
+  public:
+  // string headers = 4;
+  void clear_headers() ;
+  const ::std::string& headers() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_headers(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_headers();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_headers();
+  void set_allocated_headers(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_headers() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_headers(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_headers();
+
+  public:
+  // string imageUUID = 5;
+  void clear_imageuuid() ;
+  const ::std::string& imageuuid() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_imageuuid(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_imageuuid();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_imageuuid();
+  void set_allocated_imageuuid(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_imageuuid() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_imageuuid(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_imageuuid();
+
+  public:
+  // int32 grpcServerCompressionFormat = 1;
+  void clear_grpcservercompressionformat() ;
+  ::int32_t grpcservercompressionformat() const;
+  void set_grpcservercompressionformat(::int32_t value);
+
+  private:
+  ::int32_t _internal_grpcservercompressionformat() const;
+  void _internal_set_grpcservercompressionformat(::int32_t value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:grpcIFrontEnd.extractImagesFromVideoRequest)
+ private:
+  class _Internal;
+  friend class ::google::protobuf::internal::TcParser;
+  static const ::google::protobuf::internal::TcParseTable<3, 5,
+                                   0, 87,
+                                   2>
+      _table_;
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const extractImagesFromVideoRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr accesstoken_;
+    ::google::protobuf::internal::ArenaStringPtr videourl_;
+    ::google::protobuf::internal::ArenaStringPtr headers_;
+    ::google::protobuf::internal::ArenaStringPtr imageuuid_;
+    ::int32_t grpcservercompressionformat_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_grpcIFrontEndService_2eproto;
+};
+
+extern const ::google::protobuf::internal::ClassDataFull extractImagesFromVideoRequest_class_data_;
+// -------------------------------------------------------------------
+
 class exportMapToFormatResponse final : public ::google::protobuf::Message
 /* @@protoc_insertion_point(class_definition:grpcIFrontEnd.exportMapToFormatResponse) */ {
  public:
@@ -14162,7 +16948,7 @@ class exportMapToFormatResponse final : public ::google::protobuf::Message
     return *reinterpret_cast<const exportMapToFormatResponse*>(
         &_exportMapToFormatResponse_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 65;
+  static constexpr int kIndexInFileMessages = 69;
   friend void swap(exportMapToFormatResponse& a, exportMapToFormatResponse& b) { a.Swap(&b); }
   inline void Swap(exportMapToFormatResponse* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -14370,7 +17156,7 @@ class exportMapToFormatRequest final : public ::google::protobuf::Message
     return *reinterpret_cast<const exportMapToFormatRequest*>(
         &_exportMapToFormatRequest_default_instance_);
   }
-  static constexpr int kIndexInFileMessages = 64;
+  static constexpr int kIndexInFileMessages = 68;
   friend void swap(exportMapToFormatRequest& a, exportMapToFormatRequest& b) { a.Swap(&b); }
   inline void Swap(exportMapToFormatRequest* PROTOBUF_NONNULL other) {
     if (other == this) return;
@@ -23417,7 +26203,7 @@ inline void getPointCloudRequestResponse::_internal_set_xpcfgrpcreturnvalue(::in
 inline void getMapInfoRequest::clear_grpcservercompressionformat() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.grpcservercompressionformat_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000010U;
+  _impl_._has_bits_[0] &= ~0x00000020U;
 }
 inline ::int32_t getMapInfoRequest::grpcservercompressionformat() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoRequest.grpcServerCompressionFormat)
@@ -23425,7 +26211,7 @@ inline ::int32_t getMapInfoRequest::grpcservercompressionformat() const {
 }
 inline void getMapInfoRequest::set_grpcservercompressionformat(::int32_t value) {
   _internal_set_grpcservercompressionformat(value);
-  _impl_._has_bits_[0] |= 0x00000010U;
+  _impl_._has_bits_[0] |= 0x00000020U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoRequest.grpcServerCompressionFormat)
 }
 inline ::int32_t getMapInfoRequest::_internal_grpcservercompressionformat() const {
@@ -23636,7 +26422,7 @@ inline void getMapInfoRequest::set_allocated_version(::std::string* PROTOBUF_NUL
 inline void getMapInfoRequest::clear_globaldescriptortype() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.globaldescriptortype_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000020U;
+  _impl_._has_bits_[0] &= ~0x00000040U;
 }
 inline ::int32_t getMapInfoRequest::globaldescriptortype() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoRequest.globalDescriptorType)
@@ -23644,7 +26430,7 @@ inline ::int32_t getMapInfoRequest::globaldescriptortype() const {
 }
 inline void getMapInfoRequest::set_globaldescriptortype(::int32_t value) {
   _internal_set_globaldescriptortype(value);
-  _impl_._has_bits_[0] |= 0x00000020U;
+  _impl_._has_bits_[0] |= 0x00000040U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoRequest.globalDescriptorType)
 }
 inline ::int32_t getMapInfoRequest::_internal_globaldescriptortype() const {
@@ -23660,7 +26446,7 @@ inline void getMapInfoRequest::_internal_set_globaldescriptortype(::int32_t valu
 inline void getMapInfoRequest::clear_descriptortype() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.descriptortype_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000040U;
+  _impl_._has_bits_[0] &= ~0x00000080U;
 }
 inline ::int32_t getMapInfoRequest::descriptortype() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoRequest.descriptorType)
@@ -23668,7 +26454,7 @@ inline ::int32_t getMapInfoRequest::descriptortype() const {
 }
 inline void getMapInfoRequest::set_descriptortype(::int32_t value) {
   _internal_set_descriptortype(value);
-  _impl_._has_bits_[0] |= 0x00000040U;
+  _impl_._has_bits_[0] |= 0x00000080U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoRequest.descriptorType)
 }
 inline ::int32_t getMapInfoRequest::_internal_descriptortype() const {
@@ -23684,7 +26470,7 @@ inline void getMapInfoRequest::_internal_set_descriptortype(::int32_t value) {
 inline void getMapInfoRequest::clear_datasize() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.datasize_ = 0u;
-  _impl_._has_bits_[0] &= ~0x00000080U;
+  _impl_._has_bits_[0] &= ~0x00000100U;
 }
 inline ::uint32_t getMapInfoRequest::datasize() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoRequest.dataSize)
@@ -23692,7 +26478,7 @@ inline ::uint32_t getMapInfoRequest::datasize() const {
 }
 inline void getMapInfoRequest::set_datasize(::uint32_t value) {
   _internal_set_datasize(value);
-  _impl_._has_bits_[0] |= 0x00000080U;
+  _impl_._has_bits_[0] |= 0x00000100U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoRequest.dataSize)
 }
 inline ::uint32_t getMapInfoRequest::_internal_datasize() const {
@@ -23708,7 +26494,7 @@ inline void getMapInfoRequest::_internal_set_datasize(::uint32_t value) {
 inline void getMapInfoRequest::clear_areimagesaved() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.areimagesaved_ = false;
-  _impl_._has_bits_[0] &= ~0x00000100U;
+  _impl_._has_bits_[0] &= ~0x00000200U;
 }
 inline bool getMapInfoRequest::areimagesaved() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoRequest.areImageSaved)
@@ -23716,7 +26502,7 @@ inline bool getMapInfoRequest::areimagesaved() const {
 }
 inline void getMapInfoRequest::set_areimagesaved(bool value) {
   _internal_set_areimagesaved(value);
-  _impl_._has_bits_[0] |= 0x00000100U;
+  _impl_._has_bits_[0] |= 0x00000200U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoRequest.areImageSaved)
 }
 inline bool getMapInfoRequest::_internal_areimagesaved() const {
@@ -23793,6 +26579,71 @@ inline void getMapInfoRequest::set_allocated_mapprocessinghistory(::std::string*
   // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapInfoRequest.mapProcessingHistory)
 }
 
+// bytes geoReference = 10;
+inline void getMapInfoRequest::clear_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.georeference_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000010U;
+}
+inline const ::std::string& getMapInfoRequest::georeference() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoRequest.geoReference)
+  return _internal_georeference();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getMapInfoRequest::set_georeference(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000010U;
+  _impl_.georeference_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoRequest.geoReference)
+}
+inline ::std::string* PROTOBUF_NONNULL getMapInfoRequest::mutable_georeference()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_georeference();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getMapInfoRequest.geoReference)
+  return _s;
+}
+inline const ::std::string& getMapInfoRequest::_internal_georeference() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.georeference_.Get();
+}
+inline void getMapInfoRequest::_internal_set_georeference(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000010U;
+  _impl_.georeference_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getMapInfoRequest::_internal_mutable_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000010U;
+  return _impl_.georeference_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getMapInfoRequest::release_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getMapInfoRequest.geoReference)
+  if ((_impl_._has_bits_[0] & 0x00000010U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000010U;
+  auto* released = _impl_.georeference_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getMapInfoRequest::set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000010U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000010U;
+  }
+  _impl_.georeference_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.georeference_.IsDefault()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapInfoRequest.geoReference)
+}
+
 // -------------------------------------------------------------------
 
 // getMapInfoResponse
@@ -23866,7 +26717,7 @@ inline void getMapInfoResponse::set_allocated_version(::std::string* PROTOBUF_NU
 inline void getMapInfoResponse::clear_globaldescriptortype() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.globaldescriptortype_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000004U;
+  _impl_._has_bits_[0] &= ~0x00000008U;
 }
 inline ::int32_t getMapInfoResponse::globaldescriptortype() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoResponse.globalDescriptorType)
@@ -23874,7 +26725,7 @@ inline ::int32_t getMapInfoResponse::globaldescriptortype() const {
 }
 inline void getMapInfoResponse::set_globaldescriptortype(::int32_t value) {
   _internal_set_globaldescriptortype(value);
-  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_._has_bits_[0] |= 0x00000008U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoResponse.globalDescriptorType)
 }
 inline ::int32_t getMapInfoResponse::_internal_globaldescriptortype() const {
@@ -23890,7 +26741,7 @@ inline void getMapInfoResponse::_internal_set_globaldescriptortype(::int32_t val
 inline void getMapInfoResponse::clear_descriptortype() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.descriptortype_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000008U;
+  _impl_._has_bits_[0] &= ~0x00000010U;
 }
 inline ::int32_t getMapInfoResponse::descriptortype() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoResponse.descriptorType)
@@ -23898,7 +26749,7 @@ inline ::int32_t getMapInfoResponse::descriptortype() const {
 }
 inline void getMapInfoResponse::set_descriptortype(::int32_t value) {
   _internal_set_descriptortype(value);
-  _impl_._has_bits_[0] |= 0x00000008U;
+  _impl_._has_bits_[0] |= 0x00000010U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoResponse.descriptorType)
 }
 inline ::int32_t getMapInfoResponse::_internal_descriptortype() const {
@@ -23914,7 +26765,7 @@ inline void getMapInfoResponse::_internal_set_descriptortype(::int32_t value) {
 inline void getMapInfoResponse::clear_datasize() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.datasize_ = 0u;
-  _impl_._has_bits_[0] &= ~0x00000010U;
+  _impl_._has_bits_[0] &= ~0x00000020U;
 }
 inline ::uint32_t getMapInfoResponse::datasize() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoResponse.dataSize)
@@ -23922,7 +26773,7 @@ inline ::uint32_t getMapInfoResponse::datasize() const {
 }
 inline void getMapInfoResponse::set_datasize(::uint32_t value) {
   _internal_set_datasize(value);
-  _impl_._has_bits_[0] |= 0x00000010U;
+  _impl_._has_bits_[0] |= 0x00000020U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoResponse.dataSize)
 }
 inline ::uint32_t getMapInfoResponse::_internal_datasize() const {
@@ -23938,7 +26789,7 @@ inline void getMapInfoResponse::_internal_set_datasize(::uint32_t value) {
 inline void getMapInfoResponse::clear_areimagesaved() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.areimagesaved_ = false;
-  _impl_._has_bits_[0] &= ~0x00000020U;
+  _impl_._has_bits_[0] &= ~0x00000040U;
 }
 inline bool getMapInfoResponse::areimagesaved() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoResponse.areImageSaved)
@@ -23946,7 +26797,7 @@ inline bool getMapInfoResponse::areimagesaved() const {
 }
 inline void getMapInfoResponse::set_areimagesaved(bool value) {
   _internal_set_areimagesaved(value);
-  _impl_._has_bits_[0] |= 0x00000020U;
+  _impl_._has_bits_[0] |= 0x00000040U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoResponse.areImageSaved)
 }
 inline bool getMapInfoResponse::_internal_areimagesaved() const {
@@ -24023,11 +26874,76 @@ inline void getMapInfoResponse::set_allocated_mapprocessinghistory(::std::string
   // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapInfoResponse.mapProcessingHistory)
 }
 
-// sint32 xpcfGrpcReturnValue = 7;
+// bytes geoReference = 7;
+inline void getMapInfoResponse::clear_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.georeference_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline const ::std::string& getMapInfoResponse::georeference() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoResponse.geoReference)
+  return _internal_georeference();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getMapInfoResponse::set_georeference(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.georeference_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoResponse.geoReference)
+}
+inline ::std::string* PROTOBUF_NONNULL getMapInfoResponse::mutable_georeference()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_georeference();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getMapInfoResponse.geoReference)
+  return _s;
+}
+inline const ::std::string& getMapInfoResponse::_internal_georeference() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.georeference_.Get();
+}
+inline void getMapInfoResponse::_internal_set_georeference(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.georeference_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getMapInfoResponse::_internal_mutable_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  return _impl_.georeference_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getMapInfoResponse::release_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getMapInfoResponse.geoReference)
+  if ((_impl_._has_bits_[0] & 0x00000004U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000004U;
+  auto* released = _impl_.georeference_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getMapInfoResponse::set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000004U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000004U;
+  }
+  _impl_.georeference_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.georeference_.IsDefault()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapInfoResponse.geoReference)
+}
+
+// sint32 xpcfGrpcReturnValue = 8;
 inline void getMapInfoResponse::clear_xpcfgrpcreturnvalue() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.xpcfgrpcreturnvalue_ = 0;
-  _impl_._has_bits_[0] &= ~0x00000040U;
+  _impl_._has_bits_[0] &= ~0x00000080U;
 }
 inline ::int32_t getMapInfoResponse::xpcfgrpcreturnvalue() const {
   // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapInfoResponse.xpcfGrpcReturnValue)
@@ -24035,7 +26951,7 @@ inline ::int32_t getMapInfoResponse::xpcfgrpcreturnvalue() const {
 }
 inline void getMapInfoResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
   _internal_set_xpcfgrpcreturnvalue(value);
-  _impl_._has_bits_[0] |= 0x00000040U;
+  _impl_._has_bits_[0] |= 0x00000080U;
   // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapInfoResponse.xpcfGrpcReturnValue)
 }
 inline ::int32_t getMapInfoResponse::_internal_xpcfgrpcreturnvalue() const {
@@ -24867,6 +27783,669 @@ inline void getAvailableMapProcessingTypesResponse::_internal_set_xpcfgrpcreturn
 
 // -------------------------------------------------------------------
 
+// extractImagesFromVideoRequest
+
+// int32 grpcServerCompressionFormat = 1;
+inline void extractImagesFromVideoRequest::clear_grpcservercompressionformat() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000010U;
+}
+inline ::int32_t extractImagesFromVideoRequest::grpcservercompressionformat() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.extractImagesFromVideoRequest.grpcServerCompressionFormat)
+  return _internal_grpcservercompressionformat();
+}
+inline void extractImagesFromVideoRequest::set_grpcservercompressionformat(::int32_t value) {
+  _internal_set_grpcservercompressionformat(value);
+  _impl_._has_bits_[0] |= 0x00000010U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.extractImagesFromVideoRequest.grpcServerCompressionFormat)
+}
+inline ::int32_t extractImagesFromVideoRequest::_internal_grpcservercompressionformat() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grpcservercompressionformat_;
+}
+inline void extractImagesFromVideoRequest::_internal_set_grpcservercompressionformat(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = value;
+}
+
+// string accessToken = 2;
+inline void extractImagesFromVideoRequest::clear_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.accesstoken_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& extractImagesFromVideoRequest::accesstoken() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.extractImagesFromVideoRequest.accessToken)
+  return _internal_accesstoken();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void extractImagesFromVideoRequest::set_accesstoken(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.extractImagesFromVideoRequest.accessToken)
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoRequest::mutable_accesstoken()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_accesstoken();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.extractImagesFromVideoRequest.accessToken)
+  return _s;
+}
+inline const ::std::string& extractImagesFromVideoRequest::_internal_accesstoken() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.accesstoken_.Get();
+}
+inline void extractImagesFromVideoRequest::_internal_set_accesstoken(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoRequest::_internal_mutable_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.accesstoken_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE extractImagesFromVideoRequest::release_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.extractImagesFromVideoRequest.accessToken)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.accesstoken_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  return released;
+}
+inline void extractImagesFromVideoRequest::set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.accesstoken_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.accesstoken_.IsDefault()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.extractImagesFromVideoRequest.accessToken)
+}
+
+// string videoURL = 3;
+inline void extractImagesFromVideoRequest::clear_videourl() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.videourl_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline const ::std::string& extractImagesFromVideoRequest::videourl() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.extractImagesFromVideoRequest.videoURL)
+  return _internal_videourl();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void extractImagesFromVideoRequest::set_videourl(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.videourl_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.extractImagesFromVideoRequest.videoURL)
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoRequest::mutable_videourl()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_videourl();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.extractImagesFromVideoRequest.videoURL)
+  return _s;
+}
+inline const ::std::string& extractImagesFromVideoRequest::_internal_videourl() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.videourl_.Get();
+}
+inline void extractImagesFromVideoRequest::_internal_set_videourl(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.videourl_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoRequest::_internal_mutable_videourl() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  return _impl_.videourl_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE extractImagesFromVideoRequest::release_videourl() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.extractImagesFromVideoRequest.videoURL)
+  if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000002U;
+  auto* released = _impl_.videourl_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.videourl_.Set("", GetArena());
+  }
+  return released;
+}
+inline void extractImagesFromVideoRequest::set_allocated_videourl(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000002U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000002U;
+  }
+  _impl_.videourl_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.videourl_.IsDefault()) {
+    _impl_.videourl_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.extractImagesFromVideoRequest.videoURL)
+}
+
+// string headers = 4;
+inline void extractImagesFromVideoRequest::clear_headers() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.headers_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline const ::std::string& extractImagesFromVideoRequest::headers() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.extractImagesFromVideoRequest.headers)
+  return _internal_headers();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void extractImagesFromVideoRequest::set_headers(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.headers_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.extractImagesFromVideoRequest.headers)
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoRequest::mutable_headers()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_headers();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.extractImagesFromVideoRequest.headers)
+  return _s;
+}
+inline const ::std::string& extractImagesFromVideoRequest::_internal_headers() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.headers_.Get();
+}
+inline void extractImagesFromVideoRequest::_internal_set_headers(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.headers_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoRequest::_internal_mutable_headers() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  return _impl_.headers_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE extractImagesFromVideoRequest::release_headers() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.extractImagesFromVideoRequest.headers)
+  if ((_impl_._has_bits_[0] & 0x00000004U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000004U;
+  auto* released = _impl_.headers_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.headers_.Set("", GetArena());
+  }
+  return released;
+}
+inline void extractImagesFromVideoRequest::set_allocated_headers(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000004U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000004U;
+  }
+  _impl_.headers_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.headers_.IsDefault()) {
+    _impl_.headers_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.extractImagesFromVideoRequest.headers)
+}
+
+// string imageUUID = 5;
+inline void extractImagesFromVideoRequest::clear_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.imageuuid_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000008U;
+}
+inline const ::std::string& extractImagesFromVideoRequest::imageuuid() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.extractImagesFromVideoRequest.imageUUID)
+  return _internal_imageuuid();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void extractImagesFromVideoRequest::set_imageuuid(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  _impl_.imageuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.extractImagesFromVideoRequest.imageUUID)
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoRequest::mutable_imageuuid()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_imageuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.extractImagesFromVideoRequest.imageUUID)
+  return _s;
+}
+inline const ::std::string& extractImagesFromVideoRequest::_internal_imageuuid() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.imageuuid_.Get();
+}
+inline void extractImagesFromVideoRequest::_internal_set_imageuuid(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  _impl_.imageuuid_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoRequest::_internal_mutable_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  return _impl_.imageuuid_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE extractImagesFromVideoRequest::release_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.extractImagesFromVideoRequest.imageUUID)
+  if ((_impl_._has_bits_[0] & 0x00000008U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000008U;
+  auto* released = _impl_.imageuuid_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.imageuuid_.Set("", GetArena());
+  }
+  return released;
+}
+inline void extractImagesFromVideoRequest::set_allocated_imageuuid(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000008U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000008U;
+  }
+  _impl_.imageuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.imageuuid_.IsDefault()) {
+    _impl_.imageuuid_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.extractImagesFromVideoRequest.imageUUID)
+}
+
+// -------------------------------------------------------------------
+
+// extractImagesFromVideoResponse
+
+// string imageUUID = 1;
+inline void extractImagesFromVideoResponse::clear_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.imageuuid_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& extractImagesFromVideoResponse::imageuuid() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.extractImagesFromVideoResponse.imageUUID)
+  return _internal_imageuuid();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void extractImagesFromVideoResponse::set_imageuuid(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.imageuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.extractImagesFromVideoResponse.imageUUID)
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoResponse::mutable_imageuuid()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_imageuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.extractImagesFromVideoResponse.imageUUID)
+  return _s;
+}
+inline const ::std::string& extractImagesFromVideoResponse::_internal_imageuuid() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.imageuuid_.Get();
+}
+inline void extractImagesFromVideoResponse::_internal_set_imageuuid(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.imageuuid_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL extractImagesFromVideoResponse::_internal_mutable_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.imageuuid_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE extractImagesFromVideoResponse::release_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.extractImagesFromVideoResponse.imageUUID)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.imageuuid_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.imageuuid_.Set("", GetArena());
+  }
+  return released;
+}
+inline void extractImagesFromVideoResponse::set_allocated_imageuuid(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.imageuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.imageuuid_.IsDefault()) {
+    _impl_.imageuuid_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.extractImagesFromVideoResponse.imageUUID)
+}
+
+// sint32 xpcfGrpcReturnValue = 2;
+inline void extractImagesFromVideoResponse::clear_xpcfgrpcreturnvalue() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline ::int32_t extractImagesFromVideoResponse::xpcfgrpcreturnvalue() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.extractImagesFromVideoResponse.xpcfGrpcReturnValue)
+  return _internal_xpcfgrpcreturnvalue();
+}
+inline void extractImagesFromVideoResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
+  _internal_set_xpcfgrpcreturnvalue(value);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.extractImagesFromVideoResponse.xpcfGrpcReturnValue)
+}
+inline ::int32_t extractImagesFromVideoResponse::_internal_xpcfgrpcreturnvalue() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.xpcfgrpcreturnvalue_;
+}
+inline void extractImagesFromVideoResponse::_internal_set_xpcfgrpcreturnvalue(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = value;
+}
+
+// -------------------------------------------------------------------
+
+// getExtractImagesFromVideoStatusRequest
+
+// int32 grpcServerCompressionFormat = 1;
+inline void getExtractImagesFromVideoStatusRequest::clear_grpcservercompressionformat() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline ::int32_t getExtractImagesFromVideoStatusRequest::grpcservercompressionformat() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.grpcServerCompressionFormat)
+  return _internal_grpcservercompressionformat();
+}
+inline void getExtractImagesFromVideoStatusRequest::set_grpcservercompressionformat(::int32_t value) {
+  _internal_set_grpcservercompressionformat(value);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.grpcServerCompressionFormat)
+}
+inline ::int32_t getExtractImagesFromVideoStatusRequest::_internal_grpcservercompressionformat() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grpcservercompressionformat_;
+}
+inline void getExtractImagesFromVideoStatusRequest::_internal_set_grpcservercompressionformat(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = value;
+}
+
+// string accessToken = 2;
+inline void getExtractImagesFromVideoStatusRequest::clear_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.accesstoken_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& getExtractImagesFromVideoStatusRequest::accesstoken() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.accessToken)
+  return _internal_accesstoken();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getExtractImagesFromVideoStatusRequest::set_accesstoken(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.accessToken)
+}
+inline ::std::string* PROTOBUF_NONNULL getExtractImagesFromVideoStatusRequest::mutable_accesstoken()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_accesstoken();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.accessToken)
+  return _s;
+}
+inline const ::std::string& getExtractImagesFromVideoStatusRequest::_internal_accesstoken() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.accesstoken_.Get();
+}
+inline void getExtractImagesFromVideoStatusRequest::_internal_set_accesstoken(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getExtractImagesFromVideoStatusRequest::_internal_mutable_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.accesstoken_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getExtractImagesFromVideoStatusRequest::release_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.accessToken)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.accesstoken_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getExtractImagesFromVideoStatusRequest::set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.accesstoken_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.accesstoken_.IsDefault()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.accessToken)
+}
+
+// string imageUUID = 3;
+inline void getExtractImagesFromVideoStatusRequest::clear_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.imageuuid_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline const ::std::string& getExtractImagesFromVideoStatusRequest::imageuuid() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.imageUUID)
+  return _internal_imageuuid();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getExtractImagesFromVideoStatusRequest::set_imageuuid(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.imageuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.imageUUID)
+}
+inline ::std::string* PROTOBUF_NONNULL getExtractImagesFromVideoStatusRequest::mutable_imageuuid()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_imageuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.imageUUID)
+  return _s;
+}
+inline const ::std::string& getExtractImagesFromVideoStatusRequest::_internal_imageuuid() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.imageuuid_.Get();
+}
+inline void getExtractImagesFromVideoStatusRequest::_internal_set_imageuuid(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.imageuuid_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getExtractImagesFromVideoStatusRequest::_internal_mutable_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  return _impl_.imageuuid_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getExtractImagesFromVideoStatusRequest::release_imageuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.imageUUID)
+  if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000002U;
+  auto* released = _impl_.imageuuid_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.imageuuid_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getExtractImagesFromVideoStatusRequest::set_allocated_imageuuid(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000002U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000002U;
+  }
+  _impl_.imageuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.imageuuid_.IsDefault()) {
+    _impl_.imageuuid_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.imageUUID)
+}
+
+// sint32 status = 4;
+inline void getExtractImagesFromVideoStatusRequest::clear_status() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.status_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000008U;
+}
+inline ::int32_t getExtractImagesFromVideoStatusRequest::status() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.status)
+  return _internal_status();
+}
+inline void getExtractImagesFromVideoStatusRequest::set_status(::int32_t value) {
+  _internal_set_status(value);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.status)
+}
+inline ::int32_t getExtractImagesFromVideoStatusRequest::_internal_status() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.status_;
+}
+inline void getExtractImagesFromVideoStatusRequest::_internal_set_status(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.status_ = value;
+}
+
+// float progress = 5;
+inline void getExtractImagesFromVideoStatusRequest::clear_progress() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.progress_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000010U;
+}
+inline float getExtractImagesFromVideoStatusRequest::progress() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.progress)
+  return _internal_progress();
+}
+inline void getExtractImagesFromVideoStatusRequest::set_progress(float value) {
+  _internal_set_progress(value);
+  _impl_._has_bits_[0] |= 0x00000010U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getExtractImagesFromVideoStatusRequest.progress)
+}
+inline float getExtractImagesFromVideoStatusRequest::_internal_progress() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.progress_;
+}
+inline void getExtractImagesFromVideoStatusRequest::_internal_set_progress(float value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.progress_ = value;
+}
+
+// -------------------------------------------------------------------
+
+// getExtractImagesFromVideoStatusResponse
+
+// sint32 status = 1;
+inline void getExtractImagesFromVideoStatusResponse::clear_status() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.status_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline ::int32_t getExtractImagesFromVideoStatusResponse::status() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getExtractImagesFromVideoStatusResponse.status)
+  return _internal_status();
+}
+inline void getExtractImagesFromVideoStatusResponse::set_status(::int32_t value) {
+  _internal_set_status(value);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getExtractImagesFromVideoStatusResponse.status)
+}
+inline ::int32_t getExtractImagesFromVideoStatusResponse::_internal_status() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.status_;
+}
+inline void getExtractImagesFromVideoStatusResponse::_internal_set_status(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.status_ = value;
+}
+
+// float progress = 2;
+inline void getExtractImagesFromVideoStatusResponse::clear_progress() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.progress_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline float getExtractImagesFromVideoStatusResponse::progress() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getExtractImagesFromVideoStatusResponse.progress)
+  return _internal_progress();
+}
+inline void getExtractImagesFromVideoStatusResponse::set_progress(float value) {
+  _internal_set_progress(value);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getExtractImagesFromVideoStatusResponse.progress)
+}
+inline float getExtractImagesFromVideoStatusResponse::_internal_progress() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.progress_;
+}
+inline void getExtractImagesFromVideoStatusResponse::_internal_set_progress(float value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.progress_ = value;
+}
+
+// sint32 xpcfGrpcReturnValue = 3;
+inline void getExtractImagesFromVideoStatusResponse::clear_xpcfgrpcreturnvalue() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline ::int32_t getExtractImagesFromVideoStatusResponse::xpcfgrpcreturnvalue() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getExtractImagesFromVideoStatusResponse.xpcfGrpcReturnValue)
+  return _internal_xpcfgrpcreturnvalue();
+}
+inline void getExtractImagesFromVideoStatusResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
+  _internal_set_xpcfgrpcreturnvalue(value);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getExtractImagesFromVideoStatusResponse.xpcfGrpcReturnValue)
+}
+inline ::int32_t getExtractImagesFromVideoStatusResponse::_internal_xpcfgrpcreturnvalue() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.xpcfgrpcreturnvalue_;
+}
+inline void getExtractImagesFromVideoStatusResponse::_internal_set_xpcfgrpcreturnvalue(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = value;
+}
+
+// -------------------------------------------------------------------
+
 // requestMapProcessingRequest
 
 // int32 grpcServerCompressionFormat = 1;
@@ -24958,69 +28537,69 @@ inline void requestMapProcessingRequest::set_allocated_accesstoken(::std::string
   // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.requestMapProcessingRequest.accessToken)
 }
 
-// string mapUUID = 3;
-inline void requestMapProcessingRequest::clear_mapuuid() {
+// string mapOrImageUUID = 3;
+inline void requestMapProcessingRequest::clear_maporimageuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.mapuuid_.ClearToEmpty();
+  _impl_.maporimageuuid_.ClearToEmpty();
   _impl_._has_bits_[0] &= ~0x00000002U;
 }
-inline const ::std::string& requestMapProcessingRequest::mapuuid() const
+inline const ::std::string& requestMapProcessingRequest::maporimageuuid() const
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  // @@protoc_insertion_point(field_get:grpcIFrontEnd.requestMapProcessingRequest.mapUUID)
-  return _internal_mapuuid();
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.requestMapProcessingRequest.mapOrImageUUID)
+  return _internal_maporimageuuid();
 }
 template <typename Arg_, typename... Args_>
-PROTOBUF_ALWAYS_INLINE void requestMapProcessingRequest::set_mapuuid(Arg_&& arg, Args_... args) {
+PROTOBUF_ALWAYS_INLINE void requestMapProcessingRequest::set_maporimageuuid(Arg_&& arg, Args_... args) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  _impl_.mapuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
-  // @@protoc_insertion_point(field_set:grpcIFrontEnd.requestMapProcessingRequest.mapUUID)
+  _impl_.maporimageuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.requestMapProcessingRequest.mapOrImageUUID)
 }
-inline ::std::string* PROTOBUF_NONNULL requestMapProcessingRequest::mutable_mapuuid()
+inline ::std::string* PROTOBUF_NONNULL requestMapProcessingRequest::mutable_maporimageuuid()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  ::std::string* _s = _internal_mutable_mapuuid();
-  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.requestMapProcessingRequest.mapUUID)
+  ::std::string* _s = _internal_mutable_maporimageuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.requestMapProcessingRequest.mapOrImageUUID)
   return _s;
 }
-inline const ::std::string& requestMapProcessingRequest::_internal_mapuuid() const {
+inline const ::std::string& requestMapProcessingRequest::_internal_maporimageuuid() const {
   ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.mapuuid_.Get();
+  return _impl_.maporimageuuid_.Get();
 }
-inline void requestMapProcessingRequest::_internal_set_mapuuid(const ::std::string& value) {
+inline void requestMapProcessingRequest::_internal_set_maporimageuuid(const ::std::string& value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  _impl_.mapuuid_.Set(value, GetArena());
+  _impl_.maporimageuuid_.Set(value, GetArena());
 }
-inline ::std::string* PROTOBUF_NONNULL requestMapProcessingRequest::_internal_mutable_mapuuid() {
+inline ::std::string* PROTOBUF_NONNULL requestMapProcessingRequest::_internal_mutable_maporimageuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_._has_bits_[0] |= 0x00000002U;
-  return _impl_.mapuuid_.Mutable( GetArena());
+  return _impl_.maporimageuuid_.Mutable( GetArena());
 }
-inline ::std::string* PROTOBUF_NULLABLE requestMapProcessingRequest::release_mapuuid() {
+inline ::std::string* PROTOBUF_NULLABLE requestMapProcessingRequest::release_maporimageuuid() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  // @@protoc_insertion_point(field_release:grpcIFrontEnd.requestMapProcessingRequest.mapUUID)
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.requestMapProcessingRequest.mapOrImageUUID)
   if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
     return nullptr;
   }
   _impl_._has_bits_[0] &= ~0x00000002U;
-  auto* released = _impl_.mapuuid_.Release();
+  auto* released = _impl_.maporimageuuid_.Release();
   if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
-    _impl_.mapuuid_.Set("", GetArena());
+    _impl_.maporimageuuid_.Set("", GetArena());
   }
   return released;
 }
-inline void requestMapProcessingRequest::set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value) {
+inline void requestMapProcessingRequest::set_allocated_maporimageuuid(::std::string* PROTOBUF_NULLABLE value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (value != nullptr) {
     _impl_._has_bits_[0] |= 0x00000002U;
   } else {
     _impl_._has_bits_[0] &= ~0x00000002U;
   }
-  _impl_.mapuuid_.SetAllocated(value, GetArena());
-  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.mapuuid_.IsDefault()) {
-    _impl_.mapuuid_.Set("", GetArena());
+  _impl_.maporimageuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.maporimageuuid_.IsDefault()) {
+    _impl_.maporimageuuid_.Set("", GetArena());
   }
-  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.requestMapProcessingRequest.mapUUID)
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.requestMapProcessingRequest.mapOrImageUUID)
 }
 
 // string resultMapUUID = 4;
@@ -26778,6 +30357,1123 @@ inline ::int32_t importMapFromFormatResponse::_internal_xpcfgrpcreturnvalue() co
   return _impl_.xpcfgrpcreturnvalue_;
 }
 inline void importMapFromFormatResponse::_internal_set_xpcfgrpcreturnvalue(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = value;
+}
+
+// -------------------------------------------------------------------
+
+// setMapGeoReferenceRequest
+
+// int32 grpcServerCompressionFormat = 1;
+inline void setMapGeoReferenceRequest::clear_grpcservercompressionformat() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000008U;
+}
+inline ::int32_t setMapGeoReferenceRequest::grpcservercompressionformat() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.setMapGeoReferenceRequest.grpcServerCompressionFormat)
+  return _internal_grpcservercompressionformat();
+}
+inline void setMapGeoReferenceRequest::set_grpcservercompressionformat(::int32_t value) {
+  _internal_set_grpcservercompressionformat(value);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.setMapGeoReferenceRequest.grpcServerCompressionFormat)
+}
+inline ::int32_t setMapGeoReferenceRequest::_internal_grpcservercompressionformat() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grpcservercompressionformat_;
+}
+inline void setMapGeoReferenceRequest::_internal_set_grpcservercompressionformat(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = value;
+}
+
+// string accessToken = 2;
+inline void setMapGeoReferenceRequest::clear_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.accesstoken_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& setMapGeoReferenceRequest::accesstoken() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.setMapGeoReferenceRequest.accessToken)
+  return _internal_accesstoken();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void setMapGeoReferenceRequest::set_accesstoken(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.setMapGeoReferenceRequest.accessToken)
+}
+inline ::std::string* PROTOBUF_NONNULL setMapGeoReferenceRequest::mutable_accesstoken()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_accesstoken();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.setMapGeoReferenceRequest.accessToken)
+  return _s;
+}
+inline const ::std::string& setMapGeoReferenceRequest::_internal_accesstoken() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.accesstoken_.Get();
+}
+inline void setMapGeoReferenceRequest::_internal_set_accesstoken(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL setMapGeoReferenceRequest::_internal_mutable_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.accesstoken_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE setMapGeoReferenceRequest::release_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.setMapGeoReferenceRequest.accessToken)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.accesstoken_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  return released;
+}
+inline void setMapGeoReferenceRequest::set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.accesstoken_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.accesstoken_.IsDefault()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.setMapGeoReferenceRequest.accessToken)
+}
+
+// string mapUUID = 3;
+inline void setMapGeoReferenceRequest::clear_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.mapuuid_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline const ::std::string& setMapGeoReferenceRequest::mapuuid() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.setMapGeoReferenceRequest.mapUUID)
+  return _internal_mapuuid();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void setMapGeoReferenceRequest::set_mapuuid(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.mapuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.setMapGeoReferenceRequest.mapUUID)
+}
+inline ::std::string* PROTOBUF_NONNULL setMapGeoReferenceRequest::mutable_mapuuid()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_mapuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.setMapGeoReferenceRequest.mapUUID)
+  return _s;
+}
+inline const ::std::string& setMapGeoReferenceRequest::_internal_mapuuid() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.mapuuid_.Get();
+}
+inline void setMapGeoReferenceRequest::_internal_set_mapuuid(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.mapuuid_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL setMapGeoReferenceRequest::_internal_mutable_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  return _impl_.mapuuid_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE setMapGeoReferenceRequest::release_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.setMapGeoReferenceRequest.mapUUID)
+  if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000002U;
+  auto* released = _impl_.mapuuid_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.mapuuid_.Set("", GetArena());
+  }
+  return released;
+}
+inline void setMapGeoReferenceRequest::set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000002U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000002U;
+  }
+  _impl_.mapuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.mapuuid_.IsDefault()) {
+    _impl_.mapuuid_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.setMapGeoReferenceRequest.mapUUID)
+}
+
+// bytes geoReference = 4;
+inline void setMapGeoReferenceRequest::clear_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.georeference_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline const ::std::string& setMapGeoReferenceRequest::georeference() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.setMapGeoReferenceRequest.geoReference)
+  return _internal_georeference();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void setMapGeoReferenceRequest::set_georeference(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.georeference_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.setMapGeoReferenceRequest.geoReference)
+}
+inline ::std::string* PROTOBUF_NONNULL setMapGeoReferenceRequest::mutable_georeference()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_georeference();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.setMapGeoReferenceRequest.geoReference)
+  return _s;
+}
+inline const ::std::string& setMapGeoReferenceRequest::_internal_georeference() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.georeference_.Get();
+}
+inline void setMapGeoReferenceRequest::_internal_set_georeference(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.georeference_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL setMapGeoReferenceRequest::_internal_mutable_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  return _impl_.georeference_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE setMapGeoReferenceRequest::release_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.setMapGeoReferenceRequest.geoReference)
+  if ((_impl_._has_bits_[0] & 0x00000004U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000004U;
+  auto* released = _impl_.georeference_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  return released;
+}
+inline void setMapGeoReferenceRequest::set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000004U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000004U;
+  }
+  _impl_.georeference_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.georeference_.IsDefault()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.setMapGeoReferenceRequest.geoReference)
+}
+
+// -------------------------------------------------------------------
+
+// setMapGeoReferenceResponse
+
+// sint32 xpcfGrpcReturnValue = 1;
+inline void setMapGeoReferenceResponse::clear_xpcfgrpcreturnvalue() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline ::int32_t setMapGeoReferenceResponse::xpcfgrpcreturnvalue() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.setMapGeoReferenceResponse.xpcfGrpcReturnValue)
+  return _internal_xpcfgrpcreturnvalue();
+}
+inline void setMapGeoReferenceResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
+  _internal_set_xpcfgrpcreturnvalue(value);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.setMapGeoReferenceResponse.xpcfGrpcReturnValue)
+}
+inline ::int32_t setMapGeoReferenceResponse::_internal_xpcfgrpcreturnvalue() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.xpcfgrpcreturnvalue_;
+}
+inline void setMapGeoReferenceResponse::_internal_set_xpcfgrpcreturnvalue(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = value;
+}
+
+// -------------------------------------------------------------------
+
+// getMapGeoReferenceRequest
+
+// int32 grpcServerCompressionFormat = 1;
+inline void getMapGeoReferenceRequest::clear_grpcservercompressionformat() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000008U;
+}
+inline ::int32_t getMapGeoReferenceRequest::grpcservercompressionformat() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapGeoReferenceRequest.grpcServerCompressionFormat)
+  return _internal_grpcservercompressionformat();
+}
+inline void getMapGeoReferenceRequest::set_grpcservercompressionformat(::int32_t value) {
+  _internal_set_grpcservercompressionformat(value);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapGeoReferenceRequest.grpcServerCompressionFormat)
+}
+inline ::int32_t getMapGeoReferenceRequest::_internal_grpcservercompressionformat() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grpcservercompressionformat_;
+}
+inline void getMapGeoReferenceRequest::_internal_set_grpcservercompressionformat(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = value;
+}
+
+// string accessToken = 2;
+inline void getMapGeoReferenceRequest::clear_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.accesstoken_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& getMapGeoReferenceRequest::accesstoken() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapGeoReferenceRequest.accessToken)
+  return _internal_accesstoken();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getMapGeoReferenceRequest::set_accesstoken(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapGeoReferenceRequest.accessToken)
+}
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::mutable_accesstoken()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_accesstoken();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getMapGeoReferenceRequest.accessToken)
+  return _s;
+}
+inline const ::std::string& getMapGeoReferenceRequest::_internal_accesstoken() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.accesstoken_.Get();
+}
+inline void getMapGeoReferenceRequest::_internal_set_accesstoken(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::_internal_mutable_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.accesstoken_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getMapGeoReferenceRequest::release_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getMapGeoReferenceRequest.accessToken)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.accesstoken_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getMapGeoReferenceRequest::set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.accesstoken_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.accesstoken_.IsDefault()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapGeoReferenceRequest.accessToken)
+}
+
+// string mapUUID = 3;
+inline void getMapGeoReferenceRequest::clear_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.mapuuid_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline const ::std::string& getMapGeoReferenceRequest::mapuuid() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
+  return _internal_mapuuid();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getMapGeoReferenceRequest::set_mapuuid(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.mapuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
+}
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::mutable_mapuuid()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_mapuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
+  return _s;
+}
+inline const ::std::string& getMapGeoReferenceRequest::_internal_mapuuid() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.mapuuid_.Get();
+}
+inline void getMapGeoReferenceRequest::_internal_set_mapuuid(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.mapuuid_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::_internal_mutable_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  return _impl_.mapuuid_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getMapGeoReferenceRequest::release_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
+  if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000002U;
+  auto* released = _impl_.mapuuid_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.mapuuid_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getMapGeoReferenceRequest::set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000002U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000002U;
+  }
+  _impl_.mapuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.mapuuid_.IsDefault()) {
+    _impl_.mapuuid_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapGeoReferenceRequest.mapUUID)
+}
+
+// bytes geoReference = 4;
+inline void getMapGeoReferenceRequest::clear_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.georeference_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline const ::std::string& getMapGeoReferenceRequest::georeference() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapGeoReferenceRequest.geoReference)
+  return _internal_georeference();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getMapGeoReferenceRequest::set_georeference(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.georeference_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapGeoReferenceRequest.geoReference)
+}
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::mutable_georeference()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_georeference();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getMapGeoReferenceRequest.geoReference)
+  return _s;
+}
+inline const ::std::string& getMapGeoReferenceRequest::_internal_georeference() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.georeference_.Get();
+}
+inline void getMapGeoReferenceRequest::_internal_set_georeference(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.georeference_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceRequest::_internal_mutable_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  return _impl_.georeference_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getMapGeoReferenceRequest::release_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getMapGeoReferenceRequest.geoReference)
+  if ((_impl_._has_bits_[0] & 0x00000004U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000004U;
+  auto* released = _impl_.georeference_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getMapGeoReferenceRequest::set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000004U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000004U;
+  }
+  _impl_.georeference_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.georeference_.IsDefault()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapGeoReferenceRequest.geoReference)
+}
+
+// -------------------------------------------------------------------
+
+// getMapGeoReferenceResponse
+
+// bytes geoReference = 1;
+inline void getMapGeoReferenceResponse::clear_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.georeference_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& getMapGeoReferenceResponse::georeference() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapGeoReferenceResponse.geoReference)
+  return _internal_georeference();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getMapGeoReferenceResponse::set_georeference(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.georeference_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapGeoReferenceResponse.geoReference)
+}
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceResponse::mutable_georeference()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_georeference();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getMapGeoReferenceResponse.geoReference)
+  return _s;
+}
+inline const ::std::string& getMapGeoReferenceResponse::_internal_georeference() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.georeference_.Get();
+}
+inline void getMapGeoReferenceResponse::_internal_set_georeference(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.georeference_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getMapGeoReferenceResponse::_internal_mutable_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.georeference_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getMapGeoReferenceResponse::release_georeference() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getMapGeoReferenceResponse.geoReference)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.georeference_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getMapGeoReferenceResponse::set_allocated_georeference(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.georeference_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.georeference_.IsDefault()) {
+    _impl_.georeference_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getMapGeoReferenceResponse.geoReference)
+}
+
+// sint32 xpcfGrpcReturnValue = 2;
+inline void getMapGeoReferenceResponse::clear_xpcfgrpcreturnvalue() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline ::int32_t getMapGeoReferenceResponse::xpcfgrpcreturnvalue() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getMapGeoReferenceResponse.xpcfGrpcReturnValue)
+  return _internal_xpcfgrpcreturnvalue();
+}
+inline void getMapGeoReferenceResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
+  _internal_set_xpcfgrpcreturnvalue(value);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getMapGeoReferenceResponse.xpcfGrpcReturnValue)
+}
+inline ::int32_t getMapGeoReferenceResponse::_internal_xpcfgrpcreturnvalue() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.xpcfgrpcreturnvalue_;
+}
+inline void getMapGeoReferenceResponse::_internal_set_xpcfgrpcreturnvalue(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = value;
+}
+
+// -------------------------------------------------------------------
+
+// isMapGeoReferencedRequest
+
+// int32 grpcServerCompressionFormat = 1;
+inline void isMapGeoReferencedRequest::clear_grpcservercompressionformat() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline ::int32_t isMapGeoReferencedRequest::grpcservercompressionformat() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.isMapGeoReferencedRequest.grpcServerCompressionFormat)
+  return _internal_grpcservercompressionformat();
+}
+inline void isMapGeoReferencedRequest::set_grpcservercompressionformat(::int32_t value) {
+  _internal_set_grpcservercompressionformat(value);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.isMapGeoReferencedRequest.grpcServerCompressionFormat)
+}
+inline ::int32_t isMapGeoReferencedRequest::_internal_grpcservercompressionformat() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grpcservercompressionformat_;
+}
+inline void isMapGeoReferencedRequest::_internal_set_grpcservercompressionformat(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = value;
+}
+
+// string accessToken = 2;
+inline void isMapGeoReferencedRequest::clear_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.accesstoken_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& isMapGeoReferencedRequest::accesstoken() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.isMapGeoReferencedRequest.accessToken)
+  return _internal_accesstoken();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void isMapGeoReferencedRequest::set_accesstoken(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.isMapGeoReferencedRequest.accessToken)
+}
+inline ::std::string* PROTOBUF_NONNULL isMapGeoReferencedRequest::mutable_accesstoken()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_accesstoken();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.isMapGeoReferencedRequest.accessToken)
+  return _s;
+}
+inline const ::std::string& isMapGeoReferencedRequest::_internal_accesstoken() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.accesstoken_.Get();
+}
+inline void isMapGeoReferencedRequest::_internal_set_accesstoken(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL isMapGeoReferencedRequest::_internal_mutable_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.accesstoken_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE isMapGeoReferencedRequest::release_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.isMapGeoReferencedRequest.accessToken)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.accesstoken_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  return released;
+}
+inline void isMapGeoReferencedRequest::set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.accesstoken_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.accesstoken_.IsDefault()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.isMapGeoReferencedRequest.accessToken)
+}
+
+// string mapUUID = 3;
+inline void isMapGeoReferencedRequest::clear_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.mapuuid_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline const ::std::string& isMapGeoReferencedRequest::mapuuid() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
+  return _internal_mapuuid();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void isMapGeoReferencedRequest::set_mapuuid(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.mapuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
+}
+inline ::std::string* PROTOBUF_NONNULL isMapGeoReferencedRequest::mutable_mapuuid()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_mapuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
+  return _s;
+}
+inline const ::std::string& isMapGeoReferencedRequest::_internal_mapuuid() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.mapuuid_.Get();
+}
+inline void isMapGeoReferencedRequest::_internal_set_mapuuid(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.mapuuid_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL isMapGeoReferencedRequest::_internal_mutable_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  return _impl_.mapuuid_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE isMapGeoReferencedRequest::release_mapuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
+  if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000002U;
+  auto* released = _impl_.mapuuid_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.mapuuid_.Set("", GetArena());
+  }
+  return released;
+}
+inline void isMapGeoReferencedRequest::set_allocated_mapuuid(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000002U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000002U;
+  }
+  _impl_.mapuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.mapuuid_.IsDefault()) {
+    _impl_.mapuuid_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.isMapGeoReferencedRequest.mapUUID)
+}
+
+// bool isGeoReferenced = 4;
+inline void isMapGeoReferencedRequest::clear_isgeoreferenced() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.isgeoreferenced_ = false;
+  _impl_._has_bits_[0] &= ~0x00000008U;
+}
+inline bool isMapGeoReferencedRequest::isgeoreferenced() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.isMapGeoReferencedRequest.isGeoReferenced)
+  return _internal_isgeoreferenced();
+}
+inline void isMapGeoReferencedRequest::set_isgeoreferenced(bool value) {
+  _internal_set_isgeoreferenced(value);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.isMapGeoReferencedRequest.isGeoReferenced)
+}
+inline bool isMapGeoReferencedRequest::_internal_isgeoreferenced() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.isgeoreferenced_;
+}
+inline void isMapGeoReferencedRequest::_internal_set_isgeoreferenced(bool value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.isgeoreferenced_ = value;
+}
+
+// -------------------------------------------------------------------
+
+// isMapGeoReferencedResponse
+
+// bool isGeoReferenced = 1;
+inline void isMapGeoReferencedResponse::clear_isgeoreferenced() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.isgeoreferenced_ = false;
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline bool isMapGeoReferencedResponse::isgeoreferenced() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.isMapGeoReferencedResponse.isGeoReferenced)
+  return _internal_isgeoreferenced();
+}
+inline void isMapGeoReferencedResponse::set_isgeoreferenced(bool value) {
+  _internal_set_isgeoreferenced(value);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.isMapGeoReferencedResponse.isGeoReferenced)
+}
+inline bool isMapGeoReferencedResponse::_internal_isgeoreferenced() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.isgeoreferenced_;
+}
+inline void isMapGeoReferencedResponse::_internal_set_isgeoreferenced(bool value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.isgeoreferenced_ = value;
+}
+
+// sint32 xpcfGrpcReturnValue = 2;
+inline void isMapGeoReferencedResponse::clear_xpcfgrpcreturnvalue() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline ::int32_t isMapGeoReferencedResponse::xpcfgrpcreturnvalue() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.isMapGeoReferencedResponse.xpcfGrpcReturnValue)
+  return _internal_xpcfgrpcreturnvalue();
+}
+inline void isMapGeoReferencedResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
+  _internal_set_xpcfgrpcreturnvalue(value);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.isMapGeoReferencedResponse.xpcfGrpcReturnValue)
+}
+inline ::int32_t isMapGeoReferencedResponse::_internal_xpcfgrpcreturnvalue() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.xpcfgrpcreturnvalue_;
+}
+inline void isMapGeoReferencedResponse::_internal_set_xpcfgrpcreturnvalue(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = value;
+}
+
+// -------------------------------------------------------------------
+
+// getClientGeoPoseRequest
+
+// int32 grpcServerCompressionFormat = 1;
+inline void getClientGeoPoseRequest::clear_grpcservercompressionformat() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000008U;
+}
+inline ::int32_t getClientGeoPoseRequest::grpcservercompressionformat() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getClientGeoPoseRequest.grpcServerCompressionFormat)
+  return _internal_grpcservercompressionformat();
+}
+inline void getClientGeoPoseRequest::set_grpcservercompressionformat(::int32_t value) {
+  _internal_set_grpcservercompressionformat(value);
+  _impl_._has_bits_[0] |= 0x00000008U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getClientGeoPoseRequest.grpcServerCompressionFormat)
+}
+inline ::int32_t getClientGeoPoseRequest::_internal_grpcservercompressionformat() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grpcservercompressionformat_;
+}
+inline void getClientGeoPoseRequest::_internal_set_grpcservercompressionformat(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grpcservercompressionformat_ = value;
+}
+
+// string accessToken = 2;
+inline void getClientGeoPoseRequest::clear_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.accesstoken_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& getClientGeoPoseRequest::accesstoken() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getClientGeoPoseRequest.accessToken)
+  return _internal_accesstoken();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getClientGeoPoseRequest::set_accesstoken(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getClientGeoPoseRequest.accessToken)
+}
+inline ::std::string* PROTOBUF_NONNULL getClientGeoPoseRequest::mutable_accesstoken()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_accesstoken();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getClientGeoPoseRequest.accessToken)
+  return _s;
+}
+inline const ::std::string& getClientGeoPoseRequest::_internal_accesstoken() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.accesstoken_.Get();
+}
+inline void getClientGeoPoseRequest::_internal_set_accesstoken(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.accesstoken_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getClientGeoPoseRequest::_internal_mutable_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.accesstoken_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getClientGeoPoseRequest::release_accesstoken() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getClientGeoPoseRequest.accessToken)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.accesstoken_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getClientGeoPoseRequest::set_allocated_accesstoken(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.accesstoken_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.accesstoken_.IsDefault()) {
+    _impl_.accesstoken_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getClientGeoPoseRequest.accessToken)
+}
+
+// string clientUUID = 3;
+inline void getClientGeoPoseRequest::clear_clientuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.clientuuid_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline const ::std::string& getClientGeoPoseRequest::clientuuid() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getClientGeoPoseRequest.clientUUID)
+  return _internal_clientuuid();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getClientGeoPoseRequest::set_clientuuid(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.clientuuid_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getClientGeoPoseRequest.clientUUID)
+}
+inline ::std::string* PROTOBUF_NONNULL getClientGeoPoseRequest::mutable_clientuuid()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_clientuuid();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getClientGeoPoseRequest.clientUUID)
+  return _s;
+}
+inline const ::std::string& getClientGeoPoseRequest::_internal_clientuuid() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.clientuuid_.Get();
+}
+inline void getClientGeoPoseRequest::_internal_set_clientuuid(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  _impl_.clientuuid_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getClientGeoPoseRequest::_internal_mutable_clientuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  return _impl_.clientuuid_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getClientGeoPoseRequest::release_clientuuid() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getClientGeoPoseRequest.clientUUID)
+  if ((_impl_._has_bits_[0] & 0x00000002U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000002U;
+  auto* released = _impl_.clientuuid_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.clientuuid_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getClientGeoPoseRequest::set_allocated_clientuuid(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000002U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000002U;
+  }
+  _impl_.clientuuid_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.clientuuid_.IsDefault()) {
+    _impl_.clientuuid_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getClientGeoPoseRequest.clientUUID)
+}
+
+// bytes geoPose = 4;
+inline void getClientGeoPoseRequest::clear_geopose() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.geopose_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000004U;
+}
+inline const ::std::string& getClientGeoPoseRequest::geopose() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getClientGeoPoseRequest.geoPose)
+  return _internal_geopose();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getClientGeoPoseRequest::set_geopose(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.geopose_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getClientGeoPoseRequest.geoPose)
+}
+inline ::std::string* PROTOBUF_NONNULL getClientGeoPoseRequest::mutable_geopose()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_geopose();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getClientGeoPoseRequest.geoPose)
+  return _s;
+}
+inline const ::std::string& getClientGeoPoseRequest::_internal_geopose() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.geopose_.Get();
+}
+inline void getClientGeoPoseRequest::_internal_set_geopose(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  _impl_.geopose_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getClientGeoPoseRequest::_internal_mutable_geopose() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000004U;
+  return _impl_.geopose_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getClientGeoPoseRequest::release_geopose() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getClientGeoPoseRequest.geoPose)
+  if ((_impl_._has_bits_[0] & 0x00000004U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000004U;
+  auto* released = _impl_.geopose_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.geopose_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getClientGeoPoseRequest::set_allocated_geopose(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000004U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000004U;
+  }
+  _impl_.geopose_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.geopose_.IsDefault()) {
+    _impl_.geopose_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getClientGeoPoseRequest.geoPose)
+}
+
+// -------------------------------------------------------------------
+
+// getClientGeoPoseResponse
+
+// bytes geoPose = 1;
+inline void getClientGeoPoseResponse::clear_geopose() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.geopose_.ClearToEmpty();
+  _impl_._has_bits_[0] &= ~0x00000001U;
+}
+inline const ::std::string& getClientGeoPoseResponse::geopose() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getClientGeoPoseResponse.geoPose)
+  return _internal_geopose();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void getClientGeoPoseResponse::set_geopose(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.geopose_.SetBytes(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getClientGeoPoseResponse.geoPose)
+}
+inline ::std::string* PROTOBUF_NONNULL getClientGeoPoseResponse::mutable_geopose()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::std::string* _s = _internal_mutable_geopose();
+  // @@protoc_insertion_point(field_mutable:grpcIFrontEnd.getClientGeoPoseResponse.geoPose)
+  return _s;
+}
+inline const ::std::string& getClientGeoPoseResponse::_internal_geopose() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.geopose_.Get();
+}
+inline void getClientGeoPoseResponse::_internal_set_geopose(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  _impl_.geopose_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL getClientGeoPoseResponse::_internal_mutable_geopose() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_._has_bits_[0] |= 0x00000001U;
+  return _impl_.geopose_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE getClientGeoPoseResponse::release_geopose() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:grpcIFrontEnd.getClientGeoPoseResponse.geoPose)
+  if ((_impl_._has_bits_[0] & 0x00000001U) == 0) {
+    return nullptr;
+  }
+  _impl_._has_bits_[0] &= ~0x00000001U;
+  auto* released = _impl_.geopose_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.geopose_.Set("", GetArena());
+  }
+  return released;
+}
+inline void getClientGeoPoseResponse::set_allocated_geopose(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    _impl_._has_bits_[0] |= 0x00000001U;
+  } else {
+    _impl_._has_bits_[0] &= ~0x00000001U;
+  }
+  _impl_.geopose_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.geopose_.IsDefault()) {
+    _impl_.geopose_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:grpcIFrontEnd.getClientGeoPoseResponse.geoPose)
+}
+
+// sint32 xpcfGrpcReturnValue = 2;
+inline void getClientGeoPoseResponse::clear_xpcfgrpcreturnvalue() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.xpcfgrpcreturnvalue_ = 0;
+  _impl_._has_bits_[0] &= ~0x00000002U;
+}
+inline ::int32_t getClientGeoPoseResponse::xpcfgrpcreturnvalue() const {
+  // @@protoc_insertion_point(field_get:grpcIFrontEnd.getClientGeoPoseResponse.xpcfGrpcReturnValue)
+  return _internal_xpcfgrpcreturnvalue();
+}
+inline void getClientGeoPoseResponse::set_xpcfgrpcreturnvalue(::int32_t value) {
+  _internal_set_xpcfgrpcreturnvalue(value);
+  _impl_._has_bits_[0] |= 0x00000002U;
+  // @@protoc_insertion_point(field_set:grpcIFrontEnd.getClientGeoPoseResponse.xpcfGrpcReturnValue)
+}
+inline ::int32_t getClientGeoPoseResponse::_internal_xpcfgrpcreturnvalue() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.xpcfgrpcreturnvalue_;
+}
+inline void getClientGeoPoseResponse::_internal_set_xpcfgrpcreturnvalue(::int32_t value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.xpcfgrpcreturnvalue_ = value;
 }

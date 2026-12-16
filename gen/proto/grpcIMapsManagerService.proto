@@ -111,6 +111,7 @@ sint32 descriptorType = 5;
 uint32 dataSize = 6;
 bool areImageSaved = 7;
 bytes mapProcessingHistory = 8;
+bytes geoReference = 9;
 }
 
 message getMapInfoResponse
@@ -121,7 +122,8 @@ sint32 descriptorType = 3;
 uint32 dataSize = 4;
 bool areImageSaved = 5;
 bytes mapProcessingHistory = 6;
-sint32 xpcfGrpcReturnValue = 7;
+bytes geoReference = 7;
+sint32 xpcfGrpcReturnValue = 8;
 }
 
 message backupMapRequest
@@ -161,10 +163,39 @@ bytes availableTypes = 1;
 sint32 xpcfGrpcReturnValue = 2;
 }
 
+message extractImagesFromVideoRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string videoURL = 2;
+string headers = 3;
+string imageUUID = 4;
+}
+
+message extractImagesFromVideoResponse
+{
+string imageUUID = 1;
+sint32 xpcfGrpcReturnValue = 2;
+}
+
+message getExtractImagesFromVideoStatusRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string imageUUID = 2;
+sint32 status = 3;
+float progress = 4;
+}
+
+message getExtractImagesFromVideoStatusResponse
+{
+sint32 status = 1;
+float progress = 2;
+sint32 xpcfGrpcReturnValue = 3;
+}
+
 message requestMapProcessingRequest
 {
 int32 grpcServerCompressionFormat  = 1;
-string mapUUID = 2;
+string mapOrImageUUID = 2;
 string resultMapUUID = 3;
 sint32 processingType = 4;
 }
@@ -245,6 +276,58 @@ message importMapFromFormatResponse
 sint32 xpcfGrpcReturnValue = 1;
 }
 
+message setMapGeoReferenceRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string mapUUID = 2;
+bytes geoReference = 3;
+}
+
+message setMapGeoReferenceResponse
+{
+sint32 xpcfGrpcReturnValue = 1;
+}
+
+message getMapGeoReferenceRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string mapUUID = 2;
+bytes geoReference = 3;
+}
+
+message getMapGeoReferenceResponse
+{
+bytes geoReference = 1;
+sint32 xpcfGrpcReturnValue = 2;
+}
+
+message isMapGeoReferencedRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string mapUUID = 2;
+bool isGeoReferenced = 3;
+}
+
+message isMapGeoReferencedResponse
+{
+bool isGeoReferenced = 1;
+sint32 xpcfGrpcReturnValue = 2;
+}
+
+message mapPoseToGeoPoseRequest
+{
+int32 grpcServerCompressionFormat  = 1;
+string mapUUID = 2;
+bytes mapPose = 3;
+bytes geoPose = 4;
+}
+
+message mapPoseToGeoPoseResponse
+{
+bytes geoPose = 1;
+sint32 xpcfGrpcReturnValue = 2;
+}
+
 service grpcIMapsManagerService {
 rpc createMap(createMapRequest) returns(createMapResponse) {}
 rpc deleteMap(deleteMapRequest) returns(deleteMapResponse) {}
@@ -258,11 +341,17 @@ rpc getMapInfo(getMapInfoRequest) returns(getMapInfoResponse) {}
 rpc backupMap(backupMapRequest) returns(backupMapResponse) {}
 rpc restoreMap(restoreMapRequest) returns(restoreMapResponse) {}
 rpc getAvailableMapProcessingTypes(getAvailableMapProcessingTypesRequest) returns(getAvailableMapProcessingTypesResponse) {}
+rpc extractImagesFromVideo(extractImagesFromVideoRequest) returns(extractImagesFromVideoResponse) {}
+rpc getExtractImagesFromVideoStatus(getExtractImagesFromVideoStatusRequest) returns(getExtractImagesFromVideoStatusResponse) {}
 rpc requestMapProcessing(requestMapProcessingRequest) returns(requestMapProcessingResponse) {}
 rpc getMapProcessingStatus(getMapProcessingStatusRequest) returns(getMapProcessingStatusResponse) {}
 rpc getMapProcessingData(getMapProcessingDataRequest) returns(getMapProcessingDataResponse) {}
 rpc getAvailableMapExportImportFormats(getAvailableMapExportImportFormatsRequest) returns(getAvailableMapExportImportFormatsResponse) {}
 rpc exportMapToFormat(exportMapToFormatRequest) returns(exportMapToFormatResponse) {}
 rpc importMapFromFormat(importMapFromFormatRequest) returns(importMapFromFormatResponse) {}
+rpc setMapGeoReference(setMapGeoReferenceRequest) returns(setMapGeoReferenceResponse) {}
+rpc getMapGeoReference(getMapGeoReferenceRequest) returns(getMapGeoReferenceResponse) {}
+rpc isMapGeoReferenced(isMapGeoReferencedRequest) returns(isMapGeoReferencedResponse) {}
+rpc mapPoseToGeoPose(mapPoseToGeoPoseRequest) returns(mapPoseToGeoPoseResponse) {}
 }
 
