@@ -160,15 +160,6 @@ XPCFErrorCode IImageSegmentationPipeline_grpcServer::onConfigured()
   std::cout << "====> IImageSegmentationPipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.init() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","init",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -212,15 +203,6 @@ XPCFErrorCode IImageSegmentationPipeline_grpcServer::onConfigured()
   std::cout << "====> IImageSegmentationPipeline_grpcServer::start response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.start() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","start",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -264,15 +246,6 @@ XPCFErrorCode IImageSegmentationPipeline_grpcServer::onConfigured()
   std::cout << "====> IImageSegmentationPipeline_grpcServer::stop response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.stop() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","stop",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -317,15 +290,6 @@ XPCFErrorCode IImageSegmentationPipeline_grpcServer::onConfigured()
   std::cout << "====> IImageSegmentationPipeline_grpcServer::segment response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.segment_grpc0() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","segment_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -371,15 +335,6 @@ XPCFErrorCode IImageSegmentationPipeline_grpcServer::onConfigured()
   std::cout << "====> IImageSegmentationPipeline_grpcServer::segment response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.segment_grpc1() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","segment_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -427,15 +382,6 @@ XPCFErrorCode IImageSegmentationPipeline_grpcServer::onConfigured()
   std::cout << "====> IImageSegmentationPipeline_grpcServer::getStatus response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.getStatus() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","getStatus",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -481,15 +427,6 @@ XPCFErrorCode IImageSegmentationPipeline_grpcServer::onConfigured()
   std::cout << "====> IImageSegmentationPipeline_grpcServer::getOutputMask response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIImageSegmentationPipelineService.getOutputMask() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIImageSegmentationPipelineService","getOutputMask",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
