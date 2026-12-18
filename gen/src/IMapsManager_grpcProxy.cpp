@@ -98,7 +98,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::createMap(std::string const&
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -169,7 +169,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::deleteMap(std::string const&
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -240,7 +240,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getAllMaps(std::vector<std::
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -313,7 +313,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::increaseMapClients(std::stri
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -385,7 +385,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::decreaseMapClients(std::stri
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -458,7 +458,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapRequest(std::string co
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -531,7 +531,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::setMapRequest(std::string co
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -603,7 +603,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getPointCloudRequest(std::st
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -682,7 +682,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapInfo(std::string const
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -761,7 +761,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::backupMap(std::string const&
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -834,7 +834,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::restoreMap(std::string const
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -905,7 +905,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getAvailableMapProcessingTyp
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -979,7 +979,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::extractImagesFromVideo(std::
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1053,7 +1053,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getExtractImagesFromVideoSta
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1128,7 +1128,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::requestMapProcessing(std::st
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1202,7 +1202,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapProcessingStatus(std::
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1278,7 +1278,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapProcessingData(std::st
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1351,7 +1351,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getAvailableMapExportImportF
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1425,7 +1425,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::exportMapToFormat(std::strin
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1499,7 +1499,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::importMapFromFormat(std::str
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1571,7 +1571,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::setMapGeoReference(std::stri
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1643,7 +1643,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::getMapGeoReference(std::stri
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1716,7 +1716,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::isMapGeoReferenced(std::stri
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
@@ -1790,7 +1790,7 @@ SolAR::FrameworkReturnCode  IMapsManager_grpcProxy::mapPoseToGeoPose(std::string
   #endif
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   
   // TODO: safer parsing with error handling
   auto const pos = m_channelUrl.find_last_of(':');
