@@ -95,7 +95,7 @@ IFrontEnd_grpcServer::IFrontEnd_grpcServer():xpcf::ConfigurableBase(xpcf::toMap<
 {
   declareInterface<xpcf::IGrpcService>(this);
   declareInjectable<SolAR::api::service::IFrontEnd>(m_grpcService.m_xpcfComponent);
-  m_grpcServerCompressionConfig.resize(41);
+  m_grpcServerCompressionConfig.resize(37);
   declarePropertySequence("grpc_compress_server", m_grpcServerCompressionConfig);
 }
 
@@ -134,7 +134,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.registerClient",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -165,15 +165,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::registerClient response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.registerClient() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","registerClient",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -191,7 +182,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.unregisterClient",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -219,15 +210,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::unregisterClient response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.unregisterClient() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","unregisterClient",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -245,7 +227,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getAllClientsUUID",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -274,15 +256,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getAllClientsUUID response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getAllClientsUUID() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getAllClientsUUID",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -300,7 +273,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getDeviceInfo",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -330,15 +303,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getDeviceInfo response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getDeviceInfo() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getDeviceInfo",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -356,7 +320,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.init",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -384,15 +348,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.init_grpc0() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","init_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -410,7 +365,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.init",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -439,15 +394,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.init_grpc1() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","init_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -465,7 +411,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.start",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -493,15 +439,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::start response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.start() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","start",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -519,7 +456,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.stop",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -547,15 +484,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::stop response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.stop() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","stop",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -573,7 +501,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getProcessingMode",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -603,15 +531,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getProcessingMode response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getProcessingMode() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getProcessingMode",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -629,7 +548,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.setCameraParameters",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -658,15 +577,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::setCameraParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.setCameraParameters_grpc0() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","setCameraParameters_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -684,7 +594,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.setCameraParameters",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -714,15 +624,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::setCameraParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.setCameraParameters_grpc1() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","setCameraParameters_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -740,7 +641,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.setRectificationParameters",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -770,15 +671,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::setRectificationParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.setRectificationParameters() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","setRectificationParameters",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -796,7 +688,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getCameraParameters",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -826,15 +718,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getCameraParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getCameraParameters() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getCameraParameters",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -852,7 +735,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.imageProcessRequest",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -895,15 +778,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::imageProcessRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.imageProcessRequest() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","imageProcessRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -921,7 +795,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getMappingDataRequest",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -953,15 +827,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getMappingDataRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getMappingDataRequest() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getMappingDataRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -979,7 +844,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getClientPose",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1016,15 +881,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getClientPose response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getClientPose() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getClientPose",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1042,7 +898,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.createMap",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1070,15 +926,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::createMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.createMap() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","createMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1096,7 +943,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.deleteMap",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1124,15 +971,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::deleteMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.deleteMap() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","deleteMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1150,7 +988,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getAllMapsUUID",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1179,15 +1017,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getAllMapsUUID response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getAllMapsUUID() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getAllMapsUUID",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1205,7 +1034,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getClientMapUUID",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1235,15 +1064,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getClientMapUUID response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getClientMapUUID() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getClientMapUUID",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1261,7 +1081,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getClientInfoForMap",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1291,15 +1111,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getClientInfoForMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getClientInfoForMap() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getClientInfoForMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1317,7 +1128,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getMapRequest",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1348,15 +1159,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getMapRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getMapRequest() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getMapRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1374,7 +1176,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.setMapRequest",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1403,15 +1205,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::setMapRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.setMapRequest() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","setMapRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1429,7 +1222,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getPointCloudRequest",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1459,15 +1252,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getPointCloudRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getPointCloudRequest() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getPointCloudRequest",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1485,7 +1269,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getMapInfo",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1512,30 +1296,19 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   uint32_t dataSize = request->datasize();
   bool areImageSaved = request->areimagesaved();
   std::vector<SolAR::datastructure::MapProcessingStep> mapProcessingHistory = xpcf::deserialize<std::vector<SolAR::datastructure::MapProcessingStep>>(request->mapprocessinghistory());
-  SRef<SolAR::datastructure::GeoReference> geoReference = xpcf::deserialize<SRef<SolAR::datastructure::GeoReference>>(request->georeference());
-  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->getMapInfo(accessToken, mapUUID, version, globalDescriptorType, descriptorType, dataSize, areImageSaved, mapProcessingHistory, geoReference);
+  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->getMapInfo(accessToken, mapUUID, version, globalDescriptorType, descriptorType, dataSize, areImageSaved, mapProcessingHistory);
   response->set_version(version);
   response->set_globaldescriptortype(static_cast<int32_t>(globalDescriptorType));
   response->set_descriptortype(static_cast<int32_t>(descriptorType));
   response->set_datasize(dataSize);
   response->set_areimagesaved(areImageSaved);
   response->set_mapprocessinghistory(xpcf::serialize<std::vector<SolAR::datastructure::MapProcessingStep>>(mapProcessingHistory));
-  response->set_georeference(xpcf::serialize<SRef<SolAR::datastructure::GeoReference>>(geoReference));
   response->set_xpcfgrpcreturnvalue(static_cast<int32_t>(returnValue));
   #ifdef ENABLE_SERVER_TIMERS
   boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
   std::cout << "====> IFrontEnd_grpcServer::getMapInfo response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getMapInfo() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getMapInfo",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1553,7 +1326,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.backupMap",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1583,15 +1356,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::backupMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.backupMap() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","backupMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1609,7 +1373,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.restoreMap",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1638,15 +1402,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::restoreMap response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.restoreMap() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","restoreMap",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1664,7 +1419,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getAvailableMapProcessingTypes",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1693,15 +1448,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getAvailableMapProcessingTypes response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getAvailableMapProcessingTypes() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getAvailableMapProcessingTypes",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1719,7 +1465,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.extractImagesFromVideo",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1750,15 +1496,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::extractImagesFromVideo response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.extractImagesFromVideo() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","extractImagesFromVideo",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1776,7 +1513,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getExtractImagesFromVideoStatus",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1808,15 +1545,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getExtractImagesFromVideoStatus response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getExtractImagesFromVideoStatus() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getExtractImagesFromVideoStatus",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1834,7 +1562,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.requestMapProcessing",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1864,15 +1592,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::requestMapProcessing response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.requestMapProcessing() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","requestMapProcessing",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1890,7 +1609,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getMapProcessingStatus",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1924,15 +1643,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getMapProcessingStatus response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getMapProcessingStatus() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getMapProcessingStatus",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -1950,7 +1660,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getMapProcessingData",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -1982,15 +1692,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getMapProcessingData response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getMapProcessingData() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getMapProcessingData",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -2008,7 +1709,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.getAvailableMapExportImportFormats",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -2037,15 +1738,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::getAvailableMapExportImportFormats response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getAvailableMapExportImportFormats() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getAvailableMapExportImportFormats",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -2063,7 +1755,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.exportMapToFormat",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -2094,15 +1786,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::exportMapToFormat response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.exportMapToFormat() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","exportMapToFormat",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -2120,7 +1803,7 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IFrontEnd_grpcServer.importMapFromFormat",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
@@ -2150,238 +1833,6 @@ XPCFErrorCode IFrontEnd_grpcServer::onConfigured()
   std::cout << "====> IFrontEnd_grpcServer::importMapFromFormat response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.importMapFromFormat() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","importMapFromFormat",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
-  return ::grpc::Status::OK;
-}
-
-
-::grpc::Status IFrontEnd_grpcServer::grpcIFrontEndServiceImpl::setMapGeoReference(::grpc::ServerContext* context, const ::grpcIFrontEnd::setMapGeoReferenceRequest* request, ::grpcIFrontEnd::setMapGeoReferenceResponse* response)
-{
-  auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
-  auto currentCtx = opentelemetry::context::RuntimeContext::GetCurrent();
-  GrpcServerCarrier carrier(context);
-  auto newContext = prop->Extract(carrier, currentCtx);
-  ContextScope ctxtScope(newContext);
-  
-  opentelemetry::trace::StartSpanOptions options;
-  options.kind = opentelemetry::trace::SpanKind::kServer;
-  options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
-  
-  auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
-  auto span = tracer->StartSpan("IFrontEnd_grpcServer.setMapGeoReference",
-                                {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
-                                 {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
-                                 {opentelemetry::semconv::rpc::kRpcMethod, "setMapGeoReference"},
-                                 {opentelemetry::semconv::rpc::kRpcGrpcStatusCode, 0}},
-                                options);
-  SpanScope spanScope(span);
-  auto scope= tracer->WithActiveSpan(span);
-  
-  #ifndef DISABLE_GRPC_COMPRESSION
-  xpcf::grpcCompressType askedCompressionType = static_cast<xpcf::grpcCompressType>(request->grpcservercompressionformat());
-  xpcf::grpcServerCompressionInfos serverCompressInfo = xpcf::deduceServerCompressionType(askedCompressionType, m_serviceCompressionInfos, "setMapGeoReference", m_methodCompressionInfosMap);
-  xpcf::prepareServerCompressionContext(context, serverCompressInfo);
-  #endif
-  #ifdef ENABLE_SERVER_TIMERS
-  boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IFrontEnd_grpcServer::setMapGeoReference request received at " << to_simple_string(start) << std::endl;
-  #endif
-  std::string accessToken = request->accesstoken();
-  std::string mapUUID = request->mapuuid();
-  SRef<SolAR::datastructure::GeoReference> geoReference = xpcf::deserialize<SRef<SolAR::datastructure::GeoReference>>(request->georeference());
-  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->setMapGeoReference(accessToken, mapUUID, geoReference);
-  response->set_xpcfgrpcreturnvalue(static_cast<int32_t>(returnValue));
-  #ifdef ENABLE_SERVER_TIMERS
-  boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IFrontEnd_grpcServer::setMapGeoReference response sent at " << to_simple_string(end) << std::endl;
-  std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
-  #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.setMapGeoReference() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","setMapGeoReference",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
-  return ::grpc::Status::OK;
-}
-
-
-::grpc::Status IFrontEnd_grpcServer::grpcIFrontEndServiceImpl::getMapGeoReference(::grpc::ServerContext* context, const ::grpcIFrontEnd::getMapGeoReferenceRequest* request, ::grpcIFrontEnd::getMapGeoReferenceResponse* response)
-{
-  auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
-  auto currentCtx = opentelemetry::context::RuntimeContext::GetCurrent();
-  GrpcServerCarrier carrier(context);
-  auto newContext = prop->Extract(carrier, currentCtx);
-  ContextScope ctxtScope(newContext);
-  
-  opentelemetry::trace::StartSpanOptions options;
-  options.kind = opentelemetry::trace::SpanKind::kServer;
-  options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
-  
-  auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
-  auto span = tracer->StartSpan("IFrontEnd_grpcServer.getMapGeoReference",
-                                {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
-                                 {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
-                                 {opentelemetry::semconv::rpc::kRpcMethod, "getMapGeoReference"},
-                                 {opentelemetry::semconv::rpc::kRpcGrpcStatusCode, 0}},
-                                options);
-  SpanScope spanScope(span);
-  auto scope= tracer->WithActiveSpan(span);
-  
-  #ifndef DISABLE_GRPC_COMPRESSION
-  xpcf::grpcCompressType askedCompressionType = static_cast<xpcf::grpcCompressType>(request->grpcservercompressionformat());
-  xpcf::grpcServerCompressionInfos serverCompressInfo = xpcf::deduceServerCompressionType(askedCompressionType, m_serviceCompressionInfos, "getMapGeoReference", m_methodCompressionInfosMap);
-  xpcf::prepareServerCompressionContext(context, serverCompressInfo);
-  #endif
-  #ifdef ENABLE_SERVER_TIMERS
-  boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IFrontEnd_grpcServer::getMapGeoReference request received at " << to_simple_string(start) << std::endl;
-  #endif
-  std::string accessToken = request->accesstoken();
-  std::string mapUUID = request->mapuuid();
-  SRef<SolAR::datastructure::GeoReference> geoReference = xpcf::deserialize<SRef<SolAR::datastructure::GeoReference>>(request->georeference());
-  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->getMapGeoReference(accessToken, mapUUID, geoReference);
-  response->set_georeference(xpcf::serialize<SRef<SolAR::datastructure::GeoReference>>(geoReference));
-  response->set_xpcfgrpcreturnvalue(static_cast<int32_t>(returnValue));
-  #ifdef ENABLE_SERVER_TIMERS
-  boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IFrontEnd_grpcServer::getMapGeoReference response sent at " << to_simple_string(end) << std::endl;
-  std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
-  #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getMapGeoReference() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getMapGeoReference",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
-  return ::grpc::Status::OK;
-}
-
-
-::grpc::Status IFrontEnd_grpcServer::grpcIFrontEndServiceImpl::isMapGeoReferenced(::grpc::ServerContext* context, const ::grpcIFrontEnd::isMapGeoReferencedRequest* request, ::grpcIFrontEnd::isMapGeoReferencedResponse* response)
-{
-  auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
-  auto currentCtx = opentelemetry::context::RuntimeContext::GetCurrent();
-  GrpcServerCarrier carrier(context);
-  auto newContext = prop->Extract(carrier, currentCtx);
-  ContextScope ctxtScope(newContext);
-  
-  opentelemetry::trace::StartSpanOptions options;
-  options.kind = opentelemetry::trace::SpanKind::kServer;
-  options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
-  
-  auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
-  auto span = tracer->StartSpan("IFrontEnd_grpcServer.isMapGeoReferenced",
-                                {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
-                                 {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
-                                 {opentelemetry::semconv::rpc::kRpcMethod, "isMapGeoReferenced"},
-                                 {opentelemetry::semconv::rpc::kRpcGrpcStatusCode, 0}},
-                                options);
-  SpanScope spanScope(span);
-  auto scope= tracer->WithActiveSpan(span);
-  
-  #ifndef DISABLE_GRPC_COMPRESSION
-  xpcf::grpcCompressType askedCompressionType = static_cast<xpcf::grpcCompressType>(request->grpcservercompressionformat());
-  xpcf::grpcServerCompressionInfos serverCompressInfo = xpcf::deduceServerCompressionType(askedCompressionType, m_serviceCompressionInfos, "isMapGeoReferenced", m_methodCompressionInfosMap);
-  xpcf::prepareServerCompressionContext(context, serverCompressInfo);
-  #endif
-  #ifdef ENABLE_SERVER_TIMERS
-  boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IFrontEnd_grpcServer::isMapGeoReferenced request received at " << to_simple_string(start) << std::endl;
-  #endif
-  std::string accessToken = request->accesstoken();
-  std::string mapUUID = request->mapuuid();
-  bool isGeoReferenced = request->isgeoreferenced();
-  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->isMapGeoReferenced(accessToken, mapUUID, isGeoReferenced);
-  response->set_isgeoreferenced(isGeoReferenced);
-  response->set_xpcfgrpcreturnvalue(static_cast<int32_t>(returnValue));
-  #ifdef ENABLE_SERVER_TIMERS
-  boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IFrontEnd_grpcServer::isMapGeoReferenced response sent at " << to_simple_string(end) << std::endl;
-  std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
-  #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.isMapGeoReferenced() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","isMapGeoReferenced",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
-  return ::grpc::Status::OK;
-}
-
-
-::grpc::Status IFrontEnd_grpcServer::grpcIFrontEndServiceImpl::getClientGeoPose(::grpc::ServerContext* context, const ::grpcIFrontEnd::getClientGeoPoseRequest* request, ::grpcIFrontEnd::getClientGeoPoseResponse* response)
-{
-  auto prop = opentelemetry::context::propagation::GlobalTextMapPropagator::GetGlobalPropagator();
-  auto currentCtx = opentelemetry::context::RuntimeContext::GetCurrent();
-  GrpcServerCarrier carrier(context);
-  auto newContext = prop->Extract(carrier, currentCtx);
-  ContextScope ctxtScope(newContext);
-  
-  opentelemetry::trace::StartSpanOptions options;
-  options.kind = opentelemetry::trace::SpanKind::kServer;
-  options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
-  
-  auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
-  auto span = tracer->StartSpan("IFrontEnd_grpcServer.getClientGeoPose",
-                                {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
-                                 {opentelemetry::semconv::rpc::kRpcService, "grpcIFrontEnd.grpcIFrontEndService"},
-                                 {opentelemetry::semconv::rpc::kRpcMethod, "getClientGeoPose"},
-                                 {opentelemetry::semconv::rpc::kRpcGrpcStatusCode, 0}},
-                                options);
-  SpanScope spanScope(span);
-  auto scope= tracer->WithActiveSpan(span);
-  
-  #ifndef DISABLE_GRPC_COMPRESSION
-  xpcf::grpcCompressType askedCompressionType = static_cast<xpcf::grpcCompressType>(request->grpcservercompressionformat());
-  xpcf::grpcServerCompressionInfos serverCompressInfo = xpcf::deduceServerCompressionType(askedCompressionType, m_serviceCompressionInfos, "getClientGeoPose", m_methodCompressionInfosMap);
-  xpcf::prepareServerCompressionContext(context, serverCompressInfo);
-  #endif
-  #ifdef ENABLE_SERVER_TIMERS
-  boost::posix_time::ptime start = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IFrontEnd_grpcServer::getClientGeoPose request received at " << to_simple_string(start) << std::endl;
-  #endif
-  std::string accessToken = request->accesstoken();
-  std::string clientUUID = request->clientuuid();
-  SolAR::datastructure::GeoPose geoPose = xpcf::deserialize<SolAR::datastructure::GeoPose>(request->geopose());
-  SolAR::FrameworkReturnCode returnValue = m_xpcfComponent->getClientGeoPose(accessToken, clientUUID, geoPose);
-  response->set_geopose(xpcf::serialize<SolAR::datastructure::GeoPose>(geoPose));
-  response->set_xpcfgrpcreturnvalue(static_cast<int32_t>(returnValue));
-  #ifdef ENABLE_SERVER_TIMERS
-  boost::posix_time::ptime end = boost::posix_time::microsec_clock::universal_time();
-  std::cout << "====> IFrontEnd_grpcServer::getClientGeoPose response sent at " << to_simple_string(end) << std::endl;
-  std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
-  #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIFrontEndService.getClientGeoPose() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIFrontEndService","getClientGeoPose",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 

@@ -134,7 +134,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.init",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -160,15 +160,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.init_grpc0() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","init_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -186,7 +177,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.start",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -212,15 +203,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::start response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.start() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","start",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -238,7 +220,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.stop",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -264,15 +246,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::stop response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.stop() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","stop",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -290,7 +263,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.init",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -317,15 +290,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.init_grpc1() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","init_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -343,7 +307,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.init",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -372,15 +336,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::init response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.init_grpc2() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","init_grpc2",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -398,7 +353,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.setCameraParameters",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -425,15 +380,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::setCameraParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.setCameraParameters_grpc0() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","setCameraParameters_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -451,7 +397,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.setCameraParameters",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -479,15 +425,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::setCameraParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.setCameraParameters_grpc1() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","setCameraParameters_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -505,7 +442,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.setRectificationParameters",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -533,15 +470,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::setRectificationParameters response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.setRectificationParameters() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","setRectificationParameters",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -559,7 +487,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.set3DTransformSolARToWorld",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -586,15 +514,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::set3DTransformSolARToWorld response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.set3DTransformSolARToWorld() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","set3DTransformSolARToWorld",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -612,7 +531,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.mappingProcessRequest",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -646,15 +565,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::mappingProcessRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.mappingProcessRequest_grpc0() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","mappingProcessRequest_grpc0",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -672,7 +582,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.mappingProcessRequest",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -703,15 +613,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::mappingProcessRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.mappingProcessRequest_grpc1() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","mappingProcessRequest_grpc1",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -729,7 +630,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.mappingProcessRequest",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -762,15 +663,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::mappingProcessRequest response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.mappingProcessRequest_grpc2() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","mappingProcessRequest_grpc2",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
@@ -788,7 +680,7 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   options.parent = opentelemetry::trace::GetSpan(newContext)->GetContext();
   
   auto provider = opentelemetry::trace::Provider::GetTracerProvider();
-  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.7.0");
+  auto tracer = provider->GetTracer("xpcfGrpcRemotingSolARFramework", "1.8.0");
   auto span = tracer->StartSpan("IMappingPipeline_grpcServer.getDataForVisualization",
                                 {{opentelemetry::semconv::rpc::kRpcSystem, "grpc"},
                                  {opentelemetry::semconv::rpc::kRpcService, "grpcIMappingPipeline.grpcIMappingPipelineService"},
@@ -818,15 +710,6 @@ XPCFErrorCode IMappingPipeline_grpcServer::onConfigured()
   std::cout << "====> IMappingPipeline_grpcServer::getDataForVisualization response sent at " << to_simple_string(end) << std::endl;
   std::cout << "   => elapsed time = " << ((end - start).total_microseconds() / 1000.00) << " ms" << std::endl;
   #endif
-  
-  // check grpc output message size
-  ::grpc::Status grpcRemoteStatus = checkMessageSize(response);
-  if (!grpcRemoteStatus.ok())  {
-    span->SetStatus(opentelemetry::trace::StatusCode::kError, "grpcIMappingPipelineService.getDataForVisualization() rpc failed.");
-    span->End();
-    throw xpcf::RemotingException("grpcIMappingPipelineService","getDataForVisualization",static_cast<uint32_t>(grpcRemoteStatus.error_code()));
-  }
-
   return ::grpc::Status::OK;
 }
 
